@@ -54,6 +54,7 @@ However, issues resolved in `4.3.12`, which was released on 3/12/2021 are not ad
 
 | Version | Initial GA Version | First Release Shipping Date | Latest GA Version | Support Lifetime | End of Engineering support | End of Support |
 | -- | -- | -- | -- | -- | -- | -- |
+| Release 7.3 | [7.3.0](release_notes_128t_7.3.md#release-730-12r1) | December 15, 2026 | [7.3.0](release_notes_128t_7.3.md#release-730-12r1) | STS | March 15, 2028 | September 15, 2028 | March 15, 2029 |
 | Release 7.2 | [7.2.0](release_notes_128t_7.2.md#release-720-29r1) | July 1, 2026 |  [7.2.5](release_notes_128t_7.2.md#release-725-9r2) | LTS | January 1, 2029 | July 1, 2029 |
 | Release 7.1 | [7.1.0](release_notes_128t_7.1.md#release-710-50r1) | December 4, 2025 | [7.1.8](release_notes_128t_7.1.md#release-718-9-sts) | STS | March 10, 2027 | September 10, 2027 |
 | Release 7.0 | [7.0.1](release_notes_128t_7.0.md#release-701-1r1) | October 14, 2025 | [7.0.7](release_notes_128t_7.0.md#release-707-2-lts) | LTS | August 24, 2028 | February 24, 2029 |
