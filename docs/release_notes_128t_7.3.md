@@ -89,15 +89,15 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 - **I95-43701 Customizable Table Columns in the Web Interface:** Tables in the SSR web interface now support resizing, reordering, and showing or hiding columns. Use the column controls button above each table to select visible columns and reset that table's changes; a badge on the button indicates when changes are present. Column settings persist in your user preferences, and resetting user preferences to default reverts all table changes.
 ------
-- **I95-48969 `virtio-user` Replaces KNI for Host-Facing Interfaces:** Host-facing interfaces now use DPDK virtio-user devices instead of the Kernel NIC Interface (KNI), which is no longer supported in DPDK 23.11. This removes the dependency on the out-of-tree `rte_kni` kernel module.
+- **I95-63344 CA Certificate Management available per router:** Certificate management is now available on a per router level, allowing the user to access both the `trusted-ca-certificate` list and the `certificate-revocation` list.
+------
+- **I95-64098 Asymetric Session Routing Support:** SSR Hub and spoke deployments now provide support for asymetric routing of sessions. Where earlier versions could potentially see higher latency or a decreased session setup rate, this change keeps directionality and session ID consistent while adapting to the asymmetry imposed by the network. For more information, see [insert new location here].
+------
+- **I95-65987 Per-Peer Metadata Encryption:** The metadata key has been expanded to be unique per peer. This provides additional security for each spoke if one spoke is compromised. For additonal information, see [insert new location here].
 ------
 - **I95-65931 Configurable Thresholds for Waypoint Pool Exhaustion Alarms:** Waypoint pool exhaustion alarms now support configurable trigger and clear thresholds, as well as a configurable waiting window, allowing you to tune when the alarm is raised and cleared based on waypoint pool utilization.
 ------
-- **I95-66061 PPPoE Support on SSR400 and SSR440:** PPPoE is now supported on the front-panel switch ports of SSR400 and SSR440 devices, for both conductor-managed and Mist-managed deployments. VLAN tagging on PPPoE interfaces is not supported on these platforms in this release.
-------
-- **I95-66929 Configurable Limit for the Syslog Forwarding Spool:** The persistent syslog forwarding spool is now bounded, preventing it from consuming all available disk space when a remote syslog server is unreachable. Use `system syslog forwarding-spool-max-size` to set a limit from 20 to 10240 MiB, or `unlimited`; the default is 1024 MiB. When the spool is full, messages may be delayed or dropped, and reducing the limit does not remove messages that are already queued.
-------
-- **WAN-4685 SNMP Server Configuration for Mist-Managed Routers:** Mist-managed routers now support SNMP server configuration from Mist. SNMP settings defined in Mist are translated into the SSR SNMP server configuration.
+- **I95-66061 PPPoE Support on SSR400 and SSR440:** PPPoE is now supported on the front-panel switch ports of SSR400 and SSR440 devices, for both conductor-managed and Mist-managed deployments. Configuration is performed using the existing device-interface configuration commands (PCLI) and web interface settings. [link here]
 
 ### Resolved Issues
 
@@ -218,6 +218,8 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 - **I95-66926 Routers Reported Out of Sync After an Upgrade:** Resolved an issue where routers could be reported as out of sync with the conductor after an upgrade, because configuration changes made automatically while loading the running configuration, such as compatibility updates or the removal of unrecognized elements, were not saved to disk. These changes are now persisted.
 ------
 - **I95-66927 Default Column Visibility in Configuration Tables:** Less frequently used columns in configuration tables are now hidden by default. You can show them again using the column settings button above each table.
+------
+- **I95-66929 Configurable Limit for the Syslog Forwarding Spool:** The persistent syslog forwarding spool is now bounded, preventing it from consuming all available disk space when a remote syslog server is unreachable. Use `system syslog forwarding-spool-max-size` to set a limit from 20 to 10240 MiB, or `unlimited`; the default is 1024 MiB. When the spool is full, messages may be delayed or dropped, and reducing the limit does not remove messages that are already queued.
 ------
 - **I95-66942 Diagnostic Log Downloads Bypassed Node Authorization:** Resolved an issue where diagnostic log listings and downloads required authentication but did not enforce node or file-level authorization. Diagnostic log access is now restricted to users authorized for the local node and the corresponding log locations.
 ------
