@@ -2,6 +2,21 @@
 title: Bring Your Own License (BYOL)
 sidebar_label: '5.2'
 ---
+## Release 5.2.1
+
+**Release Date:** Nov 23, 2026
+
+### New Features and Improvements
+- **I95-67037 Azure flagged CVEs**
+Updated the base image to pull in upstream CVE fixes.
+
+### Resolved Issues
+
+ - **I95-67119 BYOL install doesn't prioritize management proxy repositories**
+
+    _**Resolution:**_ Updated the arguments passed to Ember to disable non-proxy repositories
+
+
 ## Release 5.2.0
 
 **Release Date:** Oct 27, 2026
