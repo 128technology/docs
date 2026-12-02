@@ -14,7 +14,7 @@ Updated the base image to pull in upstream CVE fixes.
 
  - **I95-67119 BYOL install doesn't prioritize management proxy repositories**
 
-    _**Resolution:**_ Updated the arguments passed to Ember to disable non-proxy repositories
+    _**Resolution:**_ Updated the arguments to disable non-proxy repositories.
 
 
 ## Release 5.2.0
