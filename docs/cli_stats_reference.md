@@ -84,6 +84,7 @@ show stats [since <since>] [force] [router <router>] [<verbosity>]
 | [`registered-services`](#show-stats-registered-services) | Stats pertaining to Registered Services |
 | [`routing`](#show-stats-routing) | Stats pertaining to routing |
 | [`routing-agent`](#show-stats-routing-agent) | Stats pertaining to the routing agent |
+| [`security-manager`](#show-stats-security-manager) | Stats pertaining to Security Manager key storage and programming. |
 | [`service-area`](#show-stats-service-area) | Stats pertaining to the Service Area |
 | [`session`](#show-stats-session) | Statistics for &#x27;session&#x27; |
 | [`source-nat`](#show-stats-source-nat) | Stats pertaining to source-nat port allocation in highway manager |
@@ -42878,6 +42879,7 @@ show stats bfd metadata-key [since <since>] [force] [router <router>] [node <nod
 | command | description |
 | ------- | ----------- |
 | [`received`](#show-stats-bfd-metadata-key-received) | BFD metadata key exchange packets received on the peer path. |
+| [`record-result`](#show-stats-bfd-metadata-key-record-result) | Results from validating and recording peer metadata keys after packet receive. |
 | [`sent`](#show-stats-bfd-metadata-key-sent) | BFD metadata key exchange packets sent on the peer path. |
 
 ##### See Also
@@ -42966,6 +42968,175 @@ BFD metadata key exchange packets received on the peer path.
 
 ```
 show stats bfd metadata-key received success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result`
+
+Results from validating and recording peer metadata keys after packet receive.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`certificate-rebound-duplicate`](#show-stats-bfd-metadata-key-record-result-certificate-rebound-duplicate) | Peer metadata keys received with existing key material rebound to refreshed certificate validity. |
+| [`exact-duplicate`](#show-stats-bfd-metadata-key-record-result-exact-duplicate) | Peer metadata keys received as exact duplicates of stored key material. |
+| [`installed`](#show-stats-bfd-metadata-key-record-result-installed) | Peer metadata keys accepted and installed in the security key store. |
+| [`rejected`](#show-stats-bfd-metadata-key-record-result-rejected) | Peer metadata keys rejected after packet receive and before successful installation. |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result certificate-rebound-duplicate`
+
+Peer metadata keys received with existing key material rebound to refreshed certificate validity.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result certificate-rebound-duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result exact-duplicate`
+
+Peer metadata keys received as exact duplicates of stored key material.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result exact-duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result installed`
+
+Peer metadata keys accepted and installed in the security key store.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result installed [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result rejected`
+
+Peer metadata keys rejected after packet receive and before successful installation.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result rejected [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -54040,10 +54211,10 @@ show stats idp attacks [since <since>] [force] [router <router>] [node <node>] [
 
 | command | description |
 | ------- | ----------- |
-| [`missed`](#show-stats-idp-attacks-missed) | Number of attacks missed (count) (in-memory) |
-| [`mist-sent`](#show-stats-idp-attacks-mist-sent) | Number of attacks sent to mist cloud (count) (in-memory) |
-| [`received`](#show-stats-idp-attacks-received) | Number of attacks received successfully (count) (in-memory) |
-| [`total`](#show-stats-idp-attacks-total) | Number of attacks sent in total (count) (in-memory) |
+| [`missed`](#show-stats-idp-attacks-missed) | Number of attacks missed (count) |
+| [`mist-sent`](#show-stats-idp-attacks-mist-sent) | Number of attacks sent to mist cloud (count) |
+| [`received`](#show-stats-idp-attacks-received) | Number of attacks received successfully (count) |
+| [`total`](#show-stats-idp-attacks-total) | Number of attacks sent in total (count) |
 
 ##### See Also
 
@@ -54065,7 +54236,7 @@ show stats idp attacks [since <since>] [force] [router <router>] [node <node>] [
 
 ## `show stats idp attacks missed`
 
-Number of attacks missed (count) (in-memory)
+Number of attacks missed (count)
 
 #### Usage
 
@@ -58493,9 +58664,14 @@ show stats packet-processing action failure aes [core <core>] [port <port>] [sin
 | [`iv-seed`](#show-stats-packet-processing-action-failure-aes-iv-seed) | The number of packets dropped due to a seed failure on decrypt |
 | [`metadata-decryption`](#show-stats-packet-processing-action-failure-aes-metadata-decryption) | The number of packets dropped due to a decryption failure |
 | [`metadata-encryption`](#show-stats-packet-processing-action-failure-aes-metadata-encryption) | The number of packets dropped due to an encryption failure |
+| [`metadata-key-lookup-failure`](#show-stats-packet-processing-action-failure-aes-metadata-key-lookup-failure) | The number of metadata packets dropped because the source peer identifier did not resolve to a key context |
+| [`metadata-peer-identifier-missing`](#show-stats-packet-processing-action-failure-aes-metadata-peer-identifier-missing) | The number of metadata packets missing a source peer identifier on a peer path that negotiated support |
+| [`metadata-peer-identifier-unexpected`](#show-stats-packet-processing-action-failure-aes-metadata-peer-identifier-unexpected) | The number of metadata packets carrying a source peer identifier on a peer path that did not negotiate support |
 | [`no-context-found`](#show-stats-packet-processing-action-failure-aes-no-context-found) | The number of times an AES context was not found |
 | [`payload-decryption`](#show-stats-packet-processing-action-failure-aes-payload-decryption) | The number of packets dropped due to a decryption failure |
 | [`payload-encryption`](#show-stats-packet-processing-action-failure-aes-payload-encryption) | The number of packets dropped due to an encryption failure |
+| [`per-peer-metadata-key-decrypt-failure`](#show-stats-packet-processing-action-failure-aes-per-peer-metadata-key-decrypt-failure) | The number of SVR2 packets carrying a source peer identifier that failed metadata decryption after selecting a per-peer key context |
+| [`per-peer-metadata-key-miss`](#show-stats-packet-processing-action-failure-aes-per-peer-metadata-key-miss) | The number of ESKM packets dropped due to missing per-peer metadata key context |
 | [`set-data-length`](#show-stats-packet-processing-action-failure-aes-set-data-length) | The number of packets dropped due to a failure to set the data length |
 
 ## `show stats packet-processing action failure aes data-normalization`
@@ -58768,6 +58944,87 @@ show stats packet-processing action failure aes metadata-encryption [core <core>
 | ---- | ----------- |
 | verbosity | detail \| summary \| debug (default: detail) |
 
+## `show stats packet-processing action failure aes metadata-key-lookup-failure`
+
+The number of metadata packets dropped because the source peer identifier did not resolve to a key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-key-lookup-failure [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes metadata-peer-identifier-missing`
+
+The number of metadata packets missing a source peer identifier on a peer path that negotiated support
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-peer-identifier-missing [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes metadata-peer-identifier-unexpected`
+
+The number of metadata packets carrying a source peer identifier on a peer path that did not negotiate support
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-peer-identifier-unexpected [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
 ## `show stats packet-processing action failure aes no-context-found`
 
 The number of times an AES context was not found
@@ -58830,6 +59087,60 @@ The number of packets dropped due to an encryption failure
 
 ```
 show stats packet-processing action failure aes payload-encryption [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes per-peer-metadata-key-decrypt-failure`
+
+The number of SVR2 packets carrying a source peer identifier that failed metadata decryption after selecting a per-peer key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes per-peer-metadata-key-decrypt-failure [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes per-peer-metadata-key-miss`
+
+The number of SVR2 packets dropped due to missing per-peer metadata key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes per-peer-metadata-key-miss [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -60467,6 +60778,7 @@ show stats packet-processing action failure metadata [core <core>] [port <port>]
 | [`not-present`](#show-stats-packet-processing-action-failure-metadata-not-present) | The number of packets dropped because the metadata was not present when required |
 | [`received-invalid-forced-drop-reason`](#show-stats-packet-processing-action-failure-metadata-received-invalid-forced-drop-reason) | The number of packets dropped with invalid forced-drop reason (in-memory) |
 | [`received-unknown-forced-drop-reason`](#show-stats-packet-processing-action-failure-metadata-received-unknown-forced-drop-reason) | The number of packets dropped with unknown forced-drop reason |
+| [`restart-payload-key-unavailable`](#show-stats-packet-processing-action-failure-metadata-restart-payload-key-unavailable) | The number of times the SVR2 payload key could not be primed into the first metadata packet after a restart/path-migration notification |
 | [`reverse-buffer-allocation`](#show-stats-packet-processing-action-failure-metadata-reverse-buffer-allocation) | The number of times reverse metadata packet was not sent due to a lack of buffers |
 | [`session-health-check-buffer-allocation`](#show-stats-packet-processing-action-failure-metadata-session-health-check-buffer-allocation) | The number of times session health check acknowledgement packet was not sent due to a lack of buffers |
 | [`session-health-check-timeout`](#show-stats-packet-processing-action-failure-metadata-session-health-check-timeout) | Number of packets sent with session-health-check attribute in attempt to restore a stuck session |
@@ -60811,6 +61123,33 @@ The number of packets dropped with unknown forced-drop reason
 
 ```
 show stats packet-processing action failure metadata received-unknown-forced-drop-reason [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure metadata restart-payload-key-unavailable`
+
+The number of times the SVR2 payload key could not be primed into the first metadata packet after a restart/path-migration notification
+
+#### Usage
+
+```
+show stats packet-processing action failure metadata restart-payload-key-unavailable [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -62599,6 +62938,8 @@ show stats packet-processing action success aes [core <core>] [port <port>] [sin
 | [`payload-encryption`](#show-stats-packet-processing-action-success-aes-payload-encryption) | The number of packets with payload successfully encrypted |
 | [`payload-key-generated`](#show-stats-packet-processing-action-success-aes-payload-key-generated) | The number of per-session payload keys generated. |
 | [`payload-key-learned`](#show-stats-packet-processing-action-success-aes-payload-key-learned) | The number of per-session payload keys learned from the peer. |
+| [`per-peer-metadata-key-selected`](#show-stats-packet-processing-action-success-aes-per-peer-metadata-key-selected) | The number of packets with metadata successfully decrypted using a per-peer metadata key |
+| [`per-peer-metadata-key-skipped`](#show-stats-packet-processing-action-success-aes-per-peer-metadata-key-skipped) | The number of SVR2 metadata packets requiring no per-peer key lookup (global key used) |
 
 ## `show stats packet-processing action success aes metadata-decryption`
 
@@ -62824,6 +63165,60 @@ The number of per-session payload keys learned from the peer.
 
 ```
 show stats packet-processing action success aes payload-key-learned [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action success aes per-peer-metadata-key-selected`
+
+The number of packets with metadata successfully decrypted using a per-peer metadata key
+
+#### Usage
+
+```
+show stats packet-processing action success aes per-peer-metadata-key-selected [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action success aes per-peer-metadata-key-skipped`
+
+The number of SVR2 metadata packets requiring no per-peer key lookup (global key used)
+
+#### Usage
+
+```
+show stats packet-processing action success aes per-peer-metadata-key-skipped [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -83481,6 +83876,487 @@ show stats routing-agent install-route [since <since>] [force] [router <router>]
 | ---- | ----------- |
 | verbosity | detail \| summary \| debug (default: detail) |
 
+## `show stats security-manager`
+
+Stats pertaining to Security Manager key storage and FastLane programming.
+
+#### Usage
+
+```
+show stats security-manager [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`peer-metadata-key`](#show-stats-security-manager-peer-metadata-key) | Stats for peer metadata key storage and FastLane programming. |
+
+## `show stats security-manager peer-metadata-key`
+
+Stats for peer metadata key storage and FastLane programming.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`fastlane`](#show-stats-security-manager-peer-metadata-key-fastlane) | Stats for programming peer metadata keys into FastLane. |
+| [`store`](#show-stats-security-manager-peer-metadata-key-store) | Stats for peer metadata key storage operations. |
+
+## `show stats security-manager peer-metadata-key fastlane`
+
+Stats for programming peer metadata keys into FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`add`](#show-stats-security-manager-peer-metadata-key-fastlane-add) | Stats for adding peer metadata key policies to FastLane. |
+| [`remove`](#show-stats-security-manager-peer-metadata-key-fastlane-remove) | Stats for removing peer metadata key policies from FastLane. |
+
+## `show stats security-manager peer-metadata-key fastlane add`
+
+Stats for adding peer metadata key policies to FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`failure`](#show-stats-security-manager-peer-metadata-key-fastlane-add-failure) | Peer metadata key add batches rejected by FastLane or failed during dispatch. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-fastlane-add-success) | Peer metadata key add batches accepted by FastLane. |
+
+## `show stats security-manager peer-metadata-key fastlane add failure`
+
+Peer metadata key add batches rejected by FastLane or failed during dispatch.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add failure [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key fastlane add success`
+
+Peer metadata key add batches accepted by FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key fastlane remove`
+
+Stats for removing peer metadata key policies from FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane remove [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`error`](#show-stats-security-manager-peer-metadata-key-fastlane-remove-error) | Peer metadata key remove messages that failed during FastLane dispatch. |
+
+## `show stats security-manager peer-metadata-key fastlane remove error`
+
+Peer metadata key remove messages that failed during FastLane dispatch.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane remove error [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store`
+
+Stats for peer metadata key storage operations.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`add`](#show-stats-security-manager-peer-metadata-key-store-add) | Stats for adding peer metadata keys to the security key store. |
+| [`policy-index-failure`](#show-stats-security-manager-peer-metadata-key-store-policy-index-failure) | Failures to allocate a policy index while adding peer metadata keys. |
+| [`remove`](#show-stats-security-manager-peer-metadata-key-store-remove) | Stats for removing peer metadata keys from the security key store. |
+
+## `show stats security-manager peer-metadata-key store add`
+
+Stats for adding peer metadata keys to the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`duplicate`](#show-stats-security-manager-peer-metadata-key-store-add-duplicate) | Peer metadata key add requests ignored because the rekey index already exists. |
+| [`invalid-index`](#show-stats-security-manager-peer-metadata-key-store-add-invalid-index) | Peer metadata key add requests rejected because the rekey index is invalid. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-store-add-success) | Peer metadata keys added to the security key store. |
+
+## `show stats security-manager peer-metadata-key store add duplicate`
+
+Peer metadata key add requests ignored because the rekey index already exists.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store add invalid-index`
+
+Peer metadata key add requests rejected because the rekey index is invalid.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add invalid-index [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store add success`
+
+Peer metadata keys added to the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store policy-index-failure`
+
+Failures to allocate a policy index while adding peer metadata keys.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store policy-index-failure [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store remove`
+
+Stats for removing peer metadata keys from the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`miss`](#show-stats-security-manager-peer-metadata-key-store-remove-miss) | Peer metadata key remove requests that found no matching key material. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-store-remove-success) | Peer metadata key remove requests that found stored key material. |
+
+## `show stats security-manager peer-metadata-key store remove miss`
+
+Peer metadata key remove requests that found no matching key material.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove miss [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store remove success`
+
+Peer metadata key remove requests that found stored key material.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
 ## `show stats service-area`
 
 Stats pertaining to the Service Area
@@ -85725,6 +86601,7 @@ show stats service-area mist-events [since <since>] [force] [router <router>] [n
 | ------- | ----------- |
 | [`failed`](#show-stats-service-area-mist-events-failed) | Number of events failed to send to mist cloud (count) (in-memory) |
 | [`sent`](#show-stats-service-area-mist-events-sent) | Number of events sent to mist cloud successfully (count) (in-memory) |
+| [`suppressed-empty-classification`](#show-stats-service-area-mist-events-suppressed-empty-classification) | Number of EWF block events suppressed because application, category, and subcategory are all empty. Suppression does not change the access-policy denial or packet disposition. (count) (in-memory) |
 
 ## `show stats service-area mist-events failed`
 
@@ -85763,6 +86640,34 @@ Number of events sent to mist cloud successfully (count) (in-memory)
 
 ```
 show stats service-area mist-events sent [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+#### Description
+
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+
+## `show stats service-area mist-events suppressed-empty-classification`
+
+Number of EWF block events suppressed because application, category, and subcategory are all empty. Suppression does not change the access-policy denial or packet disposition. (count) (in-memory)
+
+#### Usage
+
+```
+show stats service-area mist-events suppressed-empty-classification [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -85858,9 +86763,12 @@ show stats service-area received [since <since>] [force] [router <router>] [node
 | [`packets-with-stale-flow-hit`](#show-stats-service-area-received-packets-with-stale-flow-hit) | Number of packets that are dropped when received after a flow hit and have no associated sessions with it |
 | [`packets-with-stale-flow-move-keep-alive`](#show-stats-service-area-received-packets-with-stale-flow-move-keep-alive) | Number of packets that are discarded when received with stale flow-move keep-alive and have no associated flows with it (in-memory) |
 | [`packets-with-stale-reverse-metadata`](#show-stats-service-area-received-packets-with-stale-reverse-metadata) | Number of packets that are dropped when received with stale reverse metadata and have no associated flows with it |
+| [`per-peer-metadata-key-consumer-miss`](#show-stats-service-area-received-per-peer-metadata-key-consumer-miss) | Number of per-peer metadata key lookups that missed while building service-area fabric actions |
+| [`per-peer-metadata-key-fallback-to-all-peers`](#show-stats-service-area-received-per-peer-metadata-key-fallback-to-all-peers) | Number of per-peer metadata key misses that fell back to the all-peers metadata key |
 | [`reverse-metadata-process-failure`](#show-stats-service-area-received-reverse-metadata-process-failure) | Number of reverse metadata packets that could not be processed |
 | [`reverse-metadata-wayport-range-miss`](#show-stats-service-area-received-reverse-metadata-wayport-range-miss) | Number of packets with reverse metadata that missed the waypoint range |
 | [`reverse-packets-for-stuck-pinhole-session`](#show-stats-service-area-received-reverse-packets-for-stuck-pinhole-session) | Number of packets received in reverse direction for stuck outbound-only session |
+| [`session-collision-asymmetry`](#show-stats-service-area-received-session-collision-asymmetry) | Number of packets from an unexpected peer, likely due to network asymmetry |
 | [`session-collision-change-direction`](#show-stats-service-area-received-session-collision-change-direction) | Number of packets matching an existing session that force a change in session direction |
 | [`session-collision-ignore-drop`](#show-stats-service-area-received-session-collision-ignore-drop) | Number of packets matching an existing session are dropped because of a mismatched service |
 | [`session-collision-ignored`](#show-stats-service-area-received-session-collision-ignored) | Number of packets matching an existing session that do not require any changes to the session |
@@ -85870,6 +86778,8 @@ show stats service-area received [since <since>] [force] [router <router>] [node
 | [`source-lookup-bad-shared-mem-entry`](#show-stats-service-area-received-source-lookup-bad-shared-mem-entry) | Number of packets that had an invalid shared memory entry for source lookup |
 | [`source-nat-not-allocated`](#show-stats-service-area-received-source-nat-not-allocated) | Number of sessions that should apply source-nat but did not allocate a nat-port |
 | [`stale-inline-session-collision-packets`](#show-stats-service-area-received-stale-inline-session-collision-packets) | Number of packets received for an existing session with a conflicting session id for a session that has already been removed |
+| [`stale-peer-session-packets`](#show-stats-service-area-received-stale-peer-session-packets) | The number of packets received from a peer for a stale local session |
+| [`stale-session-removed`](#show-stats-service-area-received-stale-session-removed) | Number of local sessions removed because a peer signaled in packet metadata that they are stale |
 | [`summary-service-denied-by-access-policy`](#show-stats-service-area-received-summary-service-denied-by-access-policy) | Number of packets dropped for an incoming summary service due to a local access-policy denial |
 | [`summary-service-not-found`](#show-stats-service-area-received-summary-service-not-found) | Number of packets dropped for an incoming summary service due to local service not found |
 | [`unknown-metadata-wayport-range-miss`](#show-stats-service-area-received-unknown-metadata-wayport-range-miss) | Number of packets with unknown metadata that missed the waypoint range |
@@ -87227,6 +88137,56 @@ show stats service-area received packets-with-stale-reverse-metadata [since <sin
 | ---- | ----------- |
 | verbosity | detail \| summary \| debug (default: detail) |
 
+## `show stats service-area received per-peer-metadata-key-consumer-miss`
+
+Number of per-peer metadata key lookups that missed while building service-area fabric actions
+
+#### Usage
+
+```
+show stats service-area received per-peer-metadata-key-consumer-miss [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received per-peer-metadata-key-fallback-to-all-peers`
+
+Number of per-peer metadata key misses that fell back to the all-peers metadata key
+
+#### Usage
+
+```
+show stats service-area received per-peer-metadata-key-fallback-to-all-peers [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
 ## `show stats service-area received reverse-metadata-process-failure`
 
 Number of reverse metadata packets that could not be processed
@@ -87285,6 +88245,31 @@ Number of packets received in reverse direction for stuck outbound-only session
 
 ```
 show stats service-area received reverse-packets-for-stuck-pinhole-session [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received session-collision-asymmetry`
+
+Number of packets from an unexpected peer, likely due to network asymmetry
+
+#### Usage
+
+```
+show stats service-area received session-collision-asymmetry [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -87510,6 +88495,56 @@ Number of packets received for an existing session with a conflicting session id
 
 ```
 show stats service-area received stale-inline-session-collision-packets [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received stale-peer-session-packets`
+
+The number of packets received from a peer for a stale local session
+
+#### Usage
+
+```
+show stats service-area received stale-peer-session-packets [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received stale-session-removed`
+
+Number of local sessions removed because a peer signaled in packet metadata that they are stale
+
+#### Usage
+
+```
+show stats service-area received stale-session-removed [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments

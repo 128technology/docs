@@ -181,7 +181,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-66631 LLDP Not Transmitted on Bond Member Interfaces:** Resolved an issue where, after upgrading, LLDP advertisements were not transmitted on bond member interfaces, so neighboring switches no longer detected the SSR as an LLDP neighbor. The parent bond interface is now identified correctly, and LLDP is transmitted on each bond member.
 ------
-- **I95-66687 Per-Peer Metadata Key Support for SVRv2:** Added per-peer SVRv2 metadata key negotiation, isolating key handling for each peer and improving recovery across peer and HA restarts.
+- **I95-66687 Per-Peer Metadata Key Support for ESKM:** Added per-peer ESKM metadata key negotiation, isolating key handling for each peer and improving recovery across peer and HA restarts.
 ------
 - **I95-66697 Certificate Name Uniqueness Validation:** Configuration validation now covers trusted CA certificates configured at the router level and requires certificate names to be unique across client and CA certificates.
 ------
@@ -203,7 +203,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-66848 BGP Routes Marked Inaccessible With Third-Party Next Hops:** Resolved an issue where BGP routes whose next hop resolved recursively through another iBGP route were marked inaccessible. Recursive next-hop resolution over BGP routes is now rejected only for configured BGP neighbors.
 ------
-- **I95-66889 Standby Node Without an SVRv2 Metadata Key After a Simultaneous HA Reboot:** Resolved an issue where, when both nodes of an SVRv2 HA router rebooted at the same time, the standby node could fail to receive the metadata key from the leader and remain without a key indefinitely. The standby node now retries the metadata key request until it receives a key or becomes the leader.
+- **I95-66889 Standby Node Without an ESKM Metadata Key After a Simultaneous HA Reboot:** Resolved an issue where, when both nodes of an ESKM HA router rebooted at the same time, the standby node could fail to receive the metadata key from the leader and remain without a key indefinitely. The standby node now retries the metadata key request until it receives a key or becomes the leader.
 ------
 - **I95-66890 ESKM Peering Lost After a Restart Following a Failed Certificate Renewal:** Resolved an issue where, after a custom ESKM peering certificate was deleted and its renewal failed, the router could pair the default certificate with the remaining custom private key, causing peering to fail after a restart. The router now always uses a matching certificate and private key pair.
 ------
@@ -229,7 +229,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-66947 Tech-Support Downloads Lacked Node Scoping and Manifest Validation:** Resolved an issue where users with configuration write access scoped to a subset of routers could download tech-support information for other nodes, and manifest names were not validated against path traversal. Tech-support downloads now enforce node-scoped configuration write authorization and accept only manifest file names.
 ------
-- **I95-66988 SVRv2 Metadata Key Unnecessarily Rotated During HA Failover:** Resolved an issue where an HA failover caused the new leader to generate a new SVRv2 metadata key, even though the key synchronized from the previous leader was still valid. The synchronized key is now preserved during failover.
+- **I95-66988 ESKM Metadata Key Unnecessarily Rotated During HA Failover:** Resolved an issue where an HA failover caused the new leader to generate a new ESKM metadata key, even though the key synchronized from the previous leader was still valid. The synchronized key is now preserved during failover.
 ------
 - **I95-67005 Access-Control Profile Not Selectable for SNMPv3 Traps in the GUI:** Resolved an issue where the Access-Control Profile could not be selected when configuring SNMPv3 notification receivers in the GUI, preventing the configuration from being validated and committed. The Access-Control Profile selector is now available.
 ------
@@ -245,7 +245,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-67146 Libreswan Update for the IPsec Client:** Libreswan has been updated to version 4.15. Automated IPsec client tests now verify the installed Libreswan version against the version required by the `128T-ipsec-client` package.
 ------
-- **I95-67249 Reverse Traffic Dropped After an SVRv2 AES-GCM Key Change:** Resolved an issue where, with SVRv2 and AES-GCM encryption, most reverse-direction traffic was dropped after both peers selected different keys with the same key index. The decryption context is now rebuilt from the current encryption key in this case.
+- **I95-67249 Reverse Traffic Dropped After an ESKM AES-GCM Key Change:** Resolved an issue where, with ESKM and AES-GCM encryption, most reverse-direction traffic was dropped after both peers selected different keys with the same key index. The decryption context is now rebuilt from the current encryption key in this case.
 ------
 - **WAN-4298 VRRP Fails When Using Different Ports on Each Node:** Resolved an issue where configuring a redundant interface in Mist with a different port on each node (for example, `ge-0/0/2,ge-1/0/3`) assigned a different VRID to each node, preventing the VRRP group from forming and leaving both interfaces active. Non-symmetrical redundant port configurations are now supported.
 ------
