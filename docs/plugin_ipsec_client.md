@@ -9,6 +9,12 @@ The 128T-ipsec-client plugin provides a way to send and encrypt traffic to IPsec
 The instructions for installing and managing the plugin can be found [here](plugin_intro.md#installation-and-management).
 :::
 
+:::important Upgrading from SSR 6.x to SSR 7.0.x
+When you upgrade the conductor to SSR 7.0.x, the IPsec Client plugin upgrades to version 5.0, which no longer supports the `modp1024` (`dh2`) and `dh22` groups. Tunnels that rely on these groups go down after the upgrade and cannot re-form.
+
+Before you upgrade, install IPsec Client plugin version 4.2.0 on the conductor. Running `validate` or `commit` then reports every `ipsec-profile` that uses an unsupported group. Replace those groups with supported ones, such as `modp2048`, and confirm that your tunnels are stable before you upgrade. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading to SSR 7.0](/kb/2026/12/02/PLUGIN-2782).
+:::
+
 ## Configuration
 
 The IPsec plugin setup has the following key parts to the configuration.
@@ -815,6 +821,10 @@ Support for install and upgrade of a customized upstream Linux-based SSR OS dist
 On conductor, the plugin will auto upgrade to this version when upgrading from 6.x to 7.x version of SSR software. In addition, all routers will also be auto upgraded to their respective Oracle Linux 7 or Oracle Linux 9 plugin version depending on the SSR version running on the device.
 :::
 
+:::caution
+This release removes support for the `modp1024` (`dh2`) and `dh22` groups, which were deprecated in [release 4.1.0](#release-410). Before you upgrade to SSR 7.0.x, use plugin version 4.2.0 to find and replace these groups. For the procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading to SSR 7.0](/kb/2026/12/02/PLUGIN-2782).
+:::
+
 
 **Release Date:** Oct 13, 2025
 
@@ -826,6 +836,10 @@ On conductor, the plugin will auto upgrade to this version when upgrading from 6
 
 - **PLUGIN-3014** Add debug log-level in configuration per router for simplified troubleshooting
 - **PLUGIN-3016** Improve tunnel status monitoring and reporting of issues through existing state commands
+
+:::note
+This release reports every `ipsec-profile` that uses a group unsupported in plugin version 5.0, such as `modp1024`, when you run `validate` or `commit` on the conductor. Install this version before you upgrade to SSR 7.0.x. For details, see [Remove Deprecated IPsec Algorithms Before Upgrading to SSR 7.0](/kb/2026/12/02/PLUGIN-2782).
+:::
 
 #### Issues Fixed
 

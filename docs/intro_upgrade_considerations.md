@@ -31,6 +31,14 @@ If your conductor is currently running SSR version 6.3.5+, you may upgrade to 7.
 **Routers that are being upgraded to 7.x DO NOT have to make a transitional upgrade step. The transitional upgrade through 6.3.5-6.3.7 applies ONLY to Conductor. Routers can be upgraded directly from pre-7.x to 7.x.**
 :::
 
+:::warning
+**IPsec Client Plugin Upgrades to 7.0.x**
+
+When you upgrade the conductor from SSR 6.x to SSR 7.0.x, the [IPsec Client plugin](plugin_ipsec_client.md) upgrades to version 5.0, which no longer supports the `modp1024` (`dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form.
+
+Before you upgrade, install IPsec Client plugin version 4.2.0, review the deprecation warnings that `validate` or `commit` reports, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading to SSR 7.0](/kb/2026/12/02/PLUGIN-2782).
+:::
+
 ### Upgrade Installer
 For software versions prior to 6.3.0, before **upgrading or installing**, update the Installer to the latest version. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time. 
 
