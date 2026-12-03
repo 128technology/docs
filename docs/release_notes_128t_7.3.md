@@ -91,7 +91,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-63344 CA Certificate Management available per router:** Certificate management is now available on a per router level, allowing the user to access both the `trusted-ca-certificate` list and the `certificate-revocation` list.
 ------
-- **I95-64098 Asymetric Session Routing Support:** SSR Hub and spoke deployments now provide support for asymetric routing of sessions. Where earlier versions could potentially see higher latency or a decreased session setup rate, this change keeps directionality and session ID consistent while adapting to the asymmetry imposed by the network. For more information, see [insert new location here].
+- **I95-64098 Asymmetric Session Routing Support:** SSR Hub and spoke deployments now provide support for asymmetric routing of sessions. Where earlier versions could potentially see higher latency or a decreased session setup rate, this change keeps directionality and session ID consistent while adapting to the asymmetry imposed by the network. For more information, see [Asymmetric Session Routing](config-asym-session-routing.md).
 ------
 - **I95-65987 Per-Peer Metadata Encryption:** The metadata key has been expanded to be unique per peer. This provides additional security for each spoke if one spoke is compromised. For additonal information, see [insert new location here].
 ------

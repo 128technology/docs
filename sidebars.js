@@ -406,6 +406,7 @@ module.exports = {
         "type": "category",
         "label": "Network Features",
         "items": [
+          "config-asym-session-routing",
           "config_proxy_server",
           "config_dhcp",
           "config_prefix_delegation",
