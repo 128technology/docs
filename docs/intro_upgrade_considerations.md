@@ -6,9 +6,9 @@ sidebar_label: Upgrade Considerations
 Before upgrading, please review the following information.
 
 :::important
-After installing / upgrading to SSR 7.1.3, downgrading *to an earlier version* of SSR software where Configuration Integrity (CI) is not available is NOT supported. 
+After installing / upgrading to SSR 7.1.3, downgrading *to an earlier version* of SSR software where Configuration Integrity (CI) is not available is NOT supported.
 
-Rollback to the previously installed version of software *is* supported.  
+Rollback to the previously installed version of software *is* supported.
 :::
 
 :::warning
@@ -32,18 +32,18 @@ If your conductor is currently running SSR version 6.3.5+, you may upgrade to 7.
 :::
 
 :::warning
-**IPsec Client Plugin Upgrades to 7.0.x**
+**IPsec Client Plugin Deprecated Algorithms**
 
-When you upgrade the conductor from SSR 6.x to SSR 7.0.x, the [IPsec Client plugin](plugin_ipsec_client.md) upgrades to version 5.0, which no longer supports the `modp1024` (`dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form.
+If you use the [IPsec Client plugin](plugin_ipsec_client.md), any SSR upgrade can affect your IPsec tunnels. During an SSR upgrade, plugins automatically upgrade to the latest version available for the target release, and newer IPsec Client plugin versions no longer support the `modp1024` (`dh2`) and `dh22` groups. Tunnels that rely on these groups can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
 
-Before you upgrade, install IPsec Client plugin version 4.2.0, review the deprecation warnings that `validate` or `commit` reports, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading to SSR 7.0](/kb/2026/12/02/PLUGIN-2782).
+Before any SSR upgrade, install IPsec Client plugin version 4.2.0, review the deprecation warnings that `validate` or `commit` reports, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
 :::
 
 ### Upgrade Installer
-For software versions prior to 6.3.0, before **upgrading or installing**, update the Installer to the latest version. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time. 
+For software versions prior to 6.3.0, before **upgrading or installing**, update the Installer to the latest version. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time.
 
 ### Rollback Considerations
-With an upgrade or installation of SSR v6.3.0, conductor rollbacks are performed using the `request system software revert` command from the conductor's PCLI. On routers, it is recommended that upgrades are performed from the conductor's GUI. Router rollbacks must be performed from the PCLI. 
+With an upgrade or installation of SSR v6.3.0, conductor rollbacks are performed using the `request system software revert` command from the conductor's PCLI. On routers, it is recommended that upgrades are performed from the conductor's GUI. Router rollbacks must be performed from the PCLI.
 
 Beginning with SSR v6.3.0, the use of the interactive installer is not supported, or necessary. Software installation and upgrade activities are supported from the GUI or PCLI; rollback activities can only be performed from the PCLI.
 
