@@ -2,12 +2,85 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://docs.128technology.com/kb</id>
     <title>SSR Knowledge Base Articles</title>
-    <updated>2026-11-23T00:00:00.000Z</updated>
+    <updated>2026-12-02T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://docs.128technology.com/kb"/>
     <subtitle>Session Smart Router Knowledge Base Articles</subtitle>
     <icon>https://docs.128technology.com/img/favicon.ico</icon>
     <rights>Copyright © 2026 Juniper Networks, Inc.</rights>
+    <entry>
+        <title type="html"><![CDATA[Remove Deprecated IPsec Algorithms Before Upgrading SSR]]></title>
+        <id>https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782</id>
+        <link href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[When you upgrade SSR software, the IPsec Client plugin automatically upgrades to the latest version available for the target release. Newer plugin versions no longer support the modp1024 (also known as dh2) and dh22 groups. If any ipsec-profile still uses these groups, the affected tunnels can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, including upgrades within a major release (for example, from 6.2 to 6.3.x) as well as from 6.x to 7.x. If you use IPsec, install IPsec Client plugin 4.2.0 and remove these groups before you upgrade.]]></summary>
+        <content type="html"><![CDATA[<p>When you upgrade SSR software, the IPsec Client plugin automatically upgrades to the latest version available for the target release. Newer plugin versions no longer support the <code>modp1024</code> (also known as <code>dh2</code>) and <code>dh22</code> groups. If any <code>ipsec-profile</code> still uses these groups, the affected tunnels can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, including upgrades within a major release (for example, from 6.2 to 6.3.x) as well as from 6.x to 7.x. If you use IPsec, install IPsec Client plugin 4.2.0 and remove these groups before you upgrade.</p>
+<p><strong>Issue ID:</strong> PLUGIN-2782
+<strong>Last Updated:</strong> 2026-12-02
+<strong>Deprecated in Plugin Version:</strong> 128T-ipsec-client 4.1.0
+<strong>Applies To:</strong> Any SSR upgrade on a deployment that uses the IPsec Client plugin</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="symptom">Symptom<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#symptom" class="hash-link" aria-label="Direct link to Symptom" title="Direct link to Symptom" translate="no">​</a></h2>
+<p>After an SSR upgrade, IPsec tunnels that negotiated <code>modp1024</code> or <code>dh22</code> fail to come up and report <code>Down Reason: Tunnel settings mismatch</code>. For example output and log messages, see <a class="" href="https://docs.128technology.com/kb/2024/12/12/PLUGIN-2835">IPSec algorithms dh2 (modp1024) and dh22 are being deprecated</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cause">Cause<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#cause" class="hash-link" aria-label="Direct link to Cause" title="Direct link to Cause" translate="no">​</a></h2>
+<p>Plugin version 4.1.0 deprecated the <code>modp1024</code> (also known as <code>dh2</code>) and <code>dh22</code> groups, and later plugin versions remove them; for background, see <a class="" href="https://docs.128technology.com/kb/2024/12/12/PLUGIN-2835">IPSec algorithms dh2 (modp1024) and dh22 are being deprecated</a>. Plugins upgrade automatically during an SSR upgrade: The conductor moves to the latest plugin version for its new release, and each router receives the corresponding plugin version for its SSR release. Because of this, any SSR upgrade, not only an upgrade from 6.x to 7.x, can bring in a plugin version that no longer offers these groups during negotiation.</p>
+<p>Plugin version 4.2.0 reports every unsupported group in your configuration when you run <code>validate</code> or <code>commit</code> on the conductor. This lets you find and fix them while your existing tunnels are still working.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="workaround">Workaround<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#workaround" class="hash-link" aria-label="Direct link to Workaround" title="Direct link to Workaround" translate="no">​</a></h2>
+<p>If your deployment uses the IPsec Client plugin, complete the following procedure on your current SSR release <strong>before</strong> any SSR upgrade. Make the configuration changes during a maintenance window, because a change to an <code>ipsec-profile</code> restarts the affected tunnels.</p>
+<div class="theme-admonition theme-admonition-important admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>important</div><div class="admonitionContent_BuS1"><p>Upgrade the plugin to 4.2.0 and cut over every tunnel until no deprecation warnings remain before you start the SSR upgrade. Do not plan to correct the configuration after the upgrade: Tunnels that still rely on <code>modp1024</code> or <code>dh22</code> go down as soon as the plugin upgrades and stay down until the configuration is fixed.</p></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-install-ipsec-client-plugin-420-on-each-conductor-node">1. Install IPsec Client Plugin 4.2.0 On Each Conductor Node<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#1-install-ipsec-client-plugin-420-on-each-conductor-node" class="hash-link" aria-label="Direct link to 1. Install IPsec Client Plugin 4.2.0 On Each Conductor Node" title="Direct link to 1. Install IPsec Client Plugin 4.2.0 On Each Conductor Node" translate="no">​</a></h3>
+<p>Check the available versions of the plugin:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">show plugins available name 128T-ipsec-client</span><br></div></code></pre></div></div>
+<p>Install version 4.2.0 on the conductor. Use the version string that <code>show plugins available</code> reports:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">manage plugin install 128T-ipsec-client &lt;version&gt;</span><br></div></code></pre></div></div>
+<p>You can also install the plugin from the conductor GUI; see <a class="" href="https://docs.128technology.com/docs/plugin_intro#installation-and-management">Installation and Management</a>.</p>
+<p>After the installation completes, restart the SSR service on each conductor node so the plugin takes effect:</p>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">systemctl restart 128T</span><br></div></code></pre></div></div>
+<p>On a high-availability conductor, restart one node at a time. Wait until the first node is fully operational before you restart the second.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-keep-your-existing-ipsec-configuration">2. Keep Your Existing IPsec Configuration<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#2-keep-your-existing-ipsec-configuration" class="hash-link" aria-label="Direct link to 2. Keep Your Existing IPsec Configuration" title="Direct link to 2. Keep Your Existing IPsec Configuration" translate="no">​</a></h3>
+<p>Do not change your <code>ipsec-profile</code> configuration yet. Plugin 4.2.0 still supports <code>modp1024</code> and <code>dh22</code>, so your existing tunnels continue to work after the conductor restarts.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-review-the-deprecation-warnings">3. Review The Deprecation Warnings<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#3-review-the-deprecation-warnings" class="hash-link" aria-label="Direct link to 3. Review The Deprecation Warnings" title="Direct link to 3. Review The Deprecation Warnings" translate="no">​</a></h3>
+<p>On the conductor, run <code>validate</code> (or <code>commit</code>) to display warnings for every <code>ipsec-profile</code> that uses an unsupported group:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">validate</span><br></div></code></pre></div></div>
+<p>The output includes a warning for each affected field, similar to:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">At .../ipsec-profile/&lt;name&gt;/ike-modp:</span><br></div><div class="token-line" style="color:#bfc7d5"><span class="token plain">ike-modp group 'modp1024' is not supported, please select a more secure modp group.</span><br></div><div class="token-line" style="color:#bfc7d5"><span class="token plain">At .../ipsec-profile/&lt;name&gt;/phase2-modp:</span><br></div><div class="token-line" style="color:#bfc7d5"><span class="token plain">phase2-modp group 'modp1024' is not supported, please select a more secure modp group.</span><br></div></code></pre></div></div>
+<p>Note each router and <code>ipsec-profile</code> that the warnings identify. Profiles that use <code>dh22</code> produce similar warnings.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-cut-over-to-supported-algorithms">4. Cut Over To Supported Algorithms<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#4-cut-over-to-supported-algorithms" class="hash-link" aria-label="Direct link to 4. Cut Over To Supported Algorithms" title="Direct link to 4. Cut Over To Supported Algorithms" translate="no">​</a></h3>
+<p>For each affected profile:</p>
+<ol>
+<li class="">Work with your IPsec provider, or the administrator of the remote IPsec endpoint, to enable a stronger group on the remote endpoint, such as <code>modp2048</code>. Make sure the remote endpoint accepts the new group before you change the router.</li>
+<li class="">Replace <code>modp1024</code> or <code>dh22</code> in the <code>ike-modp</code> and <code>phase2-modp</code> fields, and in any <code>additional-ike-algorithms</code> entries, with a supported group. For configuration examples, including how to offer multiple algorithms during the transition, see the Solution section of <a class="" href="https://docs.128technology.com/kb/2024/12/12/PLUGIN-2835#solution">IPSec algorithms dh2 (modp1024) and dh22 are being deprecated</a>.</li>
+<li class="">Run <code>validate</code> again. Repeat these steps until no IPsec deprecation warnings remain, then <code>commit</code>.</li>
+<li class="">After the tunnels are verified on the new group (see <a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#5-verify-tunnels-across-the-authority" class="">step 5</a>), remove <code>modp1024</code> and <code>dh22</code> from the remote endpoint as well, so that neither side offers the deprecated groups.</li>
+</ol>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>tip</div><div class="admonitionContent_BuS1"><p>To limit the impact of a mismatch, cut over one router or a small group of routers at a time, and verify their tunnels before you continue.</p></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="5-verify-tunnels-across-the-authority">5. Verify Tunnels Across The Authority<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#5-verify-tunnels-across-the-authority" class="hash-link" aria-label="Direct link to 5. Verify Tunnels Across The Authority" title="Direct link to 5. Verify Tunnels Across The Authority" translate="no">​</a></h3>
+<p>After the commit, confirm that every IPsec tunnel in the authority is up with the new configuration:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">show plugins state router &lt;router&gt; detail 128T-ipsec-client</span><br></div></code></pre></div></div>
+<p>Each remote should report <code>Tunnel Status:Up</code>, and the <code>IKE Algorithm Elected</code> value should show the new group.</p>
+<p>The <code>IKE Algorithm Elected</code> value reflects only the IKE (phase 1) negotiation. A mismatch in <code>phase2-modp</code> might not surface until the IPsec security association rekeys. Keep the tunnels running until both of the following rekeys complete successfully, and confirm that each tunnel is still <code>Up</code> afterward:</p>
+<ul>
+<li class="">The IKE rekey, after <code>ike-lifetime</code> elapses (1 hour in the recommended profile).</li>
+<li class="">The IPsec security association rekey, after <code>connection-lifetime</code> elapses (8 hours in the recommended profile).</li>
+</ul>
+<p>If a tunnel goes down with <code>Tunnel settings mismatch</code> at either point, the remote endpoint does not accept the new group. Fix the mismatch before you upgrade.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="6-upgrade-the-ssr-software">6. Upgrade The SSR Software<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#6-upgrade-the-ssr-software" class="hash-link" aria-label="Direct link to 6. Upgrade The SSR Software" title="Direct link to 6. Upgrade The SSR Software" translate="no">​</a></h3>
+<p>When the configuration has no IPsec deprecation warnings and all tunnels have rekeyed successfully, upgrade to your target SSR release, such as 6.3.x or 7.0.6. Upgrade the conductor first, and then the routers. During the upgrade, the IPsec Client plugin upgrades automatically to the latest version for the target release. For the upgrade procedures, see:</p>
+<ul>
+<li class=""><a class="" href="https://docs.128technology.com/docs/upgrade_ibu_conductor">Upgrading the Conductor</a></li>
+<li class=""><a class="" href="https://docs.128technology.com/docs/upgrade_router">Upgrading a Router</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="resolution">Resolution<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#resolution" class="hash-link" aria-label="Direct link to Resolution" title="Direct link to Resolution" translate="no">​</a></h2>
+<p>This behavior is intentional: Newer IPsec Client plugin versions, including 5.0 and later, do not support the <code>modp1024</code> (also known as <code>dh2</code>) and <code>dh22</code> groups. Because plugins upgrade automatically with the SSR software, remove these groups from your configuration as described in the <a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#workaround" class="">Workaround</a> before any SSR upgrade.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-topics">Related Topics<a href="https://docs.128technology.com/kb/2026/12/02/PLUGIN-2782#related-topics" class="hash-link" aria-label="Direct link to Related Topics" title="Direct link to Related Topics" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="https://docs.128technology.com/docs/plugin_ipsec_client">IPsec Client Plugin</a></li>
+<li class=""><a class="" href="https://docs.128technology.com/kb/2024/12/12/PLUGIN-2835">IPSec algorithms dh2 (modp1024) and dh22 are being deprecated</a></li>
+</ul>]]></content>
+        <category label="ipsec-client" term="ipsec-client"/>
+        <category label="6.2" term="6.2"/>
+        <category label="6.3" term="6.3"/>
+        <category label="7.0" term="7.0"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Intermittent SNAT Traffic Issues After HA Upgrade to SSR 7.0.x]]></title>
         <id>https://docs.128technology.com/kb/2026/11/23/I95-66933</id>
@@ -483,44 +556,5 @@
 </li>
 </ul>]]></content>
         <category label="ipsec-client-3.6.1" term="ipsec-client-3.6.1"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Memory Allocation Exception in Device Disabled Error output]]></title>
-        <id>https://docs.128technology.com/kb/2024/06/25/I95-54838</id>
-        <link href="https://docs.128technology.com/kb/2024/06/25/I95-54838"/>
-        <updated>2024-06-25T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Large systems with multiple CPU's and many interfaces configured may not initialize the configured interfaces.]]></summary>
-        <content type="html"><![CDATA[<p>Large systems with multiple CPU's and many interfaces configured may not initialize the configured interfaces.</p>
-<p><strong>Issue ID:</strong> I95-54838<br>
-<strong>Last Updated:</strong> 2024-06-25<br>
-<strong>Introduced in SSR Version:</strong> 6.2.3</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="problem">Problem<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#problem" class="hash-link" aria-label="Direct link to Problem" title="Direct link to Problem" translate="no">​</a></h3>
-<p>Large systems with multiple CPU's and many interfaces configured may not initialize the configured interfaces. A large system in this context is one with a core count greater than 30, and more than 10 interfaces. These systems may not initialize the configured interfaces, resulting in a <code>MemoryAllocationException</code> in the <code>Device Disabled Error Reason</code> section of the <code>show device-interface detail</code> command output.</p>
-<p>Currently known systems exhibiting this issue are the <strong>SSR1500</strong>, <strong>Dell 7515</strong>, and <strong>AWS c5.18xlarge</strong>, running SSR software version 6.2.3 or greater. Currently deployed SSR1500's running earlier versions of software will experience this issue when they are upgraded to version 6.2.3 or greater.</p>
-<p>This issue is under investigation and will be resolved in a future release.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="release-notes">Release Notes<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#release-notes" class="hash-link" aria-label="Direct link to Release Notes" title="Direct link to Release Notes" translate="no">​</a></h3>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="severity">Severity<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#severity" class="hash-link" aria-label="Direct link to Severity" title="Direct link to Severity" translate="no">​</a></h3>
-<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Details</summary><div><div class="collapsibleContent_i85q"><p>The potential impact of a software defect if encountered. Severity levels are:</p><ul>
-<li class="">Critical: Could severely affect service, capacity/traffic, and maintenance capabilities. May have a prolonged impact to the entire system.</li>
-<li class="">Major: Could seriously affect system operation, maintenance, administration and related tasks.</li>
-<li class="">Minor: Would not significantly impair the functioning or affect service.</li>
-</ul></div></div></details>
-<p>Major</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="status">Status<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#status" class="hash-link" aria-label="Direct link to Status" title="Direct link to Status" translate="no">​</a></h3>
-<p>Open</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="resolved-in">Resolved In<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#resolved-in" class="hash-link" aria-label="Direct link to Resolved In" title="Direct link to Resolved In" translate="no">​</a></h3>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="product">Product<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#product" class="hash-link" aria-label="Direct link to Product" title="Direct link to Product" translate="no">​</a></h3>
-<p>AWS SSR Third-party</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="functional-area">Functional Area<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#functional-area" class="hash-link" aria-label="Direct link to Functional Area" title="Direct link to Functional Area" translate="no">​</a></h3>
-<p>Interface Binding</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="workaround">Workaround<a href="https://docs.128technology.com/kb/2024/06/25/I95-54838#workaround" class="hash-link" aria-label="Direct link to Workaround" title="Direct link to Workaround" translate="no">​</a></h3>
-<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary>Details</summary><div><div class="collapsibleContent_i85q"><p>Juniper may provide a method to temporarily circumvent a problem; workarounds do not exist for all issues.</p></div></div></details>
-<ul>
-<li class=""><strong>SSR1500:</strong> Configure 8 or fewer interfaces.</li>
-<li class=""><strong>Dell R7515:</strong> With hugepages of 31G, configure no more than 4 interfaces. With hugepages of 58G, configure no more that 8 interfaces.</li>
-<li class=""><strong>AWS c5.18xlarge:</strong> Systematically reduce the number of interaces until the remaining interfaces become active.</li>
-</ul>]]></content>
-        <category label="6.2" term="6.2"/>
-        <category label="6.2.3-r2" term="6.2.3-r2"/>
     </entry>
 </feed>
