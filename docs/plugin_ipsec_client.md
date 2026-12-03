@@ -10,9 +10,9 @@ The instructions for installing and managing the plugin can be found [here](plug
 :::
 
 :::important Before Any SSR Upgrade
-When you upgrade SSR software, this plugin automatically upgrades to the latest version available for the target release. Newer plugin versions no longer support the `modp1024` (`dh2`) and `dh22` groups, and tunnels that rely on them can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
+When you upgrade SSR software, this plugin automatically upgrades to the latest version available for the target release. Newer plugin versions no longer support the `modp1024` (also known as `dh2`) and `dh22` groups, and tunnels that rely on them can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
 
-Before any SSR upgrade, install IPsec Client plugin version 4.2.0 on the conductor. Running `validate` or `commit` then reports every `ipsec-profile` that uses an unsupported group. Replace those groups with supported ones, such as `modp2048`, and confirm that your tunnels are stable before you upgrade. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+Before upgrading, install IPsec Client plugin version 4.2.0 on the conductor. Run `validate` or `commit` to generate a list of the `ipsec-profile` instances that use an unsupported group. Replace any unsupported groups with supported groups such as `modp2048`, and confirm your tunnels are stable before beginning the upgrade. See [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782) for the complete procedure.
 :::
 
 ## Configuration
@@ -822,7 +822,7 @@ On conductor, the plugin will auto upgrade to this version when upgrading from 6
 :::
 
 :::caution
-This release removes support for the `modp1024` (`dh2`) and `dh22` groups, which were deprecated in [release 4.1.0](#release-410). Before any SSR upgrade, use plugin version 4.2.0 to find and replace these groups. For the procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+This release removes support for the `modp1024` (also known as `dh2`) and `dh22` groups, which were deprecated in [release 4.1.0](#release-410). Before any SSR upgrade, use plugin version 4.2.0 to find and replace these groups. For the procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
 :::
 
 
@@ -838,7 +838,7 @@ This release removes support for the `modp1024` (`dh2`) and `dh22` groups, which
 - **PLUGIN-3016** Improve tunnel status monitoring and reporting of issues through existing state commands
 
 :::note
-This release reports every `ipsec-profile` that uses an unsupported group, such as `modp1024`, when you run `validate` or `commit` on the conductor. Because plugins upgrade automatically with the SSR software, install this version and remove the unsupported groups before any SSR upgrade. For details, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+Because plugins upgrade automatically with the SSR software, it is recommended that you install this plugin version before any SSR upgrade and use it to identify every `ipsec-profile` that uses an unsupported group, such as `modp1024`. Run `validate` or `commit` on the conductor to generate a list of the unsupported groups. For details, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
 :::
 
 #### Issues Fixed

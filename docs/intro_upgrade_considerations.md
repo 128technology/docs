@@ -34,9 +34,9 @@ If your conductor is currently running SSR version 6.3.5+, you may upgrade to 7.
 :::warning
 **IPsec Client Plugin Deprecated Algorithms**
 
-If you use the [IPsec Client plugin](plugin_ipsec_client.md), any SSR upgrade can affect your IPsec tunnels. During an SSR upgrade, plugins automatically upgrade to the latest version available for the target release, and newer IPsec Client plugin versions no longer support the `modp1024` (`dh2`) and `dh22` groups. Tunnels that rely on these groups can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
+When the conductor is upgraded, the [IPsec Client plugin](plugin_ipsec_client.md) automatically upgrades to the latest version available for the target SSR release. Newer plugin versions, such as version 5.0 used with SSR 7.0.x, no longer support the `modp1024` (also known as `dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
 
-Before any SSR upgrade, install IPsec Client plugin version 4.2.0, review the deprecation warnings that `validate` or `commit` reports, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+Before upgrading, install IPsec Client plugin version 4.2.0. Review the deprecation warnings reported during the `validate` and `commit` process, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
 :::
 
 ### Upgrade Installer
