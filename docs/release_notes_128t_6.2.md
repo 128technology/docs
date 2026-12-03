@@ -23,6 +23,8 @@ Before upgrading please review the [**Upgrade Considerations**](intro_upgrade_co
 - **I95-42624 Upgrade Installer:** Before **upgrading to, or installing** version 5.4 and above, update the Installer to at least version 3.1.0. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time. The Installer typically prompts you update when a new version is available. Select **Update** when prompted.
 ------
 - **Plugin Upgrades:** If you are running with plugins, updates are required for some plugins **before** upgrading the conductor to SSR version 5.4.0 or higher. Please review the [Plugin Configuration Generation Changes](intro_upgrade_considerations.md#plugin-configuration-generation-changes) for additional information.
+------
+- **IPsec Client Plugin Deprecated Algorithms:** If you use the [IPsec Client plugin](plugin_ipsec_client.md), install IPsec Client plugin version 4.2.0 and remove deprecated algorithms before upgrading. During an SSR upgrade, plugins automatically upgrade to the latest version available for the target release, and newer IPsec Client plugin versions no longer support the `modp1024` (also known as `dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
 
 ## Release 6.2.15-3-lts
 
