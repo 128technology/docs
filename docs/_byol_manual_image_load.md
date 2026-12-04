@@ -42,9 +42,7 @@ Before you begin, confirm the following:
    sudo systemctl restart 128T-hardware-bootstrapper
    ```
 
-   Restarting this service causes the hardware bootstrapper to rescan the `/var/lib/ssr-upgrade/images/` directory, locate the uploaded image, and resume the installation process using the local image instead of attempting to reach the external repository.
-
-Once you run this command, the system installs the image into the workspace specified in the onboarding configuration.
+   Restarting this service resumes the installation process using the local image.
 
 :::tip
 To verify that the installation completed successfully, log in to the PCLI and run `show system` to confirm that the router or conductor is running the expected SSR version.
