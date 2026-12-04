@@ -4,12 +4,14 @@ sidebar_label: Installing a BYOL Mist-managed Router in AWS
 ---
 
 import InstanceSizing from './_byol_aws_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 
 This guide describes the process for deploying a Mist-managed instance through AWS. When installed as an AWS image, SSR Version 6.x supports Mist-managed routers. The installation and deployment process consists of the following steps:
 
 * [Selecting the AMI](#selecting-the-ami).
 * Deploying the [Session Smart Router](#session-smart-router-deployment).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 Proceed to the next section [Selecting the AMI](#selecting-the-ami).
 
@@ -92,6 +94,10 @@ To deploy the Session Smart Networking software via the AWS Console:
 ![Plans](/img/platforms_aws_deployment_complete.png)
 
 Once the deployment completes, information is provided in the Outputs tab, and the Zero Touch Provisioning (ZTP) installation process begins. After the VM is deployed, an additional 2-3 minutes are required before the ZTP process initializes. When the ZTP process is ready, there will be an asset in the Mist inventory to be associated with the router configuration. It will then take an additional 5-10 minutes for the desired SSR version to be installed.
+
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 ### Using the AWS CLI
 
@@ -379,3 +385,5 @@ A description of the parameters of the template are listed in the following tabl
 | HA Sync Interface Allowed CIDR  | The IP CIDR range of the endpoints allowed to originate traffic to the Router's HA Sync interface. |
 
 5. An HA Mist Managed router will be deployed with network interfaces according to [Network Interfaces Layout](#network-interfaces-layout).
+
+<ManualImageLoad />
