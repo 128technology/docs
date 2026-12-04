@@ -121,6 +121,10 @@ To deploy the Session Smart Networking software using the Azure CLI or Powershel
 
 Once the deployment completes, information is provided in the Outputs tab and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed.
 
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
+
 To login to the instance via SSH, use `t128` as the username and the SSH public key provided in the template.
 
 ### Cloud-init Onboarding
@@ -407,6 +411,10 @@ To deploy the Session Smart Networking software using the Azure CLI or Powershel
 9. Launch the deployment with the corresponding Azure CLI or PowerShell commands, making use of the URL of the template identified previously. For additional information see [Launch the Conductor-managed Template](#launch-the-conductor-managed-template).
 
 Once the deployment completes, information is provided in the Outputs tab and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed. The Router will automatically be associated with the desired Conductor.
+
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 To login to the instance via SSH, use `t128` as the username and the SSH public key provided in the template.
 

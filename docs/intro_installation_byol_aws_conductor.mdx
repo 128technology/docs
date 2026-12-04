@@ -89,6 +89,10 @@ To deploy the Session Smart Networking software via the AWS Console:
 
 Once the deployment completes, information is provided in the Outputs tab, and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed.
 
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
+
 To login to the instance via SSH, use `t128` as the username and the SSH public key of the IAM user provided in the template.
 
 ### Using the AWS CLI
@@ -339,6 +343,10 @@ To deploy the Session Smart Networking software via the AWS Console:
 ![Plans](/img/platforms_aws_deployment_complete.png)
 
 Once the deployment completes, information is provided in the Outputs tab, and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed.
+
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 To login to the instance via SSH, use `t128` as the username and the SSH public key of the IAM user provided in the template.
 
