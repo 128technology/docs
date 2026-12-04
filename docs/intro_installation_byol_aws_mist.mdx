@@ -4,12 +4,14 @@ sidebar_label: Installing a BYOL Mist-managed Router in AWS
 ---
 
 import InstanceSizing from './_byol_aws_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 
 This guide describes the process for deploying a Mist-managed instance through AWS. When installed as an AWS image, SSR Version 6.x supports Mist-managed routers. The installation and deployment process consists of the following steps:
 
 * [Selecting the AMI](#selecting-the-ami).
 * Deploying the [Session Smart Router](#session-smart-router-deployment).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 Proceed to the next section [Selecting the AMI](#selecting-the-ami).
 
@@ -379,3 +381,5 @@ A description of the parameters of the template are listed in the following tabl
 | HA Sync Interface Allowed CIDR  | The IP CIDR range of the endpoints allowed to originate traffic to the Router's HA Sync interface. |
 
 5. An HA Mist Managed router will be deployed with network interfaces according to [Network Interfaces Layout](#network-interfaces-layout).
+
+<ManualImageLoad />

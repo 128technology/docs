@@ -4,12 +4,14 @@ sidebar_label: Installing a BYOL Conductor-managed Router in Azure
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import InstanceSizing from './_byol_azure_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a Conductor-managed Session Smart Router (SSR) in Azure using your own license. The process consists of the following steps:
 
 * [Selecting the Azure Plan](#selecting-the-azure-plan).
 * Deploying a [Session Smart Conductor](#session-smart-conductor-deployment).
 * Deploying the [Session Smart Conductor-managed Router](#session-smart-conductor-managed-router-deployment).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 :::note
 BYOL instances only support image-based installations, and require the conductor to run 6.3.0-R1 or newer in order to manage these instances.
@@ -648,6 +650,8 @@ Microsoft.Network/virtualNetworks/read
 Microsoft.Network/networkInterfaces/read
 ```
 :::
+
+<ManualImageLoad />
 
 ## Troubleshooting
 

@@ -3,6 +3,7 @@ title: Installing a BYOL Conductor-managed Router in GCP
 sidebar_label: Installing a BYOL Conductor-managed Router in GCP
 ---
 import InstanceSizing from './_byol_gcp_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a BYOL Session Smart Conductor and a BYOL Session Smart Router (SSR) in Google Cloud Platform (GCP).
 
@@ -11,6 +12,7 @@ The deployment process consists of the following high-level steps:
 * [Selecting the GCP plan](#selecting-the-gcp-plan)
 * Deploying a [Session Smart Conductor](#session-smart-conductor-deployment)
 * Deploying a [Session Smart Conductor-managed Router](#session-smart-conductor-managed-router-deployment)
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments)
 
 :::note
 BYOL instances only support image-based installations, and require the conductor to run 6.3.0-R1 or newer in order to manage these instances.
@@ -395,6 +397,8 @@ Example: if you deploy an HA router with one Management interface, two WAN inter
 | ge-0-6 | HA Fabric | hafabric |
 
 When building templates or automation, keep the network and subnet arrays in the same intended order so interface naming remains predictable across deployments.
+
+<ManualImageLoad />
 
 ## Troubleshooting
 

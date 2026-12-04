@@ -3,6 +3,8 @@ title: "Step 2: Initialize and Access the Conductor"
 sidebar_label: "Initialize and Access"
 ---
 
+import ManualImageLoad from './_byol_manual_image_load.md';
+
 This step verifies that the BYOL installation has completed successfully, confirms the conductor is running, and walks you through logging in to the conductor GUI for the first time.
 
 ## Wait for Installation to Complete
@@ -51,6 +53,8 @@ If the instance does not install SSR as expected, SSH into the instance using th
 - Try to log into the pcli, run `su admin`, enter your password, and then `show system`.
 
 - If the pcli is not accessible or the status and necessary action is not obvious, capture the Hardware Bootstrapper tech support (`/var/log/128T-hardware-bootstrapper/hardware-bootstrapper-tech-support.zip`) and examine the journal for `128T-hardware-bootstrapper`, and `ember`.
+
+<ManualImageLoad />
 
 ## Next Step
 

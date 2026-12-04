@@ -3,6 +3,8 @@ title: "Step 3: Verify Installation and Discover VMBus UUIDs"
 sidebar_label: "Verify and Discover VMBus UUIDs"
 ---
 
+import ManualImageLoad from './_byol_manual_image_load.md';
+
 This step waits for SSR 7.1.4 to finish installing on both VMs, confirms both routers appear on the conductor, and discovers the VMBus UUIDs for the WAN and LAN interfaces on each router. You must record these UUIDs before configuring the routers on the conductor.
 
 ## Wait for Installation to Complete
@@ -116,6 +118,8 @@ Record your discovered UUIDs using the following table. You will substitute thes
 | `azure-hub-router` | `ge-0-1` | LAN | `ssr-hub-lan` | `<hub-lan-vmbus-uuid>` |
 | `azure-spoke-router` | `ge-0-0` | WAN | `ssr-spoke-wan` | `<spoke-wan-vmbus-uuid>` |
 | `azure-spoke-router` | `ge-0-1` | LAN | `ssr-spoke-lan` | `<spoke-lan-vmbus-uuid>` |
+
+<ManualImageLoad />
 
 ## Next Step
 

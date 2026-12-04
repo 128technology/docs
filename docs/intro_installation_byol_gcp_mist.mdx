@@ -3,11 +3,13 @@ title: Installing a BYOL Mist-managed Router in GCP
 sidebar_label: Installing a BYOL Mist-managed Router in GCP
 ---
 import InstanceSizing from './_byol_gcp_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a Mist-managed Session Smart Router (SSR) in GCP using your own license. The process consists of the following steps:
 
 * [Selecting the GCP Plan](#selecting-the-gcp-plan)
 * Deploying a [Session Smart Router](#session-smart-router).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 ## Selecting the GCP Plan
 **Bring Your Own License (BYOL):** BYOL allows you to install your own licensed copy of the SSR software on a GCP VM. The device registration code is used to authenticate access to the Mist installation repositories.
@@ -219,6 +221,8 @@ If onboarding data is not provided at deployment time, manually onboard the rout
 3. Select Mist-managed onboarding and provide the required values (registration code, version, and related prompts).
 4. Apply the generated configuration and allow initialization to complete.
 5. Verify onboarding from the router CLI using `show mist` after the system is up.
+
+<ManualImageLoad />
 
 ## Troubleshooting
 
