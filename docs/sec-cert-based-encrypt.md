@@ -119,12 +119,12 @@ Once this file has been obtained, the contents are placed into the SSR configura
 
 ```
 admin@conductor-east-1.RTR_EAST_CONDUCTOR# config authority
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (authority)# trusted-ca-certificate svrv2-root-of-trust
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# content
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (authority)# trusted-ca-certificate eskm-root-of-trust
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# content
 Enter plain for content (Press CTRL-D to finish):
 <paste the contents here>
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# validation-mode warn
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# top
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# validation-mode warn
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# top
 admin@conductor-east-1.RTR_EAST_CONDUCTOR# commit
 Are you sure you want to commit the candidate config? [y/N]: y
 ⚠ Validating, then committing...
@@ -133,7 +133,7 @@ Configuration committed
 
 #### Additional Information
 
-The name of the `trusted-ca-certificate` should be easily identifiable; `svrv2-root-of-trust` was chosen for illustration purposes.
+The name of the `trusted-ca-certificate` should be easily identifiable; `eskm-root-of-trust` was chosen for illustration purposes.
 
 The setting `validation-mode warn` is configured in cases where issues are discovered with the certificate. The certificate chain is committed, but warnings are generated for those issues. If the `validation-mode` is set to `strict` the certificate-chain is not committed. For a complete list of certificate requirements enforced by the SSR, including accepted algorithms, key sizes, and extension requirements, see [Certificate Requirements and Validation](cert_validation_requirements.md).
 
