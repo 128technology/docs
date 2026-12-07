@@ -89,7 +89,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 - **I95-43701 Customizable Table Columns in the Web Interface:** Tables in the SSR web interface now support resizing, reordering, and showing or hiding columns. Use the column controls button above each table to select visible columns and reset that table's changes; a badge on the button indicates when changes are present. Column settings persist in your user preferences, and resetting user preferences to default reverts all table changes.
 ------
-- **I95-63344 CA Certificate Management available per router:** Certificate management is now available on a per router level, allowing the user to access both the `trusted-ca-certificate` list and the `certificate-revocation` list.
+- **I95-63344 CA Certificate Management available per router:** Added support for configuring trusted CA certificates at the router level under system configuration (`/config/authority/router/system/trusted-ca-certificate`), enabling RBAC-scoped certificate management and router-specific trust boundaries for BFD and system services. For detailed information, see [Router CA Certificate Management](sec-config-router-cert-mgmt.md)
 ------
 - **I95-64098 Asymmetric Session Routing Support:** SSR Hub and spoke deployments now provide support for asymmetric routing of sessions. Where earlier versions could potentially see higher latency or a decreased session setup rate, this change keeps directionality and session ID consistent while adapting to the asymmetry imposed by the network. For more information, see [Asymmetric Session Routing](config-asym-session-routing.md).
 ------
@@ -102,6 +102,8 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ### Resolved Issues
 
 - **The following CVEs have been identified and resolved in this release:** CVE-2023-43000, CVE-2025-13502, CVE-2025-13947, CVE-2025-43272, CVE-2025-43342, CVE-2025-43343, CVE-2025-43356, CVE-2025-43368, CVE-2025-43392, CVE-2025-43419, CVE-2025-43421, CVE-2025-43425, CVE-2025-43427, CVE-2025-43429, CVE-2025-43430, CVE-2025-43431, CVE-2025-43432, CVE-2025-43434, CVE-2025-43440, CVE-2025-43443, CVE-2025-43458, CVE-2025-43480, CVE-2025-43501, CVE-2025-43529, CVE-2025-43531, CVE-2025-43535, CVE-2025-43536, CVE-2025-43541, CVE-2025-66287, CVE-2026-6791, CVE-2026-8924, CVE-2026-8932, CVE-2026-11856, CVE-2026-12080, CVE-2026-12345, CVE-2026-15176, CVE-2026-18374, CVE-2026-19445, CVE-2026-19542, CVE-2026-19553, CVE-2026-19630, CVE-2026-19662, CVE-2026-19953, CVE-2026-34743, CVE-2026-41242, CVE-2026-46300, CVE-2026-46333, CVE-2026-46729, CVE-2026-48005, CVE-2026-56153, CVE-2026-56154, CVE-2026-59997, CVE-2026-59998, CVE-2026-60000, CVE-2026-63045, CVE-2026-63292, CVE-2026-63686, CVE-2026-63718, CVE-2026-73636, CVE-2026-73637, CVE-2026-77117, CVE-2026-77214, CVE-2026-80489, CVE-2026-81634, CVE-2026-81642, CVE-2026-82717, CVE-2026-83374, CVE-2026-83376, CVE-2026-83380, CVE-2026-83381, CVE-2026-83387, CVE-2026-83395, CVE-2026-83400, CVE-2026-84782, CVE-2026-86145, CVE-2026-87290, CVE-2026-87292, CVE-2026-87294, CVE-2026-87367, CVE-2026-89156, CVE-2026-89157, CVE-2026-89158, CVE-2026-89160, CVE-2026-89161, CVE-2026-91332, CVE-2026-91334, CVE-2026-91335, CVE-2026-91373, CVE-2026-91374, CVE-2026-91375, CVE-2026-91379, CVE-2026-91380, CVE-2026-91382, CVE-2026-91394, CVE-2026-91397, CVE-2026-91398, CVE-2026-91400, CVE-2026-91410, CVE-2026-91415, CVE-2026-91418, CVE-2026-91451, CVE-2026-91452, CVE-2026-91453, CVE-2026-91461, CVE-2026-91462, CVE-2026-91463, CVE-2026-91464, CVE-2026-91487, CVE-2026-93479, CVE-2026-93546, CVE-2026-94300, CVE-2026-96888, CVE-2026-97205, CVE-2026-97313, CVE-2026-97687, CVE-2026-97689, CVE-2026-101516, CVE-2026-102556, CVE-2026-102557, CVE-2026-102558, CVE-2026-102559, CVE-2026-102560, CVE-2026-102633, CVE-2026-103111, CVE-2026-103406, CVE-2026-111497, CVE-2026-111943, CVE-2026-113425, CVE-2026-113470, CVE-2026-114406, CVE-2026-114938, CVE-2026-114939, CVE-2026-114940, CVE-2026-114942, CVE-2026-114943, CVE-2026-114944, CVE-2026-114945, CVE-2026-114946, CVE-2026-118899, CVE-2026-120967, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-123640, CVE-2026-125283
+------
+- **The following issues have been addressed and delivered to increase the overall security posture of the SSR:** I95-65031, I95-65032, I95-65043, I95-65205, I95-65220, I95-65418, I95-65420, I95-66942, I95-66943, I95-66946, I95-66947. 
 ------
 - **I95-47063 Collect Tech-Support-Info From the Inactive Volume:** Added a `--use-inactive` option to `save-tech-support-info` that collects journals and files from the inactive software volume. When this option is used, the PCLI and shell sections of the manifest are not collected.
 ------
@@ -117,10 +119,6 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-64660 Software Download Fails Through a Management Proxy on BYOL Systems:** Resolved an issue where the management proxy specified in the onboarding configuration was not used when downloading SSR software from the BYOL partition, causing downloads to fail on networks without direct DNS access. The proxy setting is now made available to the Mist agent in the BYOL environment.
 ------
-- **I95-65031 AccessManager ACL Configuration Hardening:** Resolved an issue where AccessManager read its ACL defaults file without validating the file's ownership or permissions and passed permission values from the file to shell commands without validation, which could allow local privilege escalation. The file is now installed as root-owned with mode `0600`, AccessManager refuses to read it unless it is private, and permission entries are strictly validated.
-------
-- **I95-65043 Predictable Default Passwords for QuickStart Files:** Resolved an issue where default passwords for exported QuickStart files were generated using a non-cryptographic random number generator, making them potentially predictable. Default passwords are now generated from cryptographically secure random data.
-------
 - **I95-65083 Offline-Mode Software Download Failure:** Resolved an issue where downloading a new SSR version in offline-only software repository mode could fail when the target version required an earlier version of the hardware bootstrapper package than the one installed. SSR upgrades now permit the hardware bootstrapper package to be downgraded.
 ------
 - **I95-65092 Build-Time SSH Authorized Keys Retained in AWS BYOL Images:** Resolved an issue where AWS BYOL images retained SSH authorized keys created during the image build process. These keys are now removed before the image is published.
@@ -132,12 +130,6 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 - **I95-65282 GCP Deployment Package Updates:** The GCP BYOL deployment package is now versioned and includes a README that references the SSR documentation, along with settings for marketplace publishing. The version format used in the Azure test templates has also been corrected.
 ------
 - **I95-65307 Increased BYOL Installation Timeout:** The default BYOL installation timeout has been increased, and the timeout can now be overridden in the onboarding configuration.
-------
-- **I95-65355 HPE Branding in the Web Interface:** The default SSR web interface branding now uses HPE colors, logos, and favicons.
-------
-- **I95-65418 Compiler Hardening Not Effective in Stripped Binaries:** Resolved an issue where compiler hardening protections, including stack smashing protection, were not effective in the `highway` binary and SSR shared libraries after the binaries were stripped. These protections are now applied correctly.
-------
-- **I95-65420 Argument Injection in the Disk Cleanup Service:** Resolved an issue where the `128T-disk-cleanup` service, which runs as root, enumerated files in a world-writable log directory in a way that allowed crafted filenames to inject command arguments. File enumeration is now sanitized.
 ------
 - **I95-65452 Router Disconnected From the Conductor After an SSH Forwarding Channel Failure:** Resolved an issue where an SSH forwarding channel used by the salt-minion could fail silently while the SSH transport remained active, leaving the router disconnected from the conductor until manual intervention. The minion-connector now detects failed forwarding channels and includes protection against a deadlock when migrating to a different conductor.
 ------
@@ -221,14 +213,6 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-66929 Configurable Limit for the Syslog Forwarding Spool:** The persistent syslog forwarding spool is now bounded, preventing it from consuming all available disk space when a remote syslog server is unreachable. Use `system syslog forwarding-spool-max-size` to set a limit from 20 to 10240 MiB, or `unlimited`; the default is 1024 MiB. When the spool is full, messages may be delayed or dropped, and reducing the limit does not remove messages that are already queued.
 ------
-- **I95-66942 Diagnostic Log Downloads Bypassed Node Authorization:** Resolved an issue where diagnostic log listings and downloads required authentication but did not enforce node or file-level authorization. Diagnostic log access is now restricted to users authorized for the local node and the corresponding log locations.
-------
-- **I95-66943 Raw Configuration Exports Bypassed Resource-Scoped Authorization:** Resolved an issue where users with write access scoped to part of the configuration could download raw configuration exports, which include security keys. Raw configuration export downloads now require full configuration write access.
-------
-- **I95-66946 DNS Response Parsing Used Freed Memory:** Resolved an issue where DNS responses were parsed from memory that had already been released, which could cause unpredictable behavior when resolving hostnames. The response buffer now remains valid while it is parsed.
-------
-- **I95-66947 Tech-Support Downloads Lacked Node Scoping and Manifest Validation:** Resolved an issue where users with configuration write access scoped to a subset of routers could download tech-support information for other nodes, and manifest names were not validated against path traversal. Tech-support downloads now enforce node-scoped configuration write authorization and accept only manifest file names.
-------
 - **I95-66988 ESKM Metadata Key Unnecessarily Rotated During HA Failover:** Resolved an issue where an HA failover caused the new leader to generate a new ESKM metadata key, even though the key synchronized from the previous leader was still valid. The synchronized key is now preserved during failover.
 ------
 - **I95-67005 Access-Control Profile Not Selectable for SNMPv3 Traps in the GUI:** Resolved an issue where the Access-Control Profile could not be selected when configuring SNMPv3 notification receivers in the GUI, preventing the configuration from being validated and committed. The Access-Control Profile selector is now available.
@@ -243,30 +227,5 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-67119 Slow BYOL Installation Through a Proxy:** Resolved an issue where BYOL installations through a proxy took an excessive amount of time, because default repository credentials enabled non-proxy repositories that had to time out. Empty credentials are now used when none are configured.
 ------
-- **I95-67146 Libreswan Update for the IPsec Client:** Libreswan has been updated to version 4.15. Automated IPsec client tests now verify the installed Libreswan version against the version required by the `128T-ipsec-client` package.
-------
 - **I95-67249 Reverse Traffic Dropped After an ESKM AES-GCM Key Change:** Resolved an issue where, with ESKM and AES-GCM encryption, most reverse-direction traffic was dropped after both peers selected different keys with the same key index. The decryption context is now rebuilt from the current encryption key in this case.
-------
-- **WAN-4298 VRRP Fails When Using Different Ports on Each Node:** Resolved an issue where configuring a redundant interface in Mist with a different port on each node (for example, `ge-0/0/2,ge-1/0/3`) assigned a different VRID to each node, preventing the VRRP group from forming and leaving both interfaces active. Non-symmetrical redundant port configurations are now supported.
-------
-- **WAN-4766 System Usage Reporting for Mist-Managed Routers:** Mist-managed routers now calculate current configuration usage against platform limits during configuration ingestion. Limits are determined by the device SKU, or by CPU and memory for whitebox platforms.
-------
-- **WAN-4789 IPv6 Next Hop Rewriting for BGP Over SVR on Mist-Managed Routers:** IPv6 BGP over SVR export policies on Mist-managed routers now use the `ipv6-peer-address` option of `set next-hop-self`, correcting next hop rewriting for IPv6 routes. IPv4 policies are unchanged.
-------
-- **WAN-4808 Configuration Error When Combining IDP and URL Filtering Policies:** Resolved an issue where Mist application policies that combined IDP with URL filtering, antivirus, or SSL proxy for the same application failed with the error `Service 'any' cannot have a mix of IDP and non-IDP access-policy`, or could disable IDP and antivirus for the entire router. These policy combinations are now applied correctly.
-------
-- **WAN-4840 Next Term and Next Policy Actions in Mist Routing Policies:** Mist-managed routers now support the `next_term` and `next_policy` routing policy actions, which map to the SSR `continue` flow action and allow policy evaluation to proceed to the next term or policy.
-------
-- **WAN-4864 Cloud Disconnect Reason Reporting:** Routers now report the reason for a disconnection from the Mist cloud.
-------
-- **WAN-4865 BGP Redistribution Warning Not Displayed in Mist:** Resolved an issue where the warning generated when redistributing a service prefix with no local access tenants into BGP was not displayed in Mist events. The warning is now visible in the Mist UI.
-------
-- **WAN-4887 SNMP Validation Error When SNMP Is Disabled:** Resolved an issue where configuration of Mist-managed routers failed with an SNMP v2c/v3 validation error even when SNMP was disabled. The remaining SNMP settings are now ignored when SNMP is disabled.
-------
-- **WAN-4899 Static IP Address Required on a Non-Mesh WAN Interface:** Resolved an issue where Mist configuration failed with an error requiring a static IP address on a WAN interface that was not used for mesh peering. The static IP address requirement now applies only to WAN interfaces used for mesh peering.
-------
-- **WAN-4961 SNMPv3 Views With Excluded OIDs:** Resolved an issue where SNMPv3 views configured in Mist with excluded OIDs could not be applied. Excluded OIDs in SNMPv3 views are not supported and are now ignored.
-------
-- **WAN-5147 Mist HTTP Probe Path Change and Recovery:** Added test coverage for Mist HTTP probes over WAN links, including path changes and recovery. Probe monitoring services are now restarted if they stop, and path and probe events are reported only for probes local to the node.
-------
-- **WAN-5182 System Guardrail Enforcement Disabled:** System guardrail checks for Mist-managed routers no longer block configurations or generate warnings when usage approaches platform limits.
+
