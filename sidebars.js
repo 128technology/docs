@@ -528,6 +528,7 @@ module.exports = {
           "config_custom_certs",
           "sec-cert-based-encrypt",
           "cert_validation_requirements",
+          "sec-config-router-cert-mgmt",
           "sec_enhanced_key_mgmt",
         ],
       },
