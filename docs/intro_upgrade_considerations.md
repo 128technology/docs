@@ -6,9 +6,9 @@ sidebar_label: Upgrade Considerations
 Before upgrading, please review the following information.
 
 :::important
-After installing / upgrading to SSR 7.1.3, downgrading *to an earlier version* of SSR software where Configuration Integrity (CI) is not available is NOT supported. 
+After installing / upgrading to SSR 7.1.3, downgrading *to an earlier version* of SSR software where Configuration Integrity (CI) is not available is NOT supported.
 
-Rollback to the previously installed version of software *is* supported.  
+Rollback to the previously installed version of software *is* supported.
 :::
 
 :::warning
@@ -31,11 +31,19 @@ If your conductor is currently running SSR version 6.3.5+, you may upgrade to 7.
 **Routers that are being upgraded to 7.x DO NOT have to make a transitional upgrade step. The transitional upgrade through 6.3.5-6.3.7 applies ONLY to Conductor. Routers can be upgraded directly from pre-7.x to 7.x.**
 :::
 
+:::warning
+**IPsec Client Plugin Deprecated Algorithms**
+
+When the conductor is upgraded, the [IPsec Client plugin](plugin_ipsec_client.md) automatically upgrades to the latest version available for the target SSR release. Newer plugin versions, such as version 5.0 used with SSR 7.0.x, no longer support the `modp1024` (also known as `dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
+
+Before upgrading, install IPsec Client plugin version 4.2.0. Review the deprecation warnings reported during the `validate` and `commit` process, and replace the unsupported groups. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+:::
+
 ### Upgrade Installer
-For software versions prior to 6.3.0, before **upgrading or installing**, update the Installer to the latest version. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time. 
+For software versions prior to 6.3.0, before **upgrading or installing**, update the Installer to the latest version. Failing to upgrade the installer may result in a rollback failure, should a rollback be necessary at any time.
 
 ### Rollback Considerations
-With an upgrade or installation of SSR v6.3.0, conductor rollbacks are performed using the `request system software revert` command from the conductor's PCLI. On routers, it is recommended that upgrades are performed from the conductor's GUI. Router rollbacks must be performed from the PCLI. 
+With an upgrade or installation of SSR v6.3.0, conductor rollbacks are performed using the `request system software revert` command from the conductor's PCLI. On routers, it is recommended that upgrades are performed from the conductor's GUI. Router rollbacks must be performed from the PCLI.
 
 Beginning with SSR v6.3.0, the use of the interactive installer is not supported, or necessary. Software installation and upgrade activities are supported from the GUI or PCLI; rollback activities can only be performed from the PCLI.
 
