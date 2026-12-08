@@ -57,7 +57,7 @@ Enhanced Security Key Management provides a more secure, more flexible, and more
 
 The foundation of Enhanced Security Key Management is the ability to define peer-to-peer certificate-based security and key rotation within your SVR peer network. There are two ways you can provision this level of security. 
 
-When configured to used Enhanced Security Key Management, the SSR automatically creates a self-signed certificate. This allows you to configure peering between SSRs quickly. However because it is a self-signed certificate, it does not offer the same protections as a CA-signed certificate. To configure Enhanced Security Key Management using the self-signed certificate, use the [Configuration](#configuration) procedure below. 
+When configured to use Enhanced Security Key Management, the SSR automatically creates a self-signed certificate. This allows you to configure peering between SSRs quickly. However, because it is a self-signed certificate it does not offer the same protections as a CA-signed certificate. To configure Enhanced Security Key Management using the self-signed certificate, use the [Configuration](#configuration) procedure below. 
 
 To provide thorough, end-to-end security, the use of a trusted and provisioned certificate and signing authority is supported. To take advantage of this feature, begin with [Configuring Certificate Management](config_custom_certs.md), and then return to the [Configuration](#configuration) section below. 
 
@@ -181,9 +181,15 @@ This enhanced level of security is enabled by setting `enhanced-security-key-man
 
 The router sends the **metadata key** and other information to the peers, allowing peer authentication and the ability to encrypt and decrypt messages. The peers store this key until a new key is accepted as a replacement. This dynamic key generation and exchange provides the encryption of Secure Vector Routing (SVR) traffic. 
 
+With software versions 7.3.x and higher, routers use a unique metadata key per-peer to encrypt and decrypt messages sent between the router and peer. A 24-bit identifier for the remote peer is also sent with the local metadata key for each peer to identify the key used to decrypt the metadata. 
+
+:::note
+The [`per-peer-metadata-key`](config_command_guide.md#configure-authority-router-peer-per-peer-metadata-key) is enabled by default. In a configuration where a router with 7.3.x is peering with a 7.2.x router, the behavior will default to the single metadata key per router.
+:::
+
 - Metadata Key
     - Transmitted within BFD Metadata
-    - Metadata Key is same for all peer router connections
+    - Metadata Key is unique for all 7.3.x peer router connections. Earlier versions use the single metadata key per router. 
     - Encrypts SVR TLVs
 
 Routers generate their own **peer keys** based on X.509 certificates for encrypting metadata keys and distribute them to their peers by BFD metadata. 
@@ -264,7 +270,7 @@ After successful validation, the receiving router extracts and saves the peer ro
 
 ### Requirements
 
-SSR 7.0.1 is required on all devices participating in Enhanced Security Key Management. Any SSR running an older version of software that does not support this functionality will cause traffic to fail between those peers. In these cases, events will be generated when peering fails to establish.
+A mininimum of SSR 7.0.1 is required on all devices participating in Enhanced Security Key Management. Any SSR running an older version of software that does not support this functionality will cause traffic to fail between those peers. In these cases, events will be generated when peering fails to establish.
 
 ## Configuration
 

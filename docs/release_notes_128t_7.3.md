@@ -235,6 +235,9 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 	**Workaround:** The recommended workaround is to disable `ssh-only`. Configure the following: 
 	`config authority asset-connection-resiliency ssh-only false`.
+------
+- **I95-67xxx :** In rare cases, using Asymmetric Session Routing may result is a stuck session scenario. If the peer paths between the spoke and hub2 are lost, and the core network's route to hub2 is NOT withdrawn (meaning it will still forward any return traffic to hub2), then all return traffic will be dropped at hub 2. The more common configurations using `bgp-over-svr` will not experience this scenario.
 
+	**Workaround:** Ensure that the loss of peer paths also causes a loss of routing to the hub in the core network. How do I do that?
 
 

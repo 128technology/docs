@@ -2229,7 +2229,7 @@ configure authority enhanced-security-key-management [<boolean>]
 Default: false
 
 :::warning
-a restart is required if enhanced-security-key-management is created, modified, or deleted
+A restart is required if enhanced-security-key-management is created, modified, or deleted.
 :::
 
 ##### boolean

@@ -27,19 +27,7 @@ The built-in `CertificateManagementRole` configuration template creates a read-o
 
 ## Configuration - Router Level Trusted CA Certificates
 
-The certificate information can be provided by either pasting the certificate content directly into the PCLI, or using the API to ingest the PEM on the router and providing file name. Use the following examples to configure a router-level trusted CA certificate using the PCLI.
-
-```
-config
-    authority
-        router <router-name>
-            system
-                trusted-ca-certificate <name>
-                    name             <name>
-                    validation-mode  <strict | warn>
-                    content          <PEM text>
-                    file             <file name>
-```
+The certificate information can be provided by either pasting the certificate content directly into the PCLI, or using the certificate management API workflow to ingest a PEM formatted certificate on the router and providing a file name. Use the following examples to configure a router-level trusted CA certificate using the PCLI.
 
 The router-level fields are as shown below.
 
@@ -57,7 +45,7 @@ There are two ways to supply the CA, either as content or as a file.
 | `content` | Paste the PEM into the config entry (multi-line input; in PCLI, end the input with Ctrl-D). | In the configuration |
 | `file` | Ingest the PEM on the router with [`POST /api/v1/trusted-ca-certificate`](section 4.6), then set `file` to the ingested name. | On the router node; the config holds only the file name |
 
-### Example configuration
+### Example Configuration
 
 Enter the certificate contents at `BEGIN CERTIFICATE`.
 
@@ -163,6 +151,10 @@ Same body as `POST`; this will replace the contents of an already-ingested file.
 | 500 | `Could not update trusted CA certificate with name: <name>, error: The certificate with name <name> is invalid.` followed by details |
 
 After a successful `PUT`, no configuration change is needed; the `file` entry keeps the same name.
+
+#### Delete: `DEL /api/v1/certificate` 
+
+This will delete a trusted CA certificate. 
 
 #### Missing File
 

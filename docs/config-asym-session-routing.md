@@ -43,7 +43,7 @@ Hub 1 still holds the original session, but no traffic reaches it after the spok
 ## Basic Configuration
 
 :::note
-Asymmetric session routing is available in SSR 7.3 and later.
+Asymmetric session routing is available in SSR 7.3.x and later. All routers that will be configured with asymmetric session routing must be upgraded to SSR 7.3.x.
 :::
 
 Asymmetric session routing is disabled by default. To enable it, set [`enhanced-asymmetry-collision-detection`](config_command_guide.md#configure-authority-enhanced-asymmetry-collision-detection) to `true` at the authority level. The setting applies to every router in the authority, including the spokes and hubs that carry asymmetric traffic.
@@ -55,10 +55,6 @@ config
     exit
 exit
 ```
-
-:::caution
-Upgrade every hub and spoke that carries asymmetric traffic to SSR 7.3 or later before you enable `enhanced-asymmetry-collision-detection`. 
-:::
 
 ### Allow TCP Traffic on Asymmetric Paths
 
@@ -95,9 +91,15 @@ Additionally, you can run `show stats service-area received stale-session-remove
 ### Considerations and Limitations
 
 - **Corrections complete after the next client packet.** The spoke corrects its own session as soon as it detects the collision, but Hub 2 corrects its session only after it receives the next packet from the client side. Until then, return traffic from the server continues to arrive on the stale session, and the spoke processes each of those packets in full before delivering it to the LAN.
+
 - **Outbound-only adjacencies require no additional configuration.** When a hub's adjacency to the spoke uses a [`peer-connectivity`](config_command_guide.md#configure-authority-router-node-device-interface-network-interface-adjacency-peer-connectivity) value of `outbound-only`, such as when the spoke is behind a firewall or NAT device, return traffic reaches the spoke through the firewall opening that the routers use for BFD. Asymmetric session routing works with this connectivity without any change to your configuration.
+
 - **Earlier SSR versions ignore stale session notifications.** A hub running a version earlier than SSR 7.3 does not recognize the notification that the spoke sends and does not remove its stale session. Upgrade all hubs and spokes before you enable the feature.
-- - **The session will retain the learned next-hop peer.** The session will continue to only consider paths toward the updated peer even across session modifications, even if another path to a different peer is considered better per vector priority. Only when ALL paths to the learned peer are unavailable will the session revert to typical FIB / load-balanced policy path selection.
+
+- **The session will retain the learned next-hop peer.** The session will continue to only consider paths toward the updated peer even across session modifications, even if another path to a different peer is considered better per vector priority. Only when ALL paths to the learned peer are unavailable will the session revert to typical FIB / load-balanced policy path selection.
+
 - **High availability routers retain corrected paths.** On high availability routers, the SSR synchronizes the corrected peer between nodes. When a node recovers a session, the session continues to use the corrected peer.
+
 - **Per-packet load balancing in the core network is not supported.** If the core network load balances on a per-packet basis, return traffic for a single session alternates between hubs. Each change of path causes another collision and correction, which increases session processing load on the routers.
+
 - **The asymmetry counter does not persist across restarts.** The `session-collision-asymmetry` counter resets to zero when the SSR shuts down. Compare values over a period of continuous operation.
