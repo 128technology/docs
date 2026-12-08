@@ -225,7 +225,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-67066 Time Zone Data Updated to tzdata 2026f:** The time zone database has been updated to tzdata 2026f, reflecting Cuba remaining on UTC-04 through November 7, 2027, and the removal of leap second table expiration.
 ------
-- **I95-67119 Slow BYOL Installation Through a Proxy:** Resolved an issue where BYOL installations through a proxy took an excessive amount of time, because default repository credentials enabled non-proxy repositories that had to time out. Empty credentials are now used when none are configured.
+- **I95-67119 Slow BYOL Installation Through a Proxy:** Resolved an issue where BYOL installations through a proxy took an excessive amount of time, due to default repository credentials enabling non-proxy repositories. Empty credentials are now used when none are configured.
 ------
 - **I95-67249 Reverse Traffic Dropped After an ESKM AES-GCM Key Change:** Resolved an issue where, with ESKM and AES-GCM encryption, most reverse-direction traffic was dropped after both peers selected different keys with the same key index. The decryption context is now rebuilt from the current encryption key in this case.
 
@@ -235,9 +235,4 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 	**Workaround:** The recommended workaround is to disable `ssh-only`. Configure the following: 
 	`config authority asset-connection-resiliency ssh-only false`.
-------
-- **I95-67xxx :** In rare cases, using Asymmetric Session Routing may result is a stuck session scenario. If the peer paths between the spoke and hub2 are lost, and the core network's route to hub2 is NOT withdrawn (meaning it will still forward any return traffic to hub2), then all return traffic will be dropped at hub 2. The more common configurations using `bgp-over-svr` will not experience this scenario.
-
-	**Workaround:** Ensure that the loss of peer paths also causes a loss of routing to the hub in the core network. How do I do that?
-
 

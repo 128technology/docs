@@ -39,6 +39,7 @@ Hub 1 still holds the original session, but no traffic reaches it after the spok
 - **Network routing takes precedence.** When asymmetry is present, the overlay path imposed by the network overrides SSR routing policy, such as vector-based path selection, for the corrected session.
 - **A path path to the new peer must be available.** If the spoke cannot use the path to Hub 2, the session update fails and the spoke drops the packet.
 - **The session will retain the learned next-hop peer.** The session will continue to only consider paths toward the updated peer even across session modifications, even if another path to a different peer is considered better per vector priority. Only when ALL paths to the learned peer are unavailable will the session revert to typical FIB / load-balanced policy path selection.
+- **Asymmetric Session Routing and route withdrawal:** When enabling Asymmetric Session Routing, ensure that the core network withdraws its routes to a hub (for example, using dynamic routing protocols) when all SVR peer paths between that hub and a spoke are lost. In some cases, using Asymmetric Session Routing may result in a stuck session scenario, and is not currently recommended for use with static paths. Configurations using `bgp-over-svr` may avoid this scenario. For example, when the `spoke-to-hub2` SVR paths fail, the associated BGP routes are withdrawn, allowing the core network to route return traffic through hub1 instead.
 
 ## Basic Configuration
 

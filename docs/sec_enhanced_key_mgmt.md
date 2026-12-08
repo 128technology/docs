@@ -192,16 +192,16 @@ The [`per-peer-metadata-key`](config_command_guide.md#configure-authority-router
     - Metadata Key is unique for all 7.3.x peer router connections. Earlier versions use the single metadata key per router. 
     - Encrypts SVR TLVs
 
-Routers generate their own **peer keys** based on X.509 certificates for encrypting metadata keys and distribute them to their peers by BFD metadata. 
+Routers generate their own **peer keys** and distribute them to their peers by BFD metadata. The X.509 certificate is used to prove peer identify and sign the DH / ML-KEM key exchange messages (public key, encapsulate key, decapsulate key).
 
 - Peer Key
-    - Generated via DH from PKI
+    - Generated via DH from PKI, ML-KEM, or hybrid ML-KEM with DH
     - Encrypts BFD Metadata
 
 Sessions are encrypted using **payload keys** generated on demand, encrypted, and distributed to the peer over SVR.
 
 - Payload Key
-    - Transmitted within SVR Metadata encrypted by the peer key
+    - Transmitted within SVR Metadata encrypted by the metadata-key
     - Encrypts Payload per-session
 
 The following diagram illustrates the SSR Key Exchange process:
@@ -415,7 +415,7 @@ For ML-DSA private-key generation, the body of the request must contain "algorit
 
 ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) is a cryptographic protocol used in post-quantum cryptography to securely exchange keys over public channels. This level of protection offers security against both quantum and classical adversaries.
 
-For the SSR, ML-KEM can be used in conjunction with Diffie-Hellman as a hybrid approach to peer-key exchange and encryption. In this configuration, two peer keys are generated after key exchange. BFD metadata is the first encrypted by the DH key, followed by the ML-KEM key. The receiving SSR peer decrypts in reverse order as described below.
+For the SSR, ML-KEM can be used in conjunction with Diffie-Hellman as a hybrid approach to peer-key exchange and encryption. In this configuration, two peer keys are generated after key exchange. BFD metadata is encrypted by both the DH key and the ML-KEM key. Both resulting shared-secrets are combined into one new shared-secret. The receiving SSR peer decrypts in reverse order as described below.
 
 In order to take advantage of ML-KEM Cryptography, all devices must be running SSR software that provides support for this feature. 
 
