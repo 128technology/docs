@@ -229,3 +229,12 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-67249 Reverse Traffic Dropped After an ESKM AES-GCM Key Change:** Resolved an issue where, with ESKM and AES-GCM encryption, most reverse-direction traffic was dropped after both peers selected different keys with the same key index. The decryption context is now rebuilt from the current encryption key in this case.
 
+### Caveats
+
+- **I95-67356 Routers not synchronizing after Conductor upgrade:** In some specific topologies where `asset-connection-resiliency ssh-only` is enabled (set to `true`), routers can take up to an hour to synchronize with the upgraded conductor. This issue is under investigation, and will be resolved in an upcoming release. 
+
+	**Workaround:** The recommended workaround is to disable `ssh-only`. Configure the following: 
+	`config authority asset-connection-resiliency ssh-only false`.
+
+
+
