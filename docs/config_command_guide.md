@@ -27,6 +27,7 @@ Authority configuration is the top-most level in the SSR configuration hierarchy
 | [`district`](#configure-authority-district) | Districts in the authority. |
 | [`dscp-map`](#configure-authority-dscp-map) | Configure Dscp Map |
 | [`dynamic-hostname`](#configure-authority-dynamic-hostname) | Hostname format for interfaces with dynamic addresses. It is a template with substitution variables used to generate a unique hostname corresponding to Network Interfaces that have dynamically learned IP addresses. Uses the following substitution variables: `{interface-id}` for Network Interface Global Identifier, `{router-name}` for Router Name, `{authority-name}` for Authority Name. For example, `interface-\{interface-id\}.\{router-name\}.\{authority-name\}`. |
+| [`enhanced-asymmetry-collision-detection`](#configure-authority-enhanced-asymmetry-collision-detection) | When enabled, the SSR will detect session asymmetry between SVR sessions and adapt to the incoming peer&#x27;s path. |
 | [`enhanced-security-key-management`](#configure-authority-enhanced-security-key-management) | Use certificate-based security key management. |
 | [`fib-service-match`](#configure-authority-fib-service-match) | When creating FIB entries by matching route updates to service addresses, consider the specified service addresses. |
 | [`forward-error-correction-profile`](#configure-authority-forward-error-correction-profile) | A profile for Forward Error Correection parameters, describing how often to send parity packets. |
@@ -2176,6 +2177,37 @@ For example, `interface-{interface-id}.{router-name}.{authority-name}`.
 Any other characters must be alphanumeric or any of the
 following: - _ .
 
+
+
+## `configure authority enhanced-asymmetry-collision-detection`
+
+When enabled, the SSR will detect session asymmetry between SVR sessions and adapt to the incoming peer&#x27;s path.
+
+#### Usage
+
+```
+configure authority enhanced-asymmetry-collision-detection [<boolean>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| boolean | The value to set for this field |
+
+#### Description
+
+Default: false
+
+##### boolean
+
+
+A true or false value.
+
+Options: true or false
+
+
+
 ## `configure authority enhanced-security-key-management`
 
 Use certificate-based security key management.
@@ -2195,6 +2227,10 @@ configure authority enhanced-security-key-management [<boolean>]
 #### Description
 
 Default: false
+
+:::warning
+A restart is required if enhanced-security-key-management is created, modified, or deleted.
+:::
 
 ##### boolean
 
@@ -5312,6 +5348,7 @@ configure authority router <name>
 | [`path-mtu-discovery`](#configure-authority-router-path-mtu-discovery) | Automatic path MTU discovery between nodes within the router. |
 | [`peer`](#configure-authority-router-peer) | Defines the properties associated with peer SSRs. The peer may be another router in the same authority or a router in a different authority |
 | [`peering-common-name`](#configure-authority-router-peering-common-name) | The identifier to use with enhanced-security-key-management. |
+| [`per-peer-metadata-key`](#configure-authority-router-per-peer-metadata-key) | Use a unique ESKM metadata key per peer instead of the shared all-peers key. |
 | [`rate-limit-policy`](#configure-authority-router-rate-limit-policy) | Configuration for rate limiting policy for all associated service traffic across all interfaces on a given node, when configured within a service-class. |
 | [`reachability-profile`](#configure-authority-router-reachability-profile) | Defines a traffic profile for reachability-detection enforcement |
 | [`redundancy-group`](#configure-authority-router-redundancy-group) | A group of redundant interfaces which will fail over together if one goes down for any reason. |
@@ -5328,6 +5365,7 @@ configure authority router <name>
 | [`static-hostname-mapping`](#configure-authority-router-static-hostname-mapping) | Map hostnames to ip-address resolutions. These entries will be put in /etc/hosts. This will prevent DNS requests from being sent for these hostnames. |
 | [`system`](#configure-authority-router-system) | System group configuration. Lets administrators configure system-wide properties for their SSR deployment. |
 | [`udp-transform`](#configure-authority-router-udp-transform) | UDP transform settings for interoperating with stateful TCP firewalls for nodes within the router. |
+| [`waypoint-pool-exhaustion-alarm-threshold-profile`](#configure-authority-router-waypoint-pool-exhaustion-alarm-threshold-profile) | Waypoint Pool Exhaustion Alarm Threshold Profile configuration. Applied when a waypoint pool (per node or inter-router path) is created; changes to this profile do not affect already-created pools until they are recreated (e.g. node/path removed and re-added, or a process restart). |
 
 ## `configure authority router administrative-group`
 
@@ -5392,10 +5430,10 @@ Configure Application Identification
 
 | command | description |
 | ------- | ----------- |
-| [`application-director-cache-max-capacity`](#configure-authority-router-application-identification-application-director-cache-max-capacity) | The maximum capacity for caching application-director requests. Set to &#x27;auto&#x27; to scale with platform size. |
+| [`application-director-cache-max-capacity`](#configure-authority-router-application-identification-application-director-cache-max-capacity) | The maximum capacity for caching application-director requests. Set to &#x27;auto&#x27; or leave unset to scale with platform size. |
 | [`auto-update`](#configure-authority-router-application-identification-auto-update) | Automatic updating of application data |
 | `delete` | Delete configuration data |
-| [`max-capacity`](#configure-authority-router-application-identification-max-capacity) | The maximum capacity for resolved next-hops under a client |
+| [`max-capacity`](#configure-authority-router-application-identification-max-capacity) | The maximum capacity for resolved next-hops under a client. Leave unset to automatically scale to the platform size. |
 | [`mode`](#configure-authority-router-application-identification-mode) | Application learning modes. |
 | `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
 | [`per-app-metrics`](#configure-authority-router-application-identification-per-app-metrics) | Enable per app classification metrics |
@@ -5409,7 +5447,7 @@ Configure Application Identification
 
 ## `configure authority router application-identification application-director-cache-max-capacity`
 
-The maximum capacity for caching application-director requests. Set to &#x27;auto&#x27; to scale with platform size.
+The maximum capacity for caching application-director requests. Set to &#x27;auto&#x27; or leave unset to scale with platform size.
 
 #### Usage
 
@@ -5456,7 +5494,7 @@ Automatic updating of application data
 | `show` | Show configuration data for &#x27;auto-update&#x27; |
 | [`update-frequency`](#configure-authority-router-application-identification-auto-update-update-frequency) | How often to attempt to update |
 | [`update-jitter`](#configure-authority-router-application-identification-auto-update-update-jitter) | The max random jitter applied to the update time |
-| [`update-time`](#configure-authority-router-application-identification-auto-update-update-time) | The hour of the day on the local system to fetch |
+| [`update-time`](#configure-authority-router-application-identification-auto-update-update-time) | The hour of the day (UTC) to fetch |
 
 ## `configure authority router application-identification auto-update day-of-week`
 
@@ -5574,7 +5612,7 @@ Range: 0-30
 
 ## `configure authority router application-identification auto-update update-time`
 
-The hour of the day on the local system to fetch
+The hour of the day (UTC) to fetch
 
 #### Usage
 
@@ -5590,7 +5628,7 @@ configure authority router application-identification auto-update update-time [<
 
 #### Description
 
-Default: 2
+Default: 8
 
 ##### uint8
 
@@ -5600,7 +5638,7 @@ Range: 0-23
 
 ## `configure authority router application-identification max-capacity`
 
-The maximum capacity for resolved next-hops under a client
+The maximum capacity for resolved next-hops under a client. Leave unset to automatically scale to the platform size.
 
 #### Usage
 
@@ -5621,6 +5659,10 @@ Default: 10000
 ##### uint64
 
 An unsigned 64-bit integer.
+
+Range: 1-9223372036854775807
+
+
 
 ## `configure authority router application-identification mode`
 
@@ -5845,7 +5887,7 @@ Configure Classify Session
 | command | description |
 | ------- | ----------- |
 | `delete` | Delete configuration data |
-| [`max-cache-size`](#configure-authority-router-application-identification-web-filtering-classify-session-max-cache-size) | The maximum size for the in-memory cache that stores url data. Set to `auto` to scale with platform size. |
+| [`max-cache-size`](#configure-authority-router-application-identification-web-filtering-classify-session-max-cache-size) | The maximum size for the in-memory cache that stores url data. Set to `auto` or leave unset  to scale with platform size. |
 | `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
 | [`retries`](#configure-authority-router-application-identification-web-filtering-classify-session-retries) | The maximum retries for client to request for classifying the session |
 | `show` | Show configuration data for &#x27;classify-session&#x27; |
@@ -5853,7 +5895,7 @@ Configure Classify Session
 
 ## `configure authority router application-identification web-filtering classify-session max-cache-size`
 
-The maximum size for the in-memory cache that stores url data. Set to `auto` to scale with platform size.
+The maximum size for the in-memory cache that stores url data. Set to `auto` or leave unset to scale with platform size.
 
 #### Usage
 
@@ -5868,8 +5910,6 @@ configure authority router application-identification web-filtering classify-ses
 | union | The value to set for this field |
 
 #### Description
-
-Default: auto
 
 ##### union
 
@@ -7983,7 +8023,7 @@ A value from a set of predefined names.
 Options:
 
 - static:     Static IP assignment per endpoint
-- dynamic:    Dynamic IP port assignment per session
+- dynamic:    Dynamic IP port and assignment per session
 
 ## `configure authority router nat-pool address-pool tenant-name`
 
@@ -8111,6 +8151,7 @@ configure authority router node <name>
 | `show` | Show configuration data for &#x27;node&#x27; |
 | [`ssh-keepalive`](#configure-authority-router-node-ssh-keepalive) | Configure Ssh Keepalive |
 | [`ssh-settings`](#configure-authority-router-node-ssh-settings) | Configure Ssh Settings |
+| [`suppress-unsupported-sfp-alarm`](#configure-authority-router-node-suppress-unsupported-sfp-alarm) | Suppress UnsupportedTransceiver alarm for approved third-party optics. Interface state and logging continue to update regardless of this setting. |
 | [`top-sessions`](#configure-authority-router-node-top-sessions) | Views of top sessions by an ordering criteria. |
 | [`usb-mass-storage-enabled`](#configure-authority-router-node-usb-mass-storage-enabled) | Allow mounting of USB mass-storage devices. |
 
@@ -13165,7 +13206,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options interface-mtu`
 
@@ -13239,7 +13281,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options pop-server`
 
@@ -13289,7 +13332,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options router`
 
@@ -13339,7 +13383,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options smtp-server`
 
@@ -13389,7 +13434,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options static-route`
 
@@ -13499,7 +13545,8 @@ format uses lowercase characters and leading zeros are
 not allowed.
 
 Must be a valid IPv6 address.
-Must be a valid IPv6 address.
+
+
 
 ## `configure authority router node device-interface network-interface address host-service subnet-options tenant`
 
@@ -23865,6 +23912,37 @@ Options:
 - yes:           Check host keys.
 - accept-new:    Accept new host keys.
 
+
+
+## `configure authority router node suppress-unsupported-sfp-alarm`
+
+Suppress UnsupportedTransceiver alarm for approved third-party optics. Interface state and logging continue to update regardless of this setting.
+
+#### Usage
+
+```
+configure authority router node suppress-unsupported-sfp-alarm [<boolean>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| boolean | The value to set for this field |
+
+#### Description
+
+Default: false
+
+##### boolean
+
+
+A true or false value.
+
+Options: true or false
+
+
+
 ## `configure authority router node top-sessions`
 
 Views of top sessions by an ordering criteria.
@@ -24366,6 +24444,7 @@ configure authority router peer <name>
 | [`name`](#configure-authority-router-peer-name) | An arbitrary name that represents the properties associated with the peer router. Typically this will be the name of the authority or the value of the name field in the peer&#x27;s router configuration. |
 | `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
 | [`peering-common-name`](#configure-authority-router-peer-peering-common-name) | The identifier to use with enhanced-security-key-management. |
+| [`per-peer-metadata-key`](#configure-authority-router-peer-per-peer-metadata-key) | Use a unique ESKM metadata key per peer instead of the shared all-peers key. |
 | [`router-client-certificate-name`](#configure-authority-router-peer-router-client-certificate-name) | The name of the certificate to use for authentication for this peer router, if empty or not configured, the default certificate will be used |
 | [`router-name`](#configure-authority-router-peer-router-name) | Name of the peer router. |
 | `show` | Show configuration data for &#x27;peer&#x27; |
@@ -25084,6 +25163,34 @@ Must contain only alphanumeric characters or any of the following: - _ .
 (e.g., MyFirst-SSR-Router).
 Length: 0-253
 
+## `configure authority router peer per-peer-metadata-key`
+
+Use a unique ESKM metadata key per peer instead of the shared all-peers key.
+
+#### Usage
+
+```
+configure authority router peer per-peer-metadata-key [<boolean>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| boolean | The value to set for this field |
+
+#### Description
+
+Default: true
+
+##### boolean
+
+
+A true or false value.
+
+Options: true or false
+
+
 ## `configure authority router peer router-client-certificate-name`
 
 The name of the certificate to use for authentication for this peer router, if empty or not configured, the default certificate will be used
@@ -25156,6 +25263,33 @@ A string identifier for a peer, which uses alphanumerics, underscores, dots, or 
 Must contain only alphanumeric characters or any of the following: - _ .
 (e.g., MyFirst-SSR-Router).
 Length: 0-253
+
+## `configure authority router per-peer-metadata-key`
+
+Use a unique ESKM metadata key per peer instead of the shared all-peers key.
+
+#### Usage
+
+```
+configure authority router per-peer-metadata-key [<boolean>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| boolean | The value to set for this field |
+
+#### Description
+
+Default: true
+
+##### boolean
+
+
+A true or false value.
+
+Options: true or false
 
 ## `configure authority router rate-limit-policy`
 
@@ -31097,7 +31231,7 @@ Default: 360
 
 An unsigned 16-bit integer.
 
-Range: 0-3600
+Range: 1-3600
 
 ## `configure authority router routing routing-protocol local-as`
 
@@ -37260,7 +37394,7 @@ Default: 360
 
 An unsigned 16-bit integer.
 
-Range: 0-3600
+Range: 1-3600
 
 ## `configure authority router routing vrf routing-protocol local-as`
 
@@ -40865,6 +40999,7 @@ System group configuration. Lets administrators configure system-wide properties
 | [`software-access`](#configure-authority-router-system-software-access) | Configuration for SSR software access for this router. Supported on managed assets only. Any settings configured here will override the authority software access settings. |
 | [`software-update`](#configure-authority-router-system-software-update) | Configuration for SSR software updates. Supported on managed assets only. |
 | [`syslog`](#configure-authority-router-system-syslog) | Syslog configuration lets administrators configure the SSR&#x27;s interaction with external syslog services. |
+| [`trusted-ca-certificate`](#configure-authority-router-system-trusted-ca-certificate) | The trusted-ca-certificate configuration contains CA certificate content. |
 
 ## `configure authority router system asset-connection-resiliency`
 
@@ -41496,7 +41631,7 @@ Length: 0-63
 
 ## `configure authority router system client-certificate validation-mode`
 
-Router level Client certificate validation mode.
+Client certificate validation mode.
 
 #### Usage
 
@@ -44161,7 +44296,7 @@ Web server &amp; REST API.
 | [`port`](#configure-authority-router-system-services-webserver-port) | The port on which the Web servers listen. |
 | [`server`](#configure-authority-router-system-services-webserver-server) | List of control node server addresses. When present, they override the defaults from global configuration. |
 | `show` | Show configuration data for &#x27;webserver&#x27; |
-| [`ssl`](#configure-authority-router-system-services-webserver-ssl) | Configure SSL encryption for HTTPS. |
+| [`ssl`](#configure-authority-router-system-services-webserver-ssl) | Configure TLS for HTTPS, secure conductor onboarding, and nginx TLS upstream connections. |
 
 ## `configure authority router system services webserver enabled`
 
@@ -44364,7 +44499,7 @@ A reference to an existing value in the instance data.
 
 ## `configure authority router system services webserver ssl`
 
-Configure SSL encryption for HTTPS.
+Configure TLS for HTTPS, secure conductor onboarding, and nginx TLS upstream connections.
 
 ##### Subcommands
 
@@ -44376,6 +44511,8 @@ Configure SSL encryption for HTTPS.
 | `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
 | [`protocol`](#configure-authority-router-system-services-webserver-ssl-protocol) | Configure the allowed protocols. By default both &#x27;TLSv1.2&#x27; and &#x27;TLSv1.3&#x27; are used. If compatibility with older browsers is not required then only TLSv1.3 should be used. |
 | `show` | Show configuration data for &#x27;ssl&#x27; |
+| [`signature-algorithms`](#configure-authority-router-system-services-webserver-ssl-signature-algorithms) | Configure the colon-separated list of allowed TLS handshake signature schemes. Use OpenSSL-supported signature scheme names, for example ecdsa_secp384r1_sha384. When unset, the OpenSSL and system defaults apply. This setting does not enforce certificate key sizes or a complete certificate-chain signature policy. |
+| [`supported-groups`](#configure-authority-router-system-services-webserver-ssl-supported-groups) | Configure the colon-separated list of supported TLS key-exchange groups. Values must be supported by the installed OpenSSL library. Use secp384r1 to restrict ECDH key exchange to NIST P-384. This setting does not configure certificate generation. |
 
 ## `configure authority router system services webserver ssl cipher-suites`
 
@@ -44401,7 +44538,7 @@ Default: TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA
 
 A text value.
 
-Must contain only alphanumeric characters or any of the following: . - _ :
+Must contain only alphanumeric characters or any of the following: . - _ : !
 
 ## `configure authority router system services webserver ssl ciphers`
 
@@ -44427,7 +44564,7 @@ Default: ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-A
 
 A text value.
 
-Must contain only alphanumeric characters or any of the following: . - _ :
+Must contain only alphanumeric characters or any of the following: . - _ : ! + @ = ,
 
 ## `configure authority router system services webserver ssl protocol`
 
@@ -44453,6 +44590,60 @@ A text value.
 
 Must contain only alphanumeric characters or any of the following: . - _
 Length: 1-63
+
+## `configure authority router system services webserver ssl signature-algorithms`
+
+Configure the colon-separated list of allowed TLS handshake signature schemes. Use OpenSSL-supported signature scheme names, for example ecdsa_secp384r1_sha384. When unset, the OpenSSL and system defaults apply. This setting does not enforce certificate key sizes or a complete certificate-chain signature policy.
+
+#### Usage
+
+```
+configure authority router system services webserver ssl signature-algorithms [<string>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| string | The value to set for this field |
+
+#### Description
+
+##### string
+
+
+A text value.
+
+Must be a colon-separated list of signature scheme names containing only alphanumeric characters, - or _.
+
+
+
+## `configure authority router system services webserver ssl supported-groups`
+
+Configure the colon-separated list of supported TLS key-exchange groups. Values must be supported by the installed OpenSSL library. Use secp384r1 to restrict ECDH key exchange to NIST P-384. This setting does not configure certificate generation.
+
+#### Usage
+
+```
+configure authority router system services webserver ssl supported-groups [<string>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| string | The value to set for this field |
+
+#### Description
+
+Default: prime256v1:secp384r1:secp521r1
+
+##### string
+
+
+A text value.
+
+Must be a colon-separated list of group names containing only alphanumeric characters, - or _.
 
 ## `configure authority router system software-access`
 
@@ -45068,6 +45259,7 @@ Syslog configuration lets administrators configure the SSR&#x27;s interaction wi
 | `delete` | Delete configuration data |
 | [`dropped-packets-cache`](#configure-authority-router-system-syslog-dropped-packets-cache) | Configure Dropped Packets Cache |
 | [`facility`](#configure-authority-router-system-syslog-facility) | The facility under which syslog messages will be recorded. |
+| [`forwarding-spool-max-size`](#configure-authority-router-system-syslog-forwarding-spool-max-size) | Maximum disk space, in MiB, used to hold syslog messages when a remote server cannot be reached. This limit applies to one persistent queue per node; adding servers does not create additional persistent queues. Set a value from 20 to 10240 MiB, or use &#x27;unlimited&#x27;. The queue may briefly exceed the limit while a message is written. When full, logging may be delayed or messages may be dropped. Lowering the limit does not remove messages already queued. |
 | [`ocsp`](#configure-authority-router-system-syslog-ocsp) | Whether to check the revocation status of the Syslog server&#x27;s certificate. |
 | `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
 | [`protocol`](#configure-authority-router-system-syslog-protocol) | Use TCP or UDP protocol to communicate with syslog server. |
@@ -45252,6 +45444,50 @@ Options:
 - local6:      syslog local use 6 facility reserved for local use
 - local7:      syslog local use 7 facility reserved for local use
 - any:         match any syslog facility
+
+## `configure authority router system syslog forwarding-spool-max-size`
+
+Maximum disk space, in MiB, used to hold syslog messages when a remote server cannot be reached. This limit applies to one persistent queue per node; adding servers does not create additional persistent queues. Set a value from 20 to 10240 MiB, or use &#x27;unlimited&#x27;. The queue may briefly exceed the limit while a message is written. When full, logging may be delayed or messages may be dropped. Lowering the limit does not remove messages already queued.
+
+#### Usage
+
+```
+configure authority router system syslog forwarding-spool-max-size [<union>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| union | The value to set for this field |
+
+#### Description
+
+Units: MiB
+
+Default: 1024
+
+##### union
+
+
+A value that corresponds to one of its member types.
+
+Must be one of the following types:
+
+##### (0) uint64:
+
+
+An unsigned 64-bit integer.
+
+Range: 20-10240
+
+##### (1) enumeration
+
+
+A value from a set of predefined names.
+
+Options:
+- unlimited:    No limit on this value.
 
 ## `configure authority router system syslog ocsp`
 
@@ -45742,6 +45978,141 @@ Options:
 - info:         Only record log messages with level &quot;info&quot; or higher
 - debug:        Only record log messages with level &quot;debug&quot; or higher
 
+## `configure authority router system trusted-ca-certificate`
+
+The trusted-ca-certificate configuration contains CA certificate content.
+
+#### Usage
+
+```
+configure authority router system trusted-ca-certificate <name>
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| name | An identifier for the trusted CA certificate. |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`content`](#configure-authority-router-system-trusted-ca-certificate-content) | certificate content. |
+| `delete` | Delete configuration data |
+| [`file`](#configure-authority-router-system-trusted-ca-certificate-file) | Name of file that contains certificate content. |
+| [`name`](#configure-authority-router-system-trusted-ca-certificate-name) | An identifier for the trusted CA certificate. |
+| `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
+| `show` | Show configuration data for &#x27;trusted-ca-certificate&#x27; |
+| [`validation-mode`](#configure-authority-router-system-trusted-ca-certificate-validation-mode) | Trusted CA certificate validation mode. |
+
+## `configure authority router system trusted-ca-certificate content`
+
+certificate content.
+
+#### Usage
+
+```
+configure authority router system trusted-ca-certificate content [<string>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| string | The value to set for this field |
+
+#### Description
+
+##### string
+
+
+A text value.
+
+
+
+## `configure authority router system trusted-ca-certificate file`
+
+Name of file that contains certificate content.
+
+#### Usage
+
+```
+configure authority router system trusted-ca-certificate file [<filepointer>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| filepointer | The value to set for this field |
+
+#### Description
+
+##### filepointer (string)
+
+
+A string representing an allowable security related file name.
+
+Must contain only alphanumeric characters or any of the following: _ - .
+
+
+
+## `configure authority router system trusted-ca-certificate name`
+
+An identifier for the trusted CA certificate.
+
+#### Usage
+
+```
+configure authority router system trusted-ca-certificate name [<name-id>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| name-id | The value to set for this field |
+
+#### Description
+
+##### name-id (string)
+
+
+A string identifier which only uses alphanumerics, underscores, or dashes, and cannot exceed 63 characters.
+
+Must contain only alphanumeric characters or any of the following: _ -
+Length: 0-63
+
+
+
+## `configure authority router system trusted-ca-certificate validation-mode`
+
+Trusted CA certificate validation mode.
+
+#### Usage
+
+```
+configure authority router system trusted-ca-certificate validation-mode [<certificate-validation-mode>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| certificate-validation-mode | The value to set for this field |
+
+#### Description
+
+##### certificate-validation-mode (enumeration)
+
+
+Sets the mode of certificate validation
+
+Options:
+- strict:    Reject insecure certificates during import.
+- warn:      Warn when importing insecure certificates
+
 ## `configure authority router udp-transform`
 
 UDP transform settings for interoperating with stateful TCP firewalls for nodes within the router.
@@ -45871,6 +46242,141 @@ Default: 30
 An unsigned 32-bit integer.
 
 Range: 1-86400
+
+## `configure authority router waypoint-pool-exhaustion-alarm-threshold-profile`
+
+Waypoint Pool Exhaustion Alarm Threshold Profile configuration. Applied when a waypoint pool (per node or inter-router path) is created; changes to this profile do not affect already-created pools until they are recreated (e.g. node/path removed and re-added, or a process restart).
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`alarm-clear-threshold`](#configure-authority-router-waypoint-pool-exhaustion-alarm-threshold-profile-alarm-clear-threshold) | Alarm clear threshold, configurable between 0-100%, default is 80%. The alarm is cleared when port usage falls to or below this value. |
+| [`alarm-clear-waiting-window`](#configure-authority-router-waypoint-pool-exhaustion-alarm-threshold-profile-alarm-clear-waiting-window) | Alarm clear waiting window, in seconds. A value of 0 clears the alarm immediately. The alarm is cleared only if port usage stays at or below the clear threshold for this duration. Default is 180 seconds. |
+| [`alarm-trigger-threshold`](#configure-authority-router-waypoint-pool-exhaustion-alarm-threshold-profile-alarm-trigger-threshold) | Alarm trigger threshold, configurable between 0-100%, default is 90%. The alarm is triggered when port usage rises above this value. |
+| [`alarm-trigger-waiting-window`](#configure-authority-router-waypoint-pool-exhaustion-alarm-threshold-profile-alarm-trigger-waiting-window) | Alarm trigger waiting window, in seconds. A value of 0 raises the alarm immediately. The alarm is raised only if port usage stays above the trigger threshold for this duration. Default is 180 seconds. |
+| `delete` | Delete configuration data |
+| `override-generated` | Force auto-generated configuration and any modifications to it to persist on commit |
+| `show` | Show configuration data for &#x27;waypoint-pool-exhaustion-alarm-threshold-profile&#x27; |
+
+## `configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-clear-threshold`
+
+Alarm clear threshold, configurable between 0-100%, default is 80%. The alarm is cleared when port usage falls to or below this value.
+
+#### Usage
+
+```
+configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-clear-threshold [<percentage>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| percentage | The value to set for this field |
+
+#### Description
+
+Units: percent
+
+Default: 80
+
+##### percentage (uint8)
+
+
+Integer indicating a percentage value
+
+Range: 0-100
+
+
+
+## `configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-clear-waiting-window`
+
+Alarm clear waiting window, in seconds. A value of 0 clears the alarm immediately. The alarm is cleared only if port usage stays at or below the clear threshold for this duration. Default is 180 seconds.
+
+#### Usage
+
+```
+configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-clear-waiting-window [<uint16>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| uint16 | The value to set for this field |
+
+#### Description
+
+Units: seconds
+
+Default: 180
+
+##### uint16
+
+An unsigned 16-bit integer.
+
+Range: 0-300
+
+## `configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-trigger-threshold`
+
+Alarm trigger threshold, configurable between 0-100%, default is 90%. The alarm is triggered when port usage rises above this value.
+
+#### Usage
+
+```
+configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-trigger-threshold [<percentage>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| percentage | The value to set for this field |
+
+#### Description
+
+Units: percent
+
+Default: 90
+
+##### percentage (uint8)
+
+
+Integer indicating a percentage value
+
+Range: 0-100
+
+
+
+## `configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-trigger-waiting-window`
+
+Alarm trigger waiting window, in seconds. A value of 0 raises the alarm immediately. The alarm is raised only if port usage stays above the trigger threshold for this duration. Default is 180 seconds.
+
+#### Usage
+
+```
+configure authority router waypoint-pool-exhaustion-alarm-threshold-profile alarm-trigger-waiting-window [<uint16>]
+```
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| uint16 | The value to set for this field |
+
+#### Description
+
+Units: seconds
+
+Default: 180
+
+##### uint16
+
+
+An unsigned 16-bit integer.
+
+Range: 0-300
 
 ## `configure authority routing`
 
@@ -52514,6 +53020,7 @@ configure authority ssl-proxy-profile name [<name-id>]
 A string identifier which only uses alphanumerics, underscores, or dashes, and cannot exceed 63 characters.
 
 Must contain only alphanumeric characters or any of the following: _ -
+SSL proxy profile name (none) is reserved.
 Length: 0-63
 
 ## `configure authority ssl-proxy-profile policy`
