@@ -261,6 +261,19 @@ module.exports = {
               },
               {
                 "type": "category",
+                "label": "GCP Hub and Spoke Routers",
+                "items": [
+                  "deploy_gcp_hub_spoke_overview",
+                  "deploy_gcp_hub_spoke_prereqs",
+                  "deploy_gcp_hub_spoke_hub_vm",
+                  "deploy_gcp_hub_spoke_spoke_vm",
+                  "deploy_gcp_hub_spoke_onboard",
+                  "deploy_gcp_hub_spoke_config",
+                  "deploy_appendix_gcp_hub_spoke",
+                ],
+              },
+              {
+                "type": "category",
                 "label": "Azure Hub and Spoke Routers",
                 "items": [
                   "deploy_azure_hub_spoke_overview",
