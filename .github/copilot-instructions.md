@@ -200,9 +200,10 @@ If content is version-specific:
 
 When updating the release tables in [docs/about_releases.mdx](../docs/about_releases.mdx) (row data lives in [docs/about_releases_table.js](../docs/about_releases_table.js)):
 - Confirm **First Release Shipping Date** against the R1 release date in that stream's release notes.
-- For streams governed by the documented support model, calculate EoE from R1: STS = R1 + 15 months; LTS = R1 + 30 months. Calculate EoS = EoE + 6 months.
+- For streams governed by the documented support model, calculate the minimum EoE from R1: STS = R1 + 15 months; LTS = R1 + 30 months. Calculate the minimum EoS by adding 6 months to the minimum EoE.
 - Use the stream's documented support designation; do not calculate from the date an STS/LTS suffix was assigned.
-- Check each row against the standard calculations or its documented support extension. Move a stream from **General Availability** to **Out of Support** when its applicable EoS has passed.
+- Treat the calculated dates as minimums, not exact matches. Preserve confirmed extensions. If dates differ from the model and no confirmed extension is documented, ask the author to confirm the applicable EoE and EoS dates before changing the row.
+- Move a stream from **General Availability** to **Out of Support** when its applicable EoS has passed.
 - Preserve the SSR 6.2 support extension: EoE September 6, 2026; EoS March 6, 2027.
 - Preserve historical dates for streams outside this model unless an authoritative source confirms they should be recalculated.
 

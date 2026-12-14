@@ -24,8 +24,8 @@ const releaseStreams = [
     latestDoc: 'release_notes_128t_7.1',
     latestAnchor: 'release-718-9-sts',
     lifetime: 'STS',
-    eoe: '2027-03-04',
-    eos: '2027-09-04',
+    eoe: '2027-03-10',
+    eos: '2027-09-10',
   },
   {
     stream: '7.0',
@@ -38,8 +38,8 @@ const releaseStreams = [
     latestDoc: 'release_notes_128t_7.0',
     latestAnchor: 'release-707-2-lts',
     lifetime: 'LTS',
-    eoe: '2028-04-14',
-    eos: '2028-10-14',
+    eoe: '2028-08-24',
+    eos: '2029-02-24',
   },
   {
     stream: '6.2',
