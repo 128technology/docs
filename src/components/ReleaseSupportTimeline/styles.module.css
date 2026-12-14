@@ -1,0 +1,187 @@
+.tableScroller {
+  margin: 1rem 0 2rem;
+  overflow-x: auto;
+}
+
+.releaseTable {
+  min-width: 760px;
+  width: 100%;
+}
+
+.timeline {
+  margin: 1.5rem 0 2rem;
+}
+
+.legend {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.legend > span {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.engineeringSwatch,
+.supportSwatch {
+  display: inline-block;
+  height: 0.85rem;
+  width: 0.85rem;
+}
+
+.engineeringSwatch,
+.engineeringBar {
+  background: #01a982;
+}
+
+.supportSwatch,
+.supportBar {
+  background: #a4e4d4;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: minmax(7rem, 9rem) minmax(0, 1fr);
+}
+
+.releaseColumn,
+.calendarColumn {
+  min-width: 0;
+}
+
+.axis,
+.axisLabel {
+  border-bottom: 1px solid var(--ifm-color-emphasis-500);
+  height: 2.5rem;
+  position: relative;
+}
+
+.axisLabel {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  padding-left: 0.5rem;
+}
+
+.yearLabel {
+  bottom: 0.45rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.85rem;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.yearMarker {
+  border-left: 1px solid var(--ifm-color-emphasis-200);
+  bottom: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+}
+
+.axis .yearMarker {
+  bottom: 0;
+}
+
+.todayLabel {
+  background: var(--ifm-background-color);
+  bottom: 0.1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0 0.25rem;
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.timelineFooter {
+  height: 1.5rem;
+  position: relative;
+}
+
+.todayLine {
+  border-left: 2px dotted var(--ifm-color-emphasis-700);
+  bottom: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  z-index: 1;
+}
+
+.releaseLabel,
+.trackRow {
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  height: 2.75rem;
+}
+
+.releaseLabel {
+  align-items: center;
+  display: flex;
+  gap: 0.45rem;
+  padding-left: 0.5rem;
+}
+
+.releaseLabel span {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.timelineViewport {
+  overflow: hidden;
+}
+
+.timelineCanvas {
+  position: relative;
+  width: 100%;
+}
+
+.axis,
+.trackRow {
+  min-width: 100%;
+}
+
+.trackRow {
+  align-items: center;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.engineeringBar,
+.supportBar {
+  height: 1.25rem;
+  position: absolute;
+  top: 0.7rem;
+}
+
+.timelineNote {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.85rem;
+  margin: 0.75rem 0 0;
+}
+
+@media (max-width: 600px) {
+  .calendar {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+
+  .releaseLabel {
+    gap: 0.25rem;
+    padding-left: 0.25rem;
+  }
+
+  .releaseLabel span,
+  .yearLabel {
+    font-size: 0.75rem;
+  }
+
+  .legend {
+    justify-content: flex-start;
+  }
+}

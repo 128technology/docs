@@ -1,0 +1,82 @@
+---
+title: List of Releases
+sidebar_label: SSR Releases
+---
+
+import {
+  GeneralAvailabilityTable,
+  OutOfSupportTable,
+  ReleaseSupportTimeline,
+} from '../src/components/ReleaseSupportTimeline';
+
+The SSR software follows a semantic versioning scheme. Semantic versioning is a simple scheme built around the `name-X.Y.Z-build-milestone` concept. `X` is incremented for every major release. A major release can be the introduction of major features or when backwards compatibility _may_ be broken. `Y` is a minor release with solely non-breaking feature additions. `Z` is designated for bug fixes in previous releases. `-build` is used to denote the incremental process of development until the culmination in the final release. `-milestone` can be one of `r1`, `r2`, `sts` or `lts`.
+
+Starting with version `5.4.0` the `-build` will reflect the number of iterations the release candidate went through prior to release. The build number will never increment once the software has been released. The build number will be included in the release notes for the respective version.
+
+## SSR Software Release Model
+
+Beginning with version `6.1.0`, the SSR software release model provides a predictable schedule for delivering new features, providing maintenance updates, and supporting software over the long term.
+
+### Release Lifecycle
+
+A new SSR release stream (`major.minor`) starts every six months and follows this sequence:
+
+1. **R1** introduces the first set of new feature content for the release stream.
+2. **R2** follows approximately three months later and adds feature content to the same stream. After R2 becomes available, all subsequent maintenance releases for that stream are based on R2.
+3. **STS or LTS designation** is assigned approximately three months after R2. The designation alternates between successive release streams.
+
+### Patch Releases
+
+Patch releases provide defect fixes throughout the supported lifecycle and are generally planned monthly. Out-of-cycle patches may also be provided to address critical customer issues.
+
+### Support Designation
+
+The primary difference between Standard Term Support (STS) and Long Term Support (LTS) is the duration of engineering maintenance. Support dates are calculated from the R1 release date:
+
+| Designation | End of Engineering Support (EoE) | End of Support (EoS) |
+| ----------- | -------------------------------- | -------------------- |
+| STS | R1 + 15 months (9 months after STS designation) | EoE + 6 months |
+| LTS | R1 + 30 months (24 months after LTS designation) | EoE + 6 months |
+
+STS gives you access to a newer release stream if you upgrade frequently. LTS provides an extended maintenance window for environments that prioritize longer software lifecycles. Because release streams overlap, you can plan upgrades around your operational and qualification requirements rather than treating every feature release as mandatory.
+
+:::info
+Issues resolved in a release are merged into subsequent releases chronologically AND lexicographically.
+
+For example, issues resolved in `4.3.12`, which was released on 3/12/2021, are resolved in `4.5.6`, which was released on 3/26/2021 and also resolved in `5.1.0`, which was released on 3/15/2021, and so on.
+
+However, issues resolved in `4.3.12`, which was released on 3/12/2021 are not addressed in `4.5.5` because `4.5.5` was released on 2/10/2021. Even though `4.5.5` is lexicographically higher than `4.3.12`, it is chronologically older than 4.3.12.
+:::
+
+| Term   | Definition |
+| ------ | ---------- |
+| EoE    | End of Engineering support. Patches will no longer be produced after this date. |
+| EoS    | End of Support. 6 months following EoE date. Release is EoL and TAC is unable to support unless software is upgraded. |
+| Major  | Introduction of significant features or backwards incompatibility. |
+| Minor  | New feature content. |
+| Patch  | Bug fixes only. |
+| -build | Final build version released. |
+| R1     | First feature release of every release stream (major.minor). |
+| R2     | Second feature release of every release stream, approximately 3 months after R1. |
+| sts    | Standard Term Support. EoE is 15 months after R1. |
+| lts    | Long Term Support. EoE is 30 months after R1. |
+
+## General Availability
+
+For release streams that follow this model, calculate the support dates in both tables from the **First Release Shipping Date** (R1): STS EoE is R1 + 15 months, LTS EoE is R1 + 30 months, and EoS is EoE + 6 months. Use the stream's support designation to choose the EoE calculation.
+
+<GeneralAvailabilityTable />
+
+SSR 6.2 is an exception to the standard schedule. Its engineering support and end-of-support dates were extended to support customers.
+
+## Release Support Timeline
+
+The timeline shows each release stream that is still within its End of Support date: engineering support followed by support-only time. It automatically fits every active stream with a six-month buffer at each end. The dotted line marks today's date.
+
+<ReleaseSupportTimeline />
+
+## Out of Support
+
+<OutOfSupportTable />
+
+Please refer to the [Software Support Policy](about_support_policy.md) page to understand the lifecycle of SSR releases.

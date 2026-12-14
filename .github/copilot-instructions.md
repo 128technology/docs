@@ -196,6 +196,16 @@ If content is version-specific:
 - For KB entries, use the `tags` frontmatter (`['6.1', '6.1.7']`).
 - Do not silently document behavior that only exists in unreleased builds.
 
+### Release Support Dates
+
+When updating the release tables in [docs/about_releases.mdx](../docs/about_releases.mdx) (row data lives in [docs/about_releases_table.js](../docs/about_releases_table.js)):
+- Confirm **First Release Shipping Date** against the R1 release date in that stream's release notes.
+- For streams governed by the documented support model, calculate EoE from R1: STS = R1 + 15 months; LTS = R1 + 30 months. Calculate EoS = EoE + 6 months.
+- Use the stream's documented support designation; do not calculate from the date an STS/LTS suffix was assigned.
+- Check each row against the standard calculations or its documented support extension. Move a stream from **General Availability** to **Out of Support** when its applicable EoS has passed.
+- Preserve the SSR 6.2 support extension: EoE September 6, 2026; EoS March 6, 2027.
+- Preserve historical dates for streams outside this model unless an authoritative source confirms they should be recalculated.
+
 ---
 
 ## 12. Research workflow
