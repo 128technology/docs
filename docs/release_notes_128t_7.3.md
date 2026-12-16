@@ -81,7 +81,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 **[Rollback](intro_rollback.md) (to the previously installed version) is supported.**
 
-## Release 7.3.0-12r1
+## Release 7.3.0-19r1
 
 **Release Date:** December 17, 2026
 

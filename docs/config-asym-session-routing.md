@@ -13,9 +13,9 @@ Asymmetric session routing addresses this problem by detecting the collision and
 
 ## How It Works
 
-The examples in this section use a spoke router that peers with two hubs, Hub 1 and Hub 2. A client on the spoke LAN opens a session - Session S - to a server beyond the hubs. The SSR routes the forward traffic through Hub 1, but routing policy in the core network returns the server's traffic through Hub 2.
+The examples in this section use a spoke router that peers with two hubs, Hub 1 and Hub 2. A client on the spoke LAN opens a session to a server beyond the hubs. The SSR routes the forward traffic through Hub 1, but routing policy in the core network returns the server's traffic through Hub 2.
 
-Because Hub 2 has no record of the original session, it creates a new session - Session H - for the return traffic. When that traffic reaches the spoke, the spoke has two sessions for the same conversation: the original session through Hub 1 and the new session from Hub 2. Asymmetric session routing resolves this conflict on each router in the path.
+Because Hub 2 has no record of the original session, it creates a new session for the return traffic. When that traffic reaches the spoke, the spoke has two sessions for the same conversation: the original session through Hub 1 and the new session from Hub 2. Asymmetric session routing resolves this conflict on each router in the path.
 
 The following diagram shows how the spoke, Hub 2, and Hub 1 respond when return traffic arrives through Hub 2.
 
@@ -25,7 +25,27 @@ The following diagram shows how the spoke, Hub 2, and Hub 1 respond when return 
 
 When the spoke detects the collision, it keeps the original session but moves it to the peer the network is using. The spoke updates the original session to send forward traffic to Hub 2 and to expect return traffic from Hub 2. The session ID and the direction of the session do not change.
 
-The next packet that originates at the spoke - `Session S` - is sent to Hub 2. Hub 2 recognizes that Hub `Session H` has been marked as stale by the spoke. Until Hub 2 processes a packet for `Session S`, any traffic belonging to `Session H` from the server still arrives at Hub 2 as `Session H` and forwarded to the Spoke. The Spoke recognizes that it has already corrected `Session S` based on the earlier receipt of traffic for `Session H` and delivers those packets to the LAN without repeating the correction.
+#### Asymmetric Session Lifecycle
+
+The following explanation walks through the life of the sessions in an asymmetry scenario, using a TCP connection:
+
+1. The client SYN arrives at the Spoke. The Spoke creates a new session, `Session S`. SSR vector policy prefers a Hub 1 peer next-hop.
+
+2. The SYN arrives on Hub 1 for `Session S`. `Session S` is built and forwarded out the Hub 1 LAN into the core network.
+
+3. The server within the core generates a SYN-ACK. The core network forwards any client-destined packets to Hub 2, instead of Hub 1.
+
+4. Hub 2 receives the SYN-ACK. Hub 2 has no knowledge about `Session S`, so it creates a new session - `Session H` - likely using a different service, to forward the SYN-ACK to the Spoke.
+
+5. The Spoke receives the SYN-ACK for `Session H`. During installation of `Session H`, a flow collision occurs against `Session S` on their respective LAN flows.
+
+6. The Spoke recognizes this as a peer asymmetry collision, and abandons the creation of `Session H` in favor of an update of `Session S`. `Session S` is given a new next-hop peer of Hub 2, matching the source peer of the SYN-ACK packet. The SYN-ACK is then forwarded out the LAN flow of `Session S` toward the client.
+
+7. The client ACK arrives on the Spoke and is a flow-hit for `Session S`. The ACK is forwarded to Hub 2 using `Session S`. It also carries with it metadata indicating `Session H` as stale.
+
+8. The ACK arrives at Hub 2 for `Session S` as a flow-miss. Hub 2 deletes `Session H`, as signaled by metadata, and processes the ACK as a new session packet. This allows `Session S` to be created. The ACK is then forwarded out the Hub 2 LAN to the server.
+
+9. At this point, all routers in the path from client to server are using `Session S`for this TCP conversation. Any client packets are forward flow-hits through the overlay and any server packets are reverse flow-hits.
 
 ### Session Cleanup
 

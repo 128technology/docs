@@ -1,4 +1,18 @@
 const releaseStreams = [
+    {
+    stream: '7.3',
+    section: 'ga',
+    r1: '2026-12-17',
+    initialVersion: '7.3.0',
+    initialDoc: 'release_notes_128t_7.3',
+    initialAnchor: 'release-730-19r1',
+    latestVersion: '7.3.0',
+    latestDoc: 'release_notes_128t_7.3',
+    latestAnchor: 'release-730-19r1',
+    lifetime: 'STS',
+    eoe: '2028-03-17',
+    eos: '2029-09-17',
+  },
   {
     stream: '7.2',
     section: 'ga',
