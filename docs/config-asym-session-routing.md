@@ -13,9 +13,9 @@ Asymmetric session routing addresses this problem by detecting the collision and
 
 ## How It Works
 
-The examples in this section use a spoke router that peers with two hubs, Hub 1 and Hub 2. A client on the spoke LAN opens a session to a server beyond the hubs. The SSR routes the forward traffic through Hub 1, but routing policy in the core network returns the server's traffic through Hub 2.
+The examples in this section use a spoke router that peers with two hubs, Hub 1 and Hub 2. A client on the spoke LAN opens a session - Session S - to a server beyond the hubs. The SSR routes the forward traffic through Hub 1, but routing policy in the core network returns the server's traffic through Hub 2.
 
-Because Hub 2 has no record of the original session, it creates a new session for the return traffic. When that traffic reaches the spoke, the spoke has two sessions for the same conversation: the original session through Hub 1 and the new session from Hub 2. Asymmetric session routing resolves this conflict on each router in the path.
+Because Hub 2 has no record of the original session, it creates a new session - Session H - for the return traffic. When that traffic reaches the spoke, the spoke has two sessions for the same conversation: the original session through Hub 1 and the new session from Hub 2. Asymmetric session routing resolves this conflict on each router in the path.
 
 The following diagram shows how the spoke, Hub 2, and Hub 1 respond when return traffic arrives through Hub 2.
 
@@ -25,11 +25,11 @@ The following diagram shows how the spoke, Hub 2, and Hub 1 respond when return 
 
 When the spoke detects the collision, it keeps the original session but moves it to the peer the network is using. The spoke updates the original session to send forward traffic to Hub 2 and to expect return traffic from Hub 2. The session ID and the direction of the session do not change.
 
-The spoke then notifies Hub 2 of the change. The next packet that the spoke sends to Hub 2 for this session identifies the session that Hub 2 created for the return traffic as stale. Until Hub 2 processes that packet, return traffic from the server still arrives on the stale session. The spoke recognizes that it has already corrected the session and delivers those packets to the LAN without repeating the correction.
+The next packet that originates at the spoke - `Session S` - is sent to Hub 2. Hub 2 recognizes that Hub `Session H` has been marked as stale by the spoke. Until Hub 2 processes a packet for `Session S`, any traffic belonging to `Session H` from the server still arrives at Hub 2 as `Session H` and forwarded to the Spoke. The Spoke recognizes that it has already corrected `Session S` based on the earlier receipt of traffic for `Session H` and delivers those packets to the LAN without repeating the correction.
 
 ### Session Cleanup
 
-When Hub 2 receives the packet that identifies its stale session, it deletes that session and creates a new session in its place. Traffic in both directions now follows the same path through Hub 2, and the routers forward packets without additional session processing.
+When Hub 2 receives the packet that identifies the stale session, it deletes that session and creates a new session in its place. Traffic in both directions now follows the same path through Hub 2, and the routers forward packets without additional session processing.
 
 Hub 1 still holds the original session, but no traffic reaches it after the spoke moves the session to Hub 2. The idle session eventually times out. 
 
@@ -38,7 +38,8 @@ Hub 1 still holds the original session, but no traffic reaches it after the spok
 - **Corrections are reactive.** The SSR corrects each session after the collision occurs. A new session between the same endpoints goes through the same collision and correction.
 - **Network routing takes precedence.** When asymmetry is present, the overlay path imposed by the network overrides SSR routing policy, such as vector-based path selection, for the corrected session.
 - **A path path to the new peer must be available.** If the spoke cannot use the path to Hub 2, the session update fails and the spoke drops the packet.
-- **The session will retain the learned next-hop peer.** The session will continue to only consider paths toward the updated peer even across session modifications, even if another path to a different peer is considered better per vector priority. Only when ALL paths to the learned peer are unavailable will the session revert to typical FIB / load-balanced policy path selection.
+- **The session will retain the learned next-hop peer.** The session will continue to only consider paths toward the updated peer even across session modifications, even if another path to a different peer is considered better per vector priority. Only when ALL paths to the learned peer are unavailable will the session revert to typical FIB / load-balanced policy path selection. If the core reroutes the session either back to hub1 or to a hub3, the collision may re-occur. In that case, the asymmetry handling will manage the collision and route accordingly.
+
 - **Asymmetric Session Routing and route withdrawal:** When enabling Asymmetric Session Routing, ensure that the core network withdraws its routes to a hub (for example, using dynamic routing protocols) when all SVR peer paths between that hub and a spoke are lost. In some cases, using Asymmetric Session Routing may result in a stuck session scenario, and is not currently recommended for use with static paths. Configurations using `bgp-over-svr` may avoid this scenario. For example, when the `spoke-to-hub2` SVR paths fail, the associated BGP routes are withdrawn, allowing the core network to route return traffic through hub1 instead.
 
 ## Basic Configuration
@@ -91,7 +92,7 @@ Additionally, you can run `show stats service-area received stale-session-remove
 
 ### Considerations and Limitations
 
-- **Corrections complete after the next client packet.** The spoke corrects its own session as soon as it detects the collision, but Hub 2 corrects its session only after it receives the next packet from the client side. Until then, return traffic from the server continues to arrive on the stale session, and the spoke processes each of those packets in full before delivering it to the LAN.
+- **Corrections complete after the next client packet.** The spoke corrects its own session as soon as it detects the collision, but Hub 2 corrects its session only after it receives the next packet from the client side - the old session is deleted and the session from the spoke is identified as a new session. Until then, return traffic from the server continues to arrive on the stale session, and the spoke processes each of those packets in full before delivering it to the LAN.
 
 - **Outbound-only adjacencies require no additional configuration.** When a hub's adjacency to the spoke uses a [`peer-connectivity`](config_command_guide.md#configure-authority-router-node-device-interface-network-interface-adjacency-peer-connectivity) value of `outbound-only`, such as when the spoke is behind a firewall or NAT device, return traffic reaches the spoke through the firewall opening that the routers use for BFD. Asymmetric session routing works with this connectivity without any change to your configuration.
 

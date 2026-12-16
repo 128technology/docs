@@ -37,7 +37,7 @@ Users upgrading a virtual machine, including those on AWS or Azure, previously i
 
 Due to changes in the base SSR/Linux OS in 7.X, interface naming behavior has changed for virtual machines. Older SSR versions using earlier versions of the SSR OS may have named Linux interfaces with the `ethX` naming convention. Interfaces in 7.X and above use the Linux predictable interface naming convention as seen in SSR hardware installs. This change in interface naming could prevent existing Linux interface configurations not to apply to the `ethX`-named interface. This applies to interfaces configured directly in Linux, such as dedicated management interfaces, and **not** interfaces configured via SSR configuration.  
 
-This issue is currently being addressed by engineering. However, if your deployment requires an upgrade to 7.X on a VM configured with interfaces using the `ethX` naming convention, please ensure that console access is available, as manual updates to the Linux interface configuration may be required.
+If your deployment requires an upgrade to 7.X on a VM configured with interfaces using the `ethX` naming convention, please ensure that console access is available, as manual updates to the Linux interface configuration may be required.
 
 To avoid manual Linux interface configuration, define these management interfaces in the SSR configuration as non-forwarding interfaces. Configure a `device-interface` with `forwarding` set to `false`, identify the NIC by its `pci-address`, and add a single `network-interface` of type `external` with the management address settings. The SSR then generates and maintains the Linux interface configuration (`ifcfg`) using the interface name that the operating system assigns, so the configuration remains valid regardless of the naming convention. This applies to conductors as well as routers. Note the following:
 
@@ -57,11 +57,11 @@ When the conductor is initially upgraded to an image-based installation, it will
 
 **Offline-Mode: Upgrading 6.3.x Conductor Deployments to 6.3.x+**
 
-An issue has been identified that may be observed in conductor deployments running version 6.3.x software, when attempting to upgrade from one 6.3.x patch release to another. This results in the message, “SSR firmware upgrade failed for the local node: SSR upgrade failed after reboot”. To work around this, run `request system software upgrade installation-service` from the command line of the Conductor, after importing the image-based ISO. Once complete, perform the full system upgrade from the Web interface. This issue will be resolved in a future release. 
+An issue has been identified that may be observed in conductor deployments running version 6.3.x software, when attempting to upgrade from one 6.3.x patch release to another. This results in the message, “SSR firmware upgrade failed for the local node: SSR upgrade failed after reboot”. To work around this, run `request system software upgrade installation-service` from the command line of the Conductor, after importing the image-based ISO. Once complete, perform the full system upgrade from the Web interface.
 
 **Offline-Mode: Onboarding Routers Running older SSR Software to a 6.3.x Conductor**
 
-An issue has been identified when onboarding SSR routers installed with older versions of software (such as 5.4.4) to Conductors running 6.3.x, when running in offline-mode. In some cases, certain software packages are not available to be installed during onboarding. To work around this issue, import the **package-based** (the "128T" prefixed) ISO for the current conductor version onto the conductor. This provides the necessary software packages to complete the onboarding process. This issue will be resolved in a future release. 
+An issue has been identified when onboarding SSR routers installed with older versions of software (such as 5.4.4) to Conductors running 6.3.x, when running in offline-mode. In some cases, certain software packages are not available to be installed during onboarding. To work around this issue, import the **package-based** (the "128T" prefixed) ISO for the current conductor version onto the conductor. This provides the necessary software packages to complete the onboarding process. For additional information, see [Upgrades with Restricted Internet Access](upgrade_restricted_access.md#import-iso).
 
 :::important
 After installing / upgrading to SSR 7.1.3 or later, downgrading *to an earlier version* of SSR software where Configuration Integrity (CI) is not available is NOT supported. 
@@ -83,7 +83,7 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 
 ## Release 7.3.0-12r1
 
-**Release Date:** December 15, 2026
+**Release Date:** December 17, 2026
 
 ### New Features
 
@@ -133,29 +133,15 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 ------
 - **I95-65452 Router Disconnected From the Conductor After an SSH Forwarding Channel Failure:** Resolved an issue where an SSH forwarding channel used by the salt-minion could fail silently while the SSH transport remained active, leaving the router disconnected from the conductor until manual intervention. The minion-connector now detects failed forwarding channels and includes protection against a deadlock when migrating to a different conductor.
 ------
-- **I95-65549 BYOL Version 5.1:** The BYOL image has been updated to version 5.1.
-------
 - **I95-65581 Router Unable to Connect to the Conductor After Secure Conductor Onboarding:** Resolved an issue where routers onboarded using Secure Conductor Onboarding could fail to connect to the conductor, because the minion-connector blocked use of the SSH tunnel until it recorded an SSH key exchange that occurs outside of its control during onboarding. This check has been removed.
 ------
 - **I95-65619 Router Node Remains Disconnected After an SSH Connection Disruption:** Resolved an issue where a managed router node could remain in a `DISCONNECTED` state on the conductor for an extended period following an SSH connection disruption, during which the conductor could not manage the node. Timeouts have been added at the service and application layers to ensure timely recovery.
 ------
-- **I95-65924 Asymmetric Routing Session Collision Handling on Hubs:** When an SVR packet arrives at a hub with metadata identifying a stale session, the hub now removes the stale session and establishes the new session, using the previous reverse next hop to determine the new forward next hop.
-------
-- **I95-65926 Asymmetric Routing Session Collision Handling for HA Routers:** Asymmetric routing session collision handling now supports high availability routers where the WAN interfaces are distributed across both nodes.
-------
 - **I95-65964 IP Address SANs Not Recognized in TLS Syslog Certificates:** Resolved an issue where TLS syslog forwarding failed with a certificate mismatch error when the syslog server was identified by IP address and its certificate contained an IP address subject alternative name (SAN). IP address SANs in X.509 certificates are now supported.
-------
-- **I95-66132 Granular RBAC Controls for Certificate Management APIs:** The certificate management REST APIs now authorize requests against the router-level `certificate-management` resource (`128t:/authority/router/<router-name>/certificate-management`) instead of requiring access to the entire configuration. A built-in role template has been added to create roles with access to client certificates, trusted CA certificates, CRLs, and the certificate APIs for a router. Existing roles that relied on full configuration access to use these APIs must be updated.
-------
-- **I95-66145 Router-Level Trusted CA Certificates for TLS Syslog and RADIUS:** Trusted CA certificates configured at the router level are now installed into the system trust store and used for TLS syslog and RADIUS connections. CA trust is refreshed when the router-level trusted CA configuration changes.
 ------
 - **I95-66151 Network Plugin Script Updates for virtio Compatibility:** Network plugin scripts now remove an interface from its namespace before deleting the namespace, supporting the transition from KNI to virtio-user interfaces.
 ------
 - **I95-66244 False-Positive SSH Forwarding Channel Failures:** Resolved an issue where the SSH forwarding channel health check in the minion-connector reported false-positive channel failures under normal packet loss. This check has been removed; the existing watchdog continues to monitor tunnel health.
-------
-- **I95-66305 Configuration Validation for Router-Level CA Certificates:** Configuration validation and audit event reporting now include trusted CA certificates configured at the router level.
-------
-- **I95-66306 Audit Events for Router-Level CA Certificate Changes:** Audit events are now generated for changes to trusted CA certificate configuration at the router level.
 ------
 - **I95-66334 RIB Retains a Stale Next Hop After Moving an IP Address Between VLANs:** Resolved an issue where moving an IP address from one VLAN network-interface to another on the same device-interface left a RIB entry pointing to the original interface. Connected route deletion is now handled correctly when multiple entries exist for the same prefix.
 ------
@@ -174,8 +160,6 @@ After the installation of SSR 7.x, it is not possible to downgrade to a 6.x vers
 - **I95-66631 LLDP Not Transmitted on Bond Member Interfaces:** Resolved an issue where, after upgrading, LLDP advertisements were not transmitted on bond member interfaces, so neighboring switches no longer detected the SSR as an LLDP neighbor. The parent bond interface is now identified correctly, and LLDP is transmitted on each bond member.
 ------
 - **I95-66687 Per-Peer Metadata Key Support for ESKM:** Added per-peer ESKM metadata key negotiation, isolating key handling for each peer and improving recovery across peer and HA restarts.
-------
-- **I95-66697 Certificate Name Uniqueness Validation:** Configuration validation now covers trusted CA certificates configured at the router level and requires certificate names to be unique across client and CA certificates.
 ------
 - **I95-66705 Software Access Terminology in the Onboarding Configuration:** The onboarding configuration now uses `software-access` instead of `artifactory` for software repository access settings, matching SSR configuration terminology. Both options are honored.
 ------

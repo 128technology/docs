@@ -154,7 +154,7 @@ After a successful `PUT`, no configuration change is needed; the `file` entry ke
 
 #### Delete: `DEL /api/v1/certificate` 
 
-This will delete a trusted CA certificate. 
+This API can be used to delete a trusted CA certificate that was previously ingested with the API workflows. See [Certificate REST API Authorization](#certificate-rest-api-authorization) for more information. 
 
 #### Missing File
 
@@ -301,7 +301,7 @@ config
                     file  site-ca
 ```
 
-These rules also apply to configurations that use only authority-level certificates. **See section 7 for the upgrade impact.
+These rules also apply to configurations that use only authority-level certificates. See [Upgrade Impact](#upgrade-impact) for more information.
 
 ## Certificate REST API Authorization
 
