@@ -4,6 +4,7 @@ sidebar_label: Installing a BYOL Conductor-managed Router in AWS
 ---
 
 import InstanceSizing from './_byol_aws_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a BYOL Session Smart Conductor and a BYOL Session Smart Router (SSR) in AWS.
 
@@ -12,6 +13,7 @@ The installation and deployment process consists of the following steps:
 * [Selecting the AMI](#selecting-the-ami).
 * Deploying a [Session Smart Conductor](#session-smart-conductor-deployment).
 * Deploying the [Session Smart Conductor Managed Router](#session-smart-conductor-managed-router-deployment).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 Proceed to the next section [Selecting the AMI](#selecting-the-ami).
 
@@ -86,6 +88,10 @@ To deploy the Session Smart Networking software via the AWS Console:
 
 
 Once the deployment completes, information is provided in the Outputs tab, and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed.
+
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 To login to the instance via SSH, use `t128` as the username and the SSH public key of the IAM user provided in the template.
 
@@ -337,6 +343,10 @@ To deploy the Session Smart Networking software via the AWS Console:
 ![Plans](/img/platforms_aws_deployment_complete.png)
 
 Once the deployment completes, information is provided in the Outputs tab, and the BYOL installation process begins. After the VM is deployed it will take an additional 10-15 minutes for the desired SSR version to be installed.
+
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 To login to the instance via SSH, use `t128` as the username and the SSH public key of the IAM user provided in the template.
 
@@ -599,6 +609,8 @@ In addition to using the cloud formation template, the admin can tag the interfa
 :::note
 The EC2 instance must be assigned the IAM role containing the `ec2_describeNetwork` permission to leverage the interface tagging.
 :::
+
+<ManualImageLoad />
 
 ## Troubleshooting
 
