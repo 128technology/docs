@@ -341,6 +341,12 @@ exit
 The plugin must be updated to version 3.1.3 or later prior to [upgrading the conductor to SSR version 5.4.0.](intro_upgrade_considerations.md#plugin-configuration-generation-changes)
 :::
 
+### Release 5.0.2
+
+#### Issues Fixed
+
+- **PLUGIN-3373** Harden serialization of plugin configuration data in generated Salt states.
+
 ### Release 5.0.1
 
 **Release Date:** Feb 11, 2026

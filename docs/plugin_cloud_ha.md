@@ -1708,6 +1708,13 @@ exit
 
 ## Release Notes
 
+### Release 6.0.2
+
+#### Issues Fixed
+
+- **PLUGIN-3373** Harden serialization of plugin configuration data in generated Salt states.
+- **PLUGIN-3435** Support the TAP-based host interfaces introduced in SSR 7.3.0.
+
 ### Release 6.0.1
 
 **Release Date:** July 14, 2026

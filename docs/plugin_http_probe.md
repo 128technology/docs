@@ -28,8 +28,8 @@ The plugin leverages the existing SSR reachability detection and enforcement con
 
 | Name  | Type    | Constraints | Description                             |
 | --    | --      | --          | --                                      |
-| name  | string  | key         | The name of the http probe profile      |
-| url   | string  | max: 2048   | A valid http or https URL to be used for availability checking      |
+| name  | string  | key, 1-63 characters: alphanumeric, `_`, or `-` | The name of the http probe profile      |
+| url   | uri     | max: 2048   | A valid http or https URL to be used for availability checking. Loopback addresses, link-local addresses, and `localhost` are not permitted. |
 | probe-interval | uint32 | default: 10 | The duration (in seconds) of how often to perform a link test to the destination |
 | number-of-attempts | uint32 | default: 4 | The number of consecutive HTTP(s) requests to be sent within the probe-duration before deciding that destination is unreachable |
 | probe-duration | uint32 | default: 5 | The duration (in seconds) within which to reach the destination. Each attempt will be made in (probe-duration / number-of-attempts) interval |
@@ -470,6 +470,22 @@ Completed in 0.21 seconds
 ```
 
 ## Release Notes
+
+### Release 3.0.1
+
+#### Issues Fixed
+
+- **PLUGIN-3371** Harden validation of the http probe profile `name` and `url`.
+
+  _**Resolution:**_ Profile names must be 1 to 63 characters and contain only alphanumeric characters, underscores, or dashes. The `url` must be a valid URI.
+
+- **PLUGIN-3375** Restrict the destinations that an http probe can target.
+
+  _**Resolution:**_ The `url` must use the `http` or `https` scheme, and cannot target a loopback address (`127.0.0.0/8`, `::1`), a link-local address (`169.254.0.0/16`, `fe80::/10`), or `localhost`.
+
+:::caution
+Configuration that does not meet these requirements fails validation on the conductor after you upgrade to this version. Before upgrading, rename any http probe profile whose name contains other characters, and update any `url` that targets a restricted address.
+:::
 
 ### Release 3.0.0
 

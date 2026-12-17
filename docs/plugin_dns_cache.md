@@ -168,6 +168,7 @@ The `block-domains` configuration allows the DNS server to block those domains b
 | Release | Modification                                    |
 | ------------ | ----------------------------------------------- |
 | 3.3.1   | `dns-cache > custom-options` was introduced |
+| 5.0.2   | `dns-cache > custom-options` limited to a set of supported dnsmasq options |
 
 The `custom-options` allows the user to configure additional dnsmasq options that are not exposed as support configuration options.
 
@@ -200,6 +201,13 @@ exit
 The `custom-option` is added to the dnsmasq config file; any invalid option could prevent the application from starting up.
 :::
 
+Beginning with version 5.0.2, the plugin applies only the following dnsmasq options. The router ignores any other option name and logs a warning in the DNS cache plugin logs. Option values cannot contain newline or carriage return characters.
+
+- Cache tuning: `cache-size`, `min-cache-ttl`, `max-cache-ttl`, `neg-ttl`, `local-ttl`, `max-ttl`
+- Query and forwarding tuning: `dns-forward-max`, `edns-packet-max`, `query-port`
+- Resolver behavior: `no-negcache`, `no-resolv`, `no-poll`, `strict-order`, `all-servers`, `bogus-priv`, `domain-needed`, `expand-hosts`, `no-hosts`
+- Domain and address handling: `address`, `server`, `local`, `bogus-nxdomain`
+
 
 ## Third Party Software and Licenses
 - dnsmasq (GNU GPL v2, v3)
@@ -215,6 +223,22 @@ Verify that the dns-cache network interface (default `dns-cache-intf`) is UP.
 
 :::warning
 The plugin must be updated to version 3.2.1 or later prior to [upgrading the conductor to SSR version 5.4.0.](intro_upgrade_considerations.md#plugin-configuration-generation-changes)
+:::
+
+### Release 5.0.2
+
+#### Issues Fixed
+
+- **PLUGIN-3369** Harden handling of `custom-options` configuration.
+
+  _**Resolution:**_ Only supported dnsmasq options are applied, and option values containing newline or carriage return characters are rejected. For the list of supported options, see [Custom Options](#custom-options).
+
+- **PLUGIN-3446** DNS cache state could fail to load while the DNS cache services were starting.
+
+  _**Resolution:**_ The state service retries its connection until the DNS cache is ready. Restarting the state service no longer restarts the DNS cache applications.
+
+:::caution
+If your configuration uses a `custom-options` entry that is not in the supported list, the router ignores that option after you upgrade to this version. Review your `custom-options` configuration before upgrading.
 :::
 
 ### Release 5.0.1
