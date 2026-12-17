@@ -57,7 +57,7 @@ Enhanced Security Key Management provides a more secure, more flexible, and more
 
 The foundation of Enhanced Security Key Management is the ability to define peer-to-peer certificate-based security and key rotation within your SVR peer network. There are two ways you can provision this level of security. 
 
-When configured to used Enhanced Security Key Management, the SSR automatically creates a self-signed certificate. This allows you to configure peering between SSRs quickly. However because it is a self-signed certificate, it does not offer the same protections as a CA-signed certificate. To configure Enhanced Security Key Management using the self-signed certificate, use the [Configuration](#configuration) procedure below. 
+When configured to use Enhanced Security Key Management, the SSR automatically creates a self-signed certificate. This allows you to configure peering between SSRs quickly. However, because it is a self-signed certificate it does not offer the same protections as a CA-signed certificate. To configure Enhanced Security Key Management using the self-signed certificate, use the [Configuration](#configuration) procedure below. 
 
 To provide thorough, end-to-end security, the use of a trusted and provisioned certificate and signing authority is supported. To take advantage of this feature, begin with [Configuring Certificate Management](config_custom_certs.md), and then return to the [Configuration](#configuration) section below. 
 
@@ -181,21 +181,27 @@ This enhanced level of security is enabled by setting `enhanced-security-key-man
 
 The router sends the **metadata key** and other information to the peers, allowing peer authentication and the ability to encrypt and decrypt messages. The peers store this key until a new key is accepted as a replacement. This dynamic key generation and exchange provides the encryption of Secure Vector Routing (SVR) traffic. 
 
+With software versions 7.3.x and higher, routers use a unique metadata key per-peer to encrypt and decrypt messages sent between the router and peer. A 24-bit identifier for the remote peer is also sent with the local metadata key for each peer to identify the key used to decrypt the metadata. 
+
+:::note
+The [`per-peer-metadata-key`](config_command_guide.md#configure-authority-router-peer-per-peer-metadata-key) is enabled by default. In a configuration where a router with 7.3.x is peering with a 7.2.x router, the behavior will default to the single metadata key per router.
+:::
+
 - Metadata Key
     - Transmitted within BFD Metadata
-    - Metadata Key is same for all peer router connections
+    - Metadata Key is unique for all 7.3.x peer router connections. Earlier versions use the single metadata key per router. 
     - Encrypts SVR TLVs
 
-Routers generate their own **peer keys** based on X.509 certificates for encrypting metadata keys and distribute them to their peers by BFD metadata. 
+Routers generate their own **peer keys** and distribute them to their peers by BFD metadata. The X.509 certificate is used to prove peer identify and sign the DH / ML-KEM key exchange messages (public key, encapsulate key, decapsulate key).
 
 - Peer Key
-    - Generated via DH from PKI
+    - Generated via DH from PKI, ML-KEM, or hybrid ML-KEM with DH
     - Encrypts BFD Metadata
 
 Sessions are encrypted using **payload keys** generated on demand, encrypted, and distributed to the peer over SVR.
 
 - Payload Key
-    - Transmitted within SVR Metadata encrypted by the peer key
+    - Transmitted within SVR Metadata encrypted by the metadata-key
     - Encrypts Payload per-session
 
 The following diagram illustrates the SSR Key Exchange process:
@@ -264,7 +270,7 @@ After successful validation, the receiving router extracts and saves the peer ro
 
 ### Requirements
 
-SSR 7.0.1 is required on all devices participating in Enhanced Security Key Management. Any SSR running an older version of software that does not support this functionality will cause traffic to fail between those peers. In these cases, events will be generated when peering fails to establish.
+A mininimum of SSR 7.0.1 is required on all devices participating in Enhanced Security Key Management. Any SSR running an older version of software that does not support this functionality will cause traffic to fail between those peers. In these cases, events will be generated when peering fails to establish.
 
 ## Configuration
 
@@ -409,7 +415,7 @@ For ML-DSA private-key generation, the body of the request must contain "algorit
 
 ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) is a cryptographic protocol used in post-quantum cryptography to securely exchange keys over public channels. This level of protection offers security against both quantum and classical adversaries.
 
-For the SSR, ML-KEM can be used in conjunction with Diffie-Hellman as a hybrid approach to peer-key exchange and encryption. In this configuration, two peer keys are generated after key exchange. BFD metadata is the first encrypted by the DH key, followed by the ML-KEM key. The receiving SSR peer decrypts in reverse order as described below.
+For the SSR, ML-KEM can be used in conjunction with Diffie-Hellman as a hybrid approach to peer-key exchange and encryption. In this configuration, two peer keys are generated after key exchange. BFD metadata is encrypted by both the DH key and the ML-KEM key. Both resulting shared-secrets are combined into one new shared-secret. The receiving SSR peer decrypts in reverse order as described below.
 
 In order to take advantage of ML-KEM Cryptography, all devices must be running SSR software that provides support for this feature. 
 

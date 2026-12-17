@@ -202,6 +202,7 @@ sidebar_label: "<major.minor>"
 **Formatting rules:**
 
 - Each entry: `- **<ISSUE-ID> <concise title>:** <customer-facing description>`
+- The <concise title> is written in camel case.
 - Bug fixes start with `Resolved an issue where...`
 - New features open with a capability statement.
 - Separate consecutive entries with `------` (six dashes, on its own line).
@@ -255,4 +256,5 @@ JQL: type in (Bug) AND status in (Resolved, Closed) AND resolution in (Done) AND
 - Customer names MUST be excluded from Issue titles and description.
 - Do NOT run the Docusaurus build after generating release notes.
 - Write in second person, active voice, present tense.
-- Use Title Case for headings.
+- Use Camel case for <concise title> headings.
+- Use Title Case for section headings.
