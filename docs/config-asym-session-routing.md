@@ -45,7 +45,7 @@ The following explanation walks through the life of the sessions in an asymmetry
 
 8. The ACK arrives at Hub 2 for `Session S` as a flow-miss. Hub 2 deletes `Session H`, as signaled by metadata, and processes the ACK as a new session packet. This allows `Session S` to be created. The ACK is then forwarded out the Hub 2 LAN to the server.
 
-9. At this point, all routers in the path from client to server are using `Session S`for this TCP conversation. Any client packets are forward flow-hits through the overlay and any server packets are reverse flow-hits.
+9. At this point, all routers in the path from client to server are using `Session S` for this TCP conversation. Any client packets are forward flow-hits through the overlay and any server packets are reverse flow-hits.
 
 ### Session Cleanup
 
