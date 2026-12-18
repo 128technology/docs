@@ -6,7 +6,7 @@
 <title data-rh="true">SSR Chassis Manager | SSN Docs</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://docs.128technology.com/docs/concepts_ssr_chassis_manager"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="SSR Chassis Manager | SSN Docs"><meta data-rh="true" name="description" content="The SSR400 and SSR440 support an integrated Chassis Manager to help monitor connectivity, power, temperature, as well as providing insight into other vital operational data. This feature is only supported on the SSR400 and SSR440 platforms."><meta data-rh="true" property="og:description" content="The SSR400 and SSR440 support an integrated Chassis Manager to help monitor connectivity, power, temperature, as well as providing insight into other vital operational data. This feature is only supported on the SSR400 and SSR440 platforms."><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://docs.128technology.com/docs/concepts_ssr_chassis_manager"><link data-rh="true" rel="alternate" href="https://docs.128technology.com/docs/concepts_ssr_chassis_manager" hreflang="en"><link data-rh="true" rel="alternate" href="https://docs.128technology.com/docs/concepts_ssr_chassis_manager" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SSR Chassis Manager","item":"https://docs.128technology.com/docs/concepts_ssr_chassis_manager"}]}</script><link rel="alternate" type="application/rss+xml" href="/kb/rss.xml" title="SSR Knowledge Base Articles RSS Feed">
 <link rel="alternate" type="application/atom+xml" href="/kb/atom.xml" title="SSR Knowledge Base Articles Atom Feed">
 <link rel="alternate" type="application/json" href="/kb/feed.json" title="SSR Knowledge Base Articles JSON Feed"><link rel="stylesheet" href="/assets/css/styles.0c7032fc.css">
-<script src="/assets/js/runtime~main.5c580966.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.aa74bcab.js" defer="defer"></script>
 <script src="/assets/js/main.117e4f0b.js" defer="defer"></script>
 </head>
 <body>
@@ -67,30 +67,25 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ha-port-status-leds">HA Port Status LEDs<a href="#ha-port-status-leds" class="hash-link" aria-label="Direct link to HA Port Status LEDs" title="Direct link to HA Port Status LEDs" translate="no">​</a></h3>
 <p>The HA Port Status LEDs are located on the HA ports on the rear of the device, and are not managed by the Chassis Manager. However, the LEDs are used to indicate the Link Activity and Speed.</p>
 <p><img decoding="async" loading="lazy" alt="HA Port LEDs" src="/assets/images/ssr-4x0-ports-g103130-c286b8838c243cfdcf0253abe093ca37.png" width="3000" height="780" class="img_ev3q"></p>
-<p><strong>Left LED (1) - Port Activity</strong></p>
+<div class="theme-admonition theme-admonition-note admonition_xJq3 alert alert--secondary"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M6.3 5.69a.942.942 0 0 1-.28-.7c0-.28.09-.52.28-.7.19-.18.42-.28.7-.28.28 0 .52.09.7.28.18.19.28.42.28.7 0 .28-.09.52-.28.7a1 1 0 0 1-.7.3c-.28 0-.52-.11-.7-.3zM8 7.99c-.02-.25-.11-.48-.31-.69-.2-.19-.42-.3-.69-.31H6c-.27.02-.48.13-.69.31-.2.2-.3.44-.31.69h1v3c.02.27.11.5.31.69.2.2.42.31.69.31h1c.27 0 .48-.11.69-.31.2-.19.3-.42.31-.69H8V7.98v.01zM7 2.3c-3.14 0-5.7 2.54-5.7 5.68 0 3.14 2.56 5.7 5.7 5.7s5.7-2.55 5.7-5.7c0-3.15-2.56-5.69-5.7-5.69v.01zM7 .98c3.86 0 7 3.14 7 7s-3.14 7-7 7-7-3.12-7-7 3.14-7 7-7z"></path></svg></span>note</div><div class="admonitionContent_BuS1"><p>In SSR software versions prior to the release of 7.1.3, the HA Port LEDs are not functional. In software versions 7.1.3 and higher it functions as described below. Please see the <a class="" href="/docs/release_notes_128t_7.1#resolved-issues-5">7.1.3 Resolved Issues list</a> and refer to I95-63377 for more information.</p></div></div>
+<p><strong>Left LED (1) - Port Link Activity</strong></p>
 <p>Port activity is indicated with the following behavior:</p>
 <ul>
 <li class="">
-<p>Blinking Green: The port and the link are active, and there is link activity.</p>
+<p>Blinking Green: The port is active.</p>
 </li>
 <li class="">
-<p>Steady Green: The port and the link are active, but there is no link activity.</p>
-</li>
-<li class="">
-<p>Off: The port is not active.</p>
+<p>Unlit: The port is not active.</p>
 </li>
 </ul>
 <p><strong>Right LED (2) - Port Speed</strong></p>
 <p>Port speed is indicated with the following behavior.</p>
 <ul>
 <li class="">
-<p>Blinking Green: 1000 Mbps (1 blink per second)</p>
+<p>Steady Green: Link at 1000 Mbps</p>
 </li>
 <li class="">
-<p>Steady Green: 100 Mbps</p>
-</li>
-<li class="">
-<p>Unlit: 10 Mbps</p>
+<p>Unlit: No link, or linked at &lt; 1000 Mbps</p>
 </li>
 </ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/about_certified_platforms"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Certified Platform Status</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/rma_wan_assurance"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">RMA - WAN Assurance (Juniper Hardware)</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#chassis-manager" class="table-of-contents__link toc-highlight">Chassis Manager</a><ul><li><a href="#led-manager" class="table-of-contents__link toc-highlight">LED Manager</a></li><li><a href="#port-status-leds" class="table-of-contents__link toc-highlight">Port Status LEDs</a></li><li><a href="#temperature-manager" class="table-of-contents__link toc-highlight">Temperature Manager</a></li><li><a href="#cli-commands" class="table-of-contents__link toc-highlight">CLI Commands</a></li><li><a href="#dc-power-leds" class="table-of-contents__link toc-highlight">DC Power LEDs</a></li><li><a href="#ha-port-status-leds" class="table-of-contents__link toc-highlight">HA Port Status LEDs</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Juniper Networks, Inc.</div></div></div></footer></div>
 </body>
