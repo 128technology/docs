@@ -63,7 +63,7 @@ const features = [
   },
   {
     title: <>Release Notes</>,
-    link: 'docs/release_notes_128t_7.2', 
+    link: 'docs/release_notes_128t_7.3', 
     description: (
       <>
        Release information for SSR Software and components.
