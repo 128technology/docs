@@ -3,6 +3,8 @@ title: "Step 3: Verify Installation and Discover VMBus UUIDs"
 sidebar_label: "Verify and Discover VMBus UUIDs"
 ---
 
+import ManualImageLoad from './_byol_manual_image_load.md';
+
 This step waits for SSR 7.1.4 to finish installing on both VMs, confirms both routers appear on the conductor, and discovers the VMBus UUIDs for the WAN and LAN interfaces on each router. You must record these UUIDs before configuring the routers on the conductor.
 
 ## Wait for Installation to Complete
@@ -10,6 +12,10 @@ This step waits for SSR 7.1.4 to finish installing on both VMs, confirms both ro
 The BYOL software installs SSR 7.1.4 automatically after each VM is deployed. This process takes approximately **20 minutes** after the VM first starts. Both VMs install in parallel, so you do not need to wait for one to finish before checking the other.
 
 The installation is complete when both routers appear in show assets on the conductor.
+
+:::tip
+If your instance is deployed in an offline or air-gapped environment with no public internet access, automatic software download cannot complete. Refer to [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments) to load the image onto the system.
+:::
 
 ## Verify the Routers Are Running
 
@@ -116,6 +122,8 @@ Record your discovered UUIDs using the following table. You will substitute thes
 | `azure-hub-router` | `ge-0-1` | LAN | `ssr-hub-lan` | `<hub-lan-vmbus-uuid>` |
 | `azure-spoke-router` | `ge-0-0` | WAN | `ssr-spoke-wan` | `<spoke-wan-vmbus-uuid>` |
 | `azure-spoke-router` | `ge-0-1` | LAN | `ssr-spoke-lan` | `<spoke-lan-vmbus-uuid>` |
+
+<ManualImageLoad />
 
 ## Next Step
 

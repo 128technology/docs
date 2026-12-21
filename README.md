@@ -9,6 +9,10 @@ to https://docs.128technology.com after PRs are merged into the master branch
 
 If you are interested in contributing content to the repository, please first read through the [Contributing](https://docs.128technology.com/docs/CONTRIBUTING) guidelines.
 
+## Subscribe to Knowledge Base Updates
+
+To follow new [Knowledge Base articles](https://docs.128technology.com/kb), copy the [Knowledge Base RSS feed URL](https://docs.128technology.com/kb/rss.xml) and add it to your feed reader. The feed covers Knowledge Base articles only, not changes to the main product documentation.
+
 # Local Building and Testing
 
 ## Run the local web server in Docker
