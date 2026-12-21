@@ -106,24 +106,24 @@ The HA Port Status LEDs are located on the HA ports on the rear of the device, a
 
 ![HA Port LEDs](/img/ssr-4x0-ports-g103130.png)
 
-**Left LED (1) - Port Activity**
+:::note
+In SSR software versions prior to the release of 7.1.3, the HA Port LEDs are not functional. In software versions 7.1.3 and higher it functions as described below. Please see the [7.1.3 Resolved Issues list](release_notes_128t_7.1.md#resolved-issues-5) and refer to I95-63377 for more information.
+::: 
+
+**Left LED (1) - Port Link Activity**
 
 Port activity is indicated with the following behavior:
 
-- Blinking Green: The port and the link are active, and there is link activity.
+- Blinking Green: The port is active.
 
-- Steady Green: The port and the link are active, but there is no link activity.
-
-- Off: The port is not active.
+- Unlit: The port is not active.
 
 **Right LED (2) - Port Speed**
 
 Port speed is indicated with the following behavior.
 
-- Blinking Green: 1000 Mbps (1 blink per second)
+- Steady Green: Link at 1000 Mbps
 
-- Steady Green: 100 Mbps
-
-- Unlit: 10 Mbps
+- Unlit: No link, or linked at < 1000 Mbps
 
 

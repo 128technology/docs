@@ -31,6 +31,10 @@ If your conductor is currently running SSR version 6.3.5+, you may upgrade to 7.
 **Routers that are being upgraded to 7.x DO NOT have to make a transitional upgrade step. The transitional upgrade through 6.3.5-6.3.7 applies ONLY to Conductor. Routers can be upgraded directly from pre-7.x to 7.x.**
 ::: 
 
+**IPsec Client Plugin Deprecated Algorithms**
+
+If you use the [IPsec Client plugin](plugin_ipsec_client.md), install IPsec Client plugin version 4.2.0 and remove deprecated algorithms before upgrading. During an SSR upgrade, plugins automatically upgrade to the latest version available for the target release, and newer IPsec Client plugin versions no longer support the `modp1024` (also known as `dh2`) and `dh22` groups. IPsec tunnels that rely on these groups go down after the upgrade and cannot re-form. For the complete procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+
 **VM Upgrades 6.2.x to 7.x**
 
 Users upgrading a virtual machine, including those on AWS or Azure, previously installed with package-based SSR releases (6.2 and prior on Conductor-managed deployments only) should be aware of the following:

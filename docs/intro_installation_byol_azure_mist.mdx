@@ -4,11 +4,13 @@ sidebar_label: Installing a BYOL Mist-managed Router in Azure
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import InstanceSizing from './_byol_azure_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a Mist-managed Session Smart Router (SSR) in Azure using your own license. When installed as an Azure image, SSR Version 6.x supports Mist-managed routers. The process consists of the following steps:
 
 * [Selecting the Azure Plan](#selecting-the-azure-plan).
 * Deploying a [Session Smart Router](#session-smart-router).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 ## Selecting the Azure Plan
 
@@ -128,6 +130,10 @@ Once the deployment completes, information is provided in the Outputs tab on the
 
 The non-interactive, Zero Touch Provisioning (ZTP) method is triggered. After the VM is deployed, it will take an additional 2-3 minutes for the ZTP process to complete. When the ZTP process concludes, there will be an asset in the Mist inventory to be associated with the router configuration. It will then take an additional 5-10 minutes for the desired SSR version to be installed.
 
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
+
 ### Cloud-init Onboarding
 When launching an instance using CLI or Powershell or while using automation the following user-data section can be leveraged to setup the onboarding data for the instance.
 
@@ -201,6 +207,7 @@ Microsoft.Network/networkInterfaces/read
 ```
 :::
 
+<ManualImageLoad />
 
 ## Troubleshooting
 

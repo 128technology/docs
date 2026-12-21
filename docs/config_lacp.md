@@ -23,6 +23,11 @@ LAG/LACP has the following requirements:
 - A `bond` must have between 1 and 8 members. Members are device-interfaces that reference the `bond` interface as their `parent-bond`.
 - All members of the `bond` must be of the type `ethernet`.
 - All members of the `bond` must be the same speed and support full duplex.
+- The `bond` interface and all its member links must be on the same node.
+
+:::note
+SSR supports single-node LAGs only. It does not support multi-chassis LAG (MLAG or MC-LAG), where member links span multiple nodes.
+:::
 
 ### Supported Platforms
 
