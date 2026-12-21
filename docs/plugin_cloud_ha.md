@@ -5,6 +5,8 @@ sidebar_label: Cloud HA
 
 The SSR-cloud-ha plugin provides High Availability (HA) functionality for the SSR Networking Platform deployed in the cloud. HA for SSR routers in a non-cloud environment uses traditional techniques such as VRRP and GARP which both rely on a virtual MAC and virtual IP. In cloud environments such as AWS, Azure, etc., any techniques that rely on broadcast and multicast are not supported. This plugin uses node health metrics sent over SVR, as well as cloud API interactions to perform failovers in these cloud environments.
 
+This guide covers router high availability. For cloud HA deployment of a Conductor in AWS or Azure, see [Conductor High Availability for Cloud Deployments](intro_initialize_HA_conductor.md).
+
 :::note
 For instructions to install and manage the plugin, see [Installation and Management](plugin_intro.md#installation-and-management).
 :::
