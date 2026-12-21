@@ -84,6 +84,7 @@ show stats [since <since>] [force] [router <router>] [<verbosity>]
 | [`registered-services`](#show-stats-registered-services) | Stats pertaining to Registered Services |
 | [`routing`](#show-stats-routing) | Stats pertaining to routing |
 | [`routing-agent`](#show-stats-routing-agent) | Stats pertaining to the routing agent |
+| [`security-manager`](#show-stats-security-manager) | Stats pertaining to Security Manager key storage and programming. |
 | [`service-area`](#show-stats-service-area) | Stats pertaining to the Service Area |
 | [`session`](#show-stats-session) | Statistics for &#x27;session&#x27; |
 | [`source-nat`](#show-stats-source-nat) | Stats pertaining to source-nat port allocation in highway manager |
@@ -475,7 +476,7 @@ show stats aggregate-session by-device-interface bandwidth-received-forward [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-other-protocol`
 
@@ -529,7 +530,7 @@ show stats aggregate-session by-device-interface bandwidth-received-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-other-protocol-reverse`
 
@@ -558,7 +559,7 @@ show stats aggregate-session by-device-interface bandwidth-received-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-reverse`
 
@@ -587,7 +588,7 @@ show stats aggregate-session by-device-interface bandwidth-received-reverse [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-tcp`
 
@@ -641,7 +642,7 @@ show stats aggregate-session by-device-interface bandwidth-received-tcp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-tcp-reverse`
 
@@ -670,7 +671,7 @@ show stats aggregate-session by-device-interface bandwidth-received-tcp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-udp`
 
@@ -724,7 +725,7 @@ show stats aggregate-session by-device-interface bandwidth-received-udp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-received-udp-reverse`
 
@@ -753,7 +754,7 @@ show stats aggregate-session by-device-interface bandwidth-received-udp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-tcp`
 
@@ -832,7 +833,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-other-protocol`
 
@@ -886,7 +887,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-other-pro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-other-protocol-reverse`
 
@@ -915,7 +916,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-other-pro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-reverse`
 
@@ -944,7 +945,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-tcp`
 
@@ -998,7 +999,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-tcp-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-tcp-reverse`
 
@@ -1027,7 +1028,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-tcp-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-udp`
 
@@ -1081,7 +1082,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-udp-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-transmitted-udp-reverse`
 
@@ -1110,7 +1111,7 @@ show stats aggregate-session by-device-interface bandwidth-transmitted-udp-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bandwidth-udp`
 
@@ -1164,7 +1165,7 @@ show stats aggregate-session by-device-interface bytes [device-interface <device
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-forward`
 
@@ -1193,7 +1194,7 @@ show stats aggregate-session by-device-interface bytes-dropped-forward [device-i
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-other-protocol-forward`
 
@@ -1222,7 +1223,7 @@ show stats aggregate-session by-device-interface bytes-dropped-other-protocol-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-other-protocol-reverse`
 
@@ -1251,7 +1252,7 @@ show stats aggregate-session by-device-interface bytes-dropped-other-protocol-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-reverse`
 
@@ -1280,7 +1281,7 @@ show stats aggregate-session by-device-interface bytes-dropped-reverse [device-i
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-tcp-forward`
 
@@ -1309,7 +1310,7 @@ show stats aggregate-session by-device-interface bytes-dropped-tcp-forward [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-tcp-reverse`
 
@@ -1338,7 +1339,7 @@ show stats aggregate-session by-device-interface bytes-dropped-tcp-reverse [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-udp-forward`
 
@@ -1367,7 +1368,7 @@ show stats aggregate-session by-device-interface bytes-dropped-udp-forward [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-dropped-udp-reverse`
 
@@ -1396,7 +1397,7 @@ show stats aggregate-session by-device-interface bytes-dropped-udp-reverse [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-other-protocol`
 
@@ -1425,7 +1426,7 @@ show stats aggregate-session by-device-interface bytes-other-protocol [device-in
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received`
 
@@ -1454,7 +1455,7 @@ show stats aggregate-session by-device-interface bytes-received [device-interfac
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-forward`
 
@@ -1483,7 +1484,7 @@ show stats aggregate-session by-device-interface bytes-received-forward [device-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-other-protocol`
 
@@ -1512,7 +1513,7 @@ show stats aggregate-session by-device-interface bytes-received-other-protocol [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-other-protocol-forward`
 
@@ -1541,7 +1542,7 @@ show stats aggregate-session by-device-interface bytes-received-other-protocol-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-other-protocol-reverse`
 
@@ -1570,7 +1571,7 @@ show stats aggregate-session by-device-interface bytes-received-other-protocol-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-reverse`
 
@@ -1599,7 +1600,7 @@ show stats aggregate-session by-device-interface bytes-received-reverse [device-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-tcp`
 
@@ -1628,7 +1629,7 @@ show stats aggregate-session by-device-interface bytes-received-tcp [device-inte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-tcp-forward`
 
@@ -1657,7 +1658,7 @@ show stats aggregate-session by-device-interface bytes-received-tcp-forward [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-tcp-reverse`
 
@@ -1686,7 +1687,7 @@ show stats aggregate-session by-device-interface bytes-received-tcp-reverse [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-udp`
 
@@ -1715,7 +1716,7 @@ show stats aggregate-session by-device-interface bytes-received-udp [device-inte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-udp-forward`
 
@@ -1744,7 +1745,7 @@ show stats aggregate-session by-device-interface bytes-received-udp-forward [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-received-udp-reverse`
 
@@ -1773,7 +1774,7 @@ show stats aggregate-session by-device-interface bytes-received-udp-reverse [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-tcp`
 
@@ -1802,7 +1803,7 @@ show stats aggregate-session by-device-interface bytes-tcp [device-interface <de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted`
 
@@ -1831,7 +1832,7 @@ show stats aggregate-session by-device-interface bytes-transmitted [device-inter
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-forward`
 
@@ -1860,7 +1861,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-forward [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-other-protocol`
 
@@ -1889,7 +1890,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-other-protoco
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-other-protocol-forward`
 
@@ -1918,7 +1919,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-other-protoco
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-other-protocol-reverse`
 
@@ -1947,7 +1948,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-other-protoco
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-reverse`
 
@@ -1976,7 +1977,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-reverse [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-tcp`
 
@@ -2005,7 +2006,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-tcp [device-i
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-tcp-forward`
 
@@ -2034,7 +2035,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-tcp-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-tcp-reverse`
 
@@ -2063,7 +2064,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-tcp-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-udp`
 
@@ -2092,7 +2093,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-udp [device-i
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-udp-forward`
 
@@ -2121,7 +2122,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-udp-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-transmitted-udp-reverse`
 
@@ -2150,7 +2151,7 @@ show stats aggregate-session by-device-interface bytes-transmitted-udp-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface bytes-udp`
 
@@ -2179,7 +2180,7 @@ show stats aggregate-session by-device-interface bytes-udp [device-interface <de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets`
 
@@ -2233,7 +2234,7 @@ show stats aggregate-session by-device-interface packets-dropped-forward [device
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-other-protocol-forward`
 
@@ -2262,7 +2263,7 @@ show stats aggregate-session by-device-interface packets-dropped-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-other-protocol-reverse`
 
@@ -2291,7 +2292,7 @@ show stats aggregate-session by-device-interface packets-dropped-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-reverse`
 
@@ -2320,7 +2321,7 @@ show stats aggregate-session by-device-interface packets-dropped-reverse [device
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-tcp-forward`
 
@@ -2349,7 +2350,7 @@ show stats aggregate-session by-device-interface packets-dropped-tcp-forward [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-tcp-reverse`
 
@@ -2378,7 +2379,7 @@ show stats aggregate-session by-device-interface packets-dropped-tcp-reverse [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-udp-forward`
 
@@ -2407,7 +2408,7 @@ show stats aggregate-session by-device-interface packets-dropped-udp-forward [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-dropped-udp-reverse`
 
@@ -2436,7 +2437,7 @@ show stats aggregate-session by-device-interface packets-dropped-udp-reverse [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-other-protocol`
 
@@ -2515,7 +2516,7 @@ show stats aggregate-session by-device-interface packets-received-forward [devic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-other-protocol`
 
@@ -2569,7 +2570,7 @@ show stats aggregate-session by-device-interface packets-received-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-other-protocol-reverse`
 
@@ -2598,7 +2599,7 @@ show stats aggregate-session by-device-interface packets-received-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-reverse`
 
@@ -2627,7 +2628,7 @@ show stats aggregate-session by-device-interface packets-received-reverse [devic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-tcp`
 
@@ -2681,7 +2682,7 @@ show stats aggregate-session by-device-interface packets-received-tcp-forward [d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-tcp-reverse`
 
@@ -2710,7 +2711,7 @@ show stats aggregate-session by-device-interface packets-received-tcp-reverse [d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-udp`
 
@@ -2764,7 +2765,7 @@ show stats aggregate-session by-device-interface packets-received-udp-forward [d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-received-udp-reverse`
 
@@ -2793,7 +2794,7 @@ show stats aggregate-session by-device-interface packets-received-udp-reverse [d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-tcp`
 
@@ -2872,7 +2873,7 @@ show stats aggregate-session by-device-interface packets-transmitted-forward [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-other-protocol`
 
@@ -2926,7 +2927,7 @@ show stats aggregate-session by-device-interface packets-transmitted-other-proto
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-other-protocol-reverse`
 
@@ -2955,7 +2956,7 @@ show stats aggregate-session by-device-interface packets-transmitted-other-proto
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-reverse`
 
@@ -2984,7 +2985,7 @@ show stats aggregate-session by-device-interface packets-transmitted-reverse [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-tcp`
 
@@ -3038,7 +3039,7 @@ show stats aggregate-session by-device-interface packets-transmitted-tcp-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-tcp-reverse`
 
@@ -3067,7 +3068,7 @@ show stats aggregate-session by-device-interface packets-transmitted-tcp-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-udp`
 
@@ -3121,7 +3122,7 @@ show stats aggregate-session by-device-interface packets-transmitted-udp-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-transmitted-udp-reverse`
 
@@ -3150,7 +3151,7 @@ show stats aggregate-session by-device-interface packets-transmitted-udp-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface packets-udp`
 
@@ -3279,7 +3280,7 @@ show stats aggregate-session by-device-interface tcp-bad-flag-combinations [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-bad-flag-combinations-forward`
 
@@ -3308,7 +3309,7 @@ show stats aggregate-session by-device-interface tcp-bad-flag-combinations-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-bad-flag-combinations-reverse`
 
@@ -3337,7 +3338,7 @@ show stats aggregate-session by-device-interface tcp-bad-flag-combinations-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-duplicate-acks`
 
@@ -3366,7 +3367,7 @@ show stats aggregate-session by-device-interface tcp-duplicate-acks [device-inte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-duplicate-acks-forward`
 
@@ -3395,7 +3396,7 @@ show stats aggregate-session by-device-interface tcp-duplicate-acks-forward [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-duplicate-acks-reverse`
 
@@ -3424,7 +3425,7 @@ show stats aggregate-session by-device-interface tcp-duplicate-acks-reverse [dev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-invalid-state-transitions`
 
@@ -3453,7 +3454,7 @@ show stats aggregate-session by-device-interface tcp-invalid-state-transitions [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-invalid-state-transitions-forward`
 
@@ -3482,7 +3483,7 @@ show stats aggregate-session by-device-interface tcp-invalid-state-transitions-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-invalid-state-transitions-reverse`
 
@@ -3511,7 +3512,7 @@ show stats aggregate-session by-device-interface tcp-invalid-state-transitions-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-out-of-window`
 
@@ -3540,7 +3541,7 @@ show stats aggregate-session by-device-interface tcp-out-of-window [device-inter
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-out-of-window-forward`
 
@@ -3569,7 +3570,7 @@ show stats aggregate-session by-device-interface tcp-out-of-window-forward [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-out-of-window-reverse`
 
@@ -3598,7 +3599,7 @@ show stats aggregate-session by-device-interface tcp-out-of-window-reverse [devi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets`
 
@@ -3627,7 +3628,7 @@ show stats aggregate-session by-device-interface tcp-resets [device-interface <d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-received`
 
@@ -3656,7 +3657,7 @@ show stats aggregate-session by-device-interface tcp-resets-received [device-int
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-received-forward`
 
@@ -3685,7 +3686,7 @@ show stats aggregate-session by-device-interface tcp-resets-received-forward [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-received-reverse`
 
@@ -3714,7 +3715,7 @@ show stats aggregate-session by-device-interface tcp-resets-received-reverse [de
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-transmitted`
 
@@ -3743,7 +3744,7 @@ show stats aggregate-session by-device-interface tcp-resets-transmitted [device-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-transmitted-forward`
 
@@ -3772,7 +3773,7 @@ show stats aggregate-session by-device-interface tcp-resets-transmitted-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-resets-transmitted-reverse`
 
@@ -3801,7 +3802,7 @@ show stats aggregate-session by-device-interface tcp-resets-transmitted-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-retransmissions`
 
@@ -3880,7 +3881,7 @@ show stats aggregate-session by-device-interface tcp-retransmissions-received-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-retransmissions-received-reverse`
 
@@ -3909,7 +3910,7 @@ show stats aggregate-session by-device-interface tcp-retransmissions-received-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-retransmissions-transmitted`
 
@@ -3963,7 +3964,7 @@ show stats aggregate-session by-device-interface tcp-retransmissions-transmitted
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-device-interface tcp-retransmissions-transmitted-reverse`
 
@@ -3992,7 +3993,7 @@ show stats aggregate-session by-device-interface tcp-retransmissions-transmitted
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface`
 
@@ -4255,7 +4256,7 @@ show stats aggregate-session by-network-interface bandwidth-received-forward [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-other-protocol`
 
@@ -4309,7 +4310,7 @@ show stats aggregate-session by-network-interface bandwidth-received-other-proto
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-other-protocol-reverse`
 
@@ -4338,7 +4339,7 @@ show stats aggregate-session by-network-interface bandwidth-received-other-proto
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-reverse`
 
@@ -4367,7 +4368,7 @@ show stats aggregate-session by-network-interface bandwidth-received-reverse [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-tcp`
 
@@ -4421,7 +4422,7 @@ show stats aggregate-session by-network-interface bandwidth-received-tcp-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-tcp-reverse`
 
@@ -4450,7 +4451,7 @@ show stats aggregate-session by-network-interface bandwidth-received-tcp-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-udp`
 
@@ -4504,7 +4505,7 @@ show stats aggregate-session by-network-interface bandwidth-received-udp-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-received-udp-reverse`
 
@@ -4533,7 +4534,7 @@ show stats aggregate-session by-network-interface bandwidth-received-udp-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-tcp`
 
@@ -4612,7 +4613,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-other-protocol`
 
@@ -4666,7 +4667,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-other-pr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-other-protocol-reverse`
 
@@ -4695,7 +4696,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-other-pr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-reverse`
 
@@ -4724,7 +4725,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-tcp`
 
@@ -4778,7 +4779,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-tcp-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-tcp-reverse`
 
@@ -4807,7 +4808,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-tcp-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-udp`
 
@@ -4861,7 +4862,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-udp-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-transmitted-udp-reverse`
 
@@ -4890,7 +4891,7 @@ show stats aggregate-session by-network-interface bandwidth-transmitted-udp-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bandwidth-udp`
 
@@ -4944,7 +4945,7 @@ show stats aggregate-session by-network-interface bytes [network-interface <netw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-forward`
 
@@ -4973,7 +4974,7 @@ show stats aggregate-session by-network-interface bytes-dropped-forward [network
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-other-protocol-forward`
 
@@ -5002,7 +5003,7 @@ show stats aggregate-session by-network-interface bytes-dropped-other-protocol-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-other-protocol-reverse`
 
@@ -5031,7 +5032,7 @@ show stats aggregate-session by-network-interface bytes-dropped-other-protocol-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-reverse`
 
@@ -5060,7 +5061,7 @@ show stats aggregate-session by-network-interface bytes-dropped-reverse [network
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-tcp-forward`
 
@@ -5089,7 +5090,7 @@ show stats aggregate-session by-network-interface bytes-dropped-tcp-forward [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-tcp-reverse`
 
@@ -5118,7 +5119,7 @@ show stats aggregate-session by-network-interface bytes-dropped-tcp-reverse [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-udp-forward`
 
@@ -5147,7 +5148,7 @@ show stats aggregate-session by-network-interface bytes-dropped-udp-forward [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-dropped-udp-reverse`
 
@@ -5176,7 +5177,7 @@ show stats aggregate-session by-network-interface bytes-dropped-udp-reverse [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-other-protocol`
 
@@ -5205,7 +5206,7 @@ show stats aggregate-session by-network-interface bytes-other-protocol [network-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received`
 
@@ -5234,7 +5235,7 @@ show stats aggregate-session by-network-interface bytes-received [network-interf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-forward`
 
@@ -5263,7 +5264,7 @@ show stats aggregate-session by-network-interface bytes-received-forward [networ
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-other-protocol`
 
@@ -5292,7 +5293,7 @@ show stats aggregate-session by-network-interface bytes-received-other-protocol 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-other-protocol-forward`
 
@@ -5321,7 +5322,7 @@ show stats aggregate-session by-network-interface bytes-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-other-protocol-reverse`
 
@@ -5350,7 +5351,7 @@ show stats aggregate-session by-network-interface bytes-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-reverse`
 
@@ -5379,7 +5380,7 @@ show stats aggregate-session by-network-interface bytes-received-reverse [networ
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-tcp`
 
@@ -5408,7 +5409,7 @@ show stats aggregate-session by-network-interface bytes-received-tcp [network-in
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-tcp-forward`
 
@@ -5437,7 +5438,7 @@ show stats aggregate-session by-network-interface bytes-received-tcp-forward [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-tcp-reverse`
 
@@ -5466,7 +5467,7 @@ show stats aggregate-session by-network-interface bytes-received-tcp-reverse [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-udp`
 
@@ -5495,7 +5496,7 @@ show stats aggregate-session by-network-interface bytes-received-udp [network-in
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-udp-forward`
 
@@ -5524,7 +5525,7 @@ show stats aggregate-session by-network-interface bytes-received-udp-forward [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-received-udp-reverse`
 
@@ -5553,7 +5554,7 @@ show stats aggregate-session by-network-interface bytes-received-udp-reverse [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-tcp`
 
@@ -5582,7 +5583,7 @@ show stats aggregate-session by-network-interface bytes-tcp [network-interface <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted`
 
@@ -5611,7 +5612,7 @@ show stats aggregate-session by-network-interface bytes-transmitted [network-int
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-forward`
 
@@ -5640,7 +5641,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-forward [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-other-protocol`
 
@@ -5669,7 +5670,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-other-protocol-forward`
 
@@ -5698,7 +5699,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-other-protocol-reverse`
 
@@ -5727,7 +5728,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-reverse`
 
@@ -5756,7 +5757,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-reverse [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-tcp`
 
@@ -5785,7 +5786,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-tcp [network
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-tcp-forward`
 
@@ -5814,7 +5815,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-tcp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-tcp-reverse`
 
@@ -5843,7 +5844,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-tcp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-udp`
 
@@ -5872,7 +5873,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-udp [network
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-udp-forward`
 
@@ -5901,7 +5902,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-udp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-transmitted-udp-reverse`
 
@@ -5930,7 +5931,7 @@ show stats aggregate-session by-network-interface bytes-transmitted-udp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface bytes-udp`
 
@@ -5959,7 +5960,7 @@ show stats aggregate-session by-network-interface bytes-udp [network-interface <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets`
 
@@ -6013,7 +6014,7 @@ show stats aggregate-session by-network-interface packets-dropped-forward [netwo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-other-protocol-forward`
 
@@ -6042,7 +6043,7 @@ show stats aggregate-session by-network-interface packets-dropped-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-other-protocol-reverse`
 
@@ -6071,7 +6072,7 @@ show stats aggregate-session by-network-interface packets-dropped-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-reverse`
 
@@ -6100,7 +6101,7 @@ show stats aggregate-session by-network-interface packets-dropped-reverse [netwo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-tcp-forward`
 
@@ -6129,7 +6130,7 @@ show stats aggregate-session by-network-interface packets-dropped-tcp-forward [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-tcp-reverse`
 
@@ -6158,7 +6159,7 @@ show stats aggregate-session by-network-interface packets-dropped-tcp-reverse [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-udp-forward`
 
@@ -6187,7 +6188,7 @@ show stats aggregate-session by-network-interface packets-dropped-udp-forward [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-dropped-udp-reverse`
 
@@ -6216,7 +6217,7 @@ show stats aggregate-session by-network-interface packets-dropped-udp-reverse [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-other-protocol`
 
@@ -6295,7 +6296,7 @@ show stats aggregate-session by-network-interface packets-received-forward [netw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-other-protocol`
 
@@ -6349,7 +6350,7 @@ show stats aggregate-session by-network-interface packets-received-other-protoco
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-other-protocol-reverse`
 
@@ -6378,7 +6379,7 @@ show stats aggregate-session by-network-interface packets-received-other-protoco
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-reverse`
 
@@ -6407,7 +6408,7 @@ show stats aggregate-session by-network-interface packets-received-reverse [netw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-tcp`
 
@@ -6461,7 +6462,7 @@ show stats aggregate-session by-network-interface packets-received-tcp-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-tcp-reverse`
 
@@ -6490,7 +6491,7 @@ show stats aggregate-session by-network-interface packets-received-tcp-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-udp`
 
@@ -6544,7 +6545,7 @@ show stats aggregate-session by-network-interface packets-received-udp-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-received-udp-reverse`
 
@@ -6573,7 +6574,7 @@ show stats aggregate-session by-network-interface packets-received-udp-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-tcp`
 
@@ -6652,7 +6653,7 @@ show stats aggregate-session by-network-interface packets-transmitted-forward [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-other-protocol`
 
@@ -6706,7 +6707,7 @@ show stats aggregate-session by-network-interface packets-transmitted-other-prot
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-other-protocol-reverse`
 
@@ -6735,7 +6736,7 @@ show stats aggregate-session by-network-interface packets-transmitted-other-prot
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-reverse`
 
@@ -6764,7 +6765,7 @@ show stats aggregate-session by-network-interface packets-transmitted-reverse [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-tcp`
 
@@ -6818,7 +6819,7 @@ show stats aggregate-session by-network-interface packets-transmitted-tcp-forwar
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-tcp-reverse`
 
@@ -6847,7 +6848,7 @@ show stats aggregate-session by-network-interface packets-transmitted-tcp-revers
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-udp`
 
@@ -6901,7 +6902,7 @@ show stats aggregate-session by-network-interface packets-transmitted-udp-forwar
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-transmitted-udp-reverse`
 
@@ -6930,7 +6931,7 @@ show stats aggregate-session by-network-interface packets-transmitted-udp-revers
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface packets-udp`
 
@@ -7059,7 +7060,7 @@ show stats aggregate-session by-network-interface tcp-bad-flag-combinations [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-bad-flag-combinations-forward`
 
@@ -7088,7 +7089,7 @@ show stats aggregate-session by-network-interface tcp-bad-flag-combinations-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-bad-flag-combinations-reverse`
 
@@ -7117,7 +7118,7 @@ show stats aggregate-session by-network-interface tcp-bad-flag-combinations-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-duplicate-acks`
 
@@ -7146,7 +7147,7 @@ show stats aggregate-session by-network-interface tcp-duplicate-acks [network-in
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-duplicate-acks-forward`
 
@@ -7175,7 +7176,7 @@ show stats aggregate-session by-network-interface tcp-duplicate-acks-forward [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-duplicate-acks-reverse`
 
@@ -7204,7 +7205,7 @@ show stats aggregate-session by-network-interface tcp-duplicate-acks-reverse [ne
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-invalid-state-transitions`
 
@@ -7233,7 +7234,7 @@ show stats aggregate-session by-network-interface tcp-invalid-state-transitions 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-invalid-state-transitions-forward`
 
@@ -7262,7 +7263,7 @@ show stats aggregate-session by-network-interface tcp-invalid-state-transitions-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-invalid-state-transitions-reverse`
 
@@ -7291,7 +7292,7 @@ show stats aggregate-session by-network-interface tcp-invalid-state-transitions-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-out-of-window`
 
@@ -7320,7 +7321,7 @@ show stats aggregate-session by-network-interface tcp-out-of-window [network-int
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-out-of-window-forward`
 
@@ -7349,7 +7350,7 @@ show stats aggregate-session by-network-interface tcp-out-of-window-forward [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-out-of-window-reverse`
 
@@ -7378,7 +7379,7 @@ show stats aggregate-session by-network-interface tcp-out-of-window-reverse [net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets`
 
@@ -7407,7 +7408,7 @@ show stats aggregate-session by-network-interface tcp-resets [network-interface 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-received`
 
@@ -7436,7 +7437,7 @@ show stats aggregate-session by-network-interface tcp-resets-received [network-i
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-received-forward`
 
@@ -7465,7 +7466,7 @@ show stats aggregate-session by-network-interface tcp-resets-received-forward [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-received-reverse`
 
@@ -7494,7 +7495,7 @@ show stats aggregate-session by-network-interface tcp-resets-received-reverse [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-transmitted`
 
@@ -7523,7 +7524,7 @@ show stats aggregate-session by-network-interface tcp-resets-transmitted [networ
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-transmitted-forward`
 
@@ -7552,7 +7553,7 @@ show stats aggregate-session by-network-interface tcp-resets-transmitted-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-resets-transmitted-reverse`
 
@@ -7581,7 +7582,7 @@ show stats aggregate-session by-network-interface tcp-resets-transmitted-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-retransmissions`
 
@@ -7660,7 +7661,7 @@ show stats aggregate-session by-network-interface tcp-retransmissions-received-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-retransmissions-received-reverse`
 
@@ -7689,7 +7690,7 @@ show stats aggregate-session by-network-interface tcp-retransmissions-received-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-retransmissions-transmitted`
 
@@ -7743,7 +7744,7 @@ show stats aggregate-session by-network-interface tcp-retransmissions-transmitte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-network-interface tcp-retransmissions-transmitted-reverse`
 
@@ -7772,7 +7773,7 @@ show stats aggregate-session by-network-interface tcp-retransmissions-transmitte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node`
 
@@ -8036,7 +8037,7 @@ show stats aggregate-session by-node bandwidth-received-forward [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-other-protocol`
 
@@ -8090,7 +8091,7 @@ show stats aggregate-session by-node bandwidth-received-other-protocol-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-other-protocol-reverse`
 
@@ -8119,7 +8120,7 @@ show stats aggregate-session by-node bandwidth-received-other-protocol-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-reverse`
 
@@ -8148,7 +8149,7 @@ show stats aggregate-session by-node bandwidth-received-reverse [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-tcp`
 
@@ -8202,7 +8203,7 @@ show stats aggregate-session by-node bandwidth-received-tcp-forward [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-tcp-reverse`
 
@@ -8231,7 +8232,7 @@ show stats aggregate-session by-node bandwidth-received-tcp-reverse [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-udp`
 
@@ -8285,7 +8286,7 @@ show stats aggregate-session by-node bandwidth-received-udp-forward [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-received-udp-reverse`
 
@@ -8314,7 +8315,7 @@ show stats aggregate-session by-node bandwidth-received-udp-reverse [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-tcp`
 
@@ -8393,7 +8394,7 @@ show stats aggregate-session by-node bandwidth-transmitted-forward [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-other-protocol`
 
@@ -8447,7 +8448,7 @@ show stats aggregate-session by-node bandwidth-transmitted-other-protocol-forwar
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-other-protocol-reverse`
 
@@ -8476,7 +8477,7 @@ show stats aggregate-session by-node bandwidth-transmitted-other-protocol-revers
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-reverse`
 
@@ -8505,7 +8506,7 @@ show stats aggregate-session by-node bandwidth-transmitted-reverse [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-tcp`
 
@@ -8559,7 +8560,7 @@ show stats aggregate-session by-node bandwidth-transmitted-tcp-forward [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-tcp-reverse`
 
@@ -8588,7 +8589,7 @@ show stats aggregate-session by-node bandwidth-transmitted-tcp-reverse [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-udp`
 
@@ -8642,7 +8643,7 @@ show stats aggregate-session by-node bandwidth-transmitted-udp-forward [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-transmitted-udp-reverse`
 
@@ -8671,7 +8672,7 @@ show stats aggregate-session by-node bandwidth-transmitted-udp-reverse [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bandwidth-udp`
 
@@ -8725,7 +8726,7 @@ show stats aggregate-session by-node bytes [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-forward`
 
@@ -8754,7 +8755,7 @@ show stats aggregate-session by-node bytes-dropped-forward [since <since>] [forc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-other-protocol-forward`
 
@@ -8783,7 +8784,7 @@ show stats aggregate-session by-node bytes-dropped-other-protocol-forward [since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-other-protocol-reverse`
 
@@ -8812,7 +8813,7 @@ show stats aggregate-session by-node bytes-dropped-other-protocol-reverse [since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-reverse`
 
@@ -8841,7 +8842,7 @@ show stats aggregate-session by-node bytes-dropped-reverse [since <since>] [forc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-tcp-forward`
 
@@ -8870,7 +8871,7 @@ show stats aggregate-session by-node bytes-dropped-tcp-forward [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-tcp-reverse`
 
@@ -8899,7 +8900,7 @@ show stats aggregate-session by-node bytes-dropped-tcp-reverse [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-udp-forward`
 
@@ -8928,7 +8929,7 @@ show stats aggregate-session by-node bytes-dropped-udp-forward [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-dropped-udp-reverse`
 
@@ -8957,7 +8958,7 @@ show stats aggregate-session by-node bytes-dropped-udp-reverse [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-other-protocol`
 
@@ -8986,7 +8987,7 @@ show stats aggregate-session by-node bytes-other-protocol [since <since>] [force
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received`
 
@@ -9015,7 +9016,7 @@ show stats aggregate-session by-node bytes-received [since <since>] [force] [rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-forward`
 
@@ -9044,7 +9045,7 @@ show stats aggregate-session by-node bytes-received-forward [since <since>] [for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-other-protocol`
 
@@ -9073,7 +9074,7 @@ show stats aggregate-session by-node bytes-received-other-protocol [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-other-protocol-forward`
 
@@ -9102,7 +9103,7 @@ show stats aggregate-session by-node bytes-received-other-protocol-forward [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-other-protocol-reverse`
 
@@ -9131,7 +9132,7 @@ show stats aggregate-session by-node bytes-received-other-protocol-reverse [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-reverse`
 
@@ -9160,7 +9161,7 @@ show stats aggregate-session by-node bytes-received-reverse [since <since>] [for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-tcp`
 
@@ -9189,7 +9190,7 @@ show stats aggregate-session by-node bytes-received-tcp [since <since>] [force] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-tcp-forward`
 
@@ -9218,7 +9219,7 @@ show stats aggregate-session by-node bytes-received-tcp-forward [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-tcp-reverse`
 
@@ -9247,7 +9248,7 @@ show stats aggregate-session by-node bytes-received-tcp-reverse [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-udp`
 
@@ -9276,7 +9277,7 @@ show stats aggregate-session by-node bytes-received-udp [since <since>] [force] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-udp-forward`
 
@@ -9305,7 +9306,7 @@ show stats aggregate-session by-node bytes-received-udp-forward [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-received-udp-reverse`
 
@@ -9334,7 +9335,7 @@ show stats aggregate-session by-node bytes-received-udp-reverse [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-tcp`
 
@@ -9363,7 +9364,7 @@ show stats aggregate-session by-node bytes-tcp [since <since>] [force] [router <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted`
 
@@ -9392,7 +9393,7 @@ show stats aggregate-session by-node bytes-transmitted [since <since>] [force] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-forward`
 
@@ -9421,7 +9422,7 @@ show stats aggregate-session by-node bytes-transmitted-forward [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-other-protocol`
 
@@ -9450,7 +9451,7 @@ show stats aggregate-session by-node bytes-transmitted-other-protocol [since <si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-other-protocol-forward`
 
@@ -9479,7 +9480,7 @@ show stats aggregate-session by-node bytes-transmitted-other-protocol-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-other-protocol-reverse`
 
@@ -9508,7 +9509,7 @@ show stats aggregate-session by-node bytes-transmitted-other-protocol-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-reverse`
 
@@ -9537,7 +9538,7 @@ show stats aggregate-session by-node bytes-transmitted-reverse [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-tcp`
 
@@ -9566,7 +9567,7 @@ show stats aggregate-session by-node bytes-transmitted-tcp [since <since>] [forc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-tcp-forward`
 
@@ -9595,7 +9596,7 @@ show stats aggregate-session by-node bytes-transmitted-tcp-forward [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-tcp-reverse`
 
@@ -9624,7 +9625,7 @@ show stats aggregate-session by-node bytes-transmitted-tcp-reverse [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-udp`
 
@@ -9653,7 +9654,7 @@ show stats aggregate-session by-node bytes-transmitted-udp [since <since>] [forc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-udp-forward`
 
@@ -9682,7 +9683,7 @@ show stats aggregate-session by-node bytes-transmitted-udp-forward [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-transmitted-udp-reverse`
 
@@ -9711,7 +9712,7 @@ show stats aggregate-session by-node bytes-transmitted-udp-reverse [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node bytes-udp`
 
@@ -9740,7 +9741,7 @@ show stats aggregate-session by-node bytes-udp [since <since>] [force] [router <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node gross-entitlement`
 
@@ -9819,7 +9820,7 @@ show stats aggregate-session by-node packets-dropped-forward [since <since>] [fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-other-protocol-forward`
 
@@ -9848,7 +9849,7 @@ show stats aggregate-session by-node packets-dropped-other-protocol-forward [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-other-protocol-reverse`
 
@@ -9877,7 +9878,7 @@ show stats aggregate-session by-node packets-dropped-other-protocol-reverse [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-reverse`
 
@@ -9906,7 +9907,7 @@ show stats aggregate-session by-node packets-dropped-reverse [since <since>] [fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-tcp-forward`
 
@@ -9935,7 +9936,7 @@ show stats aggregate-session by-node packets-dropped-tcp-forward [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-tcp-reverse`
 
@@ -9964,7 +9965,7 @@ show stats aggregate-session by-node packets-dropped-tcp-reverse [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-udp-forward`
 
@@ -9993,7 +9994,7 @@ show stats aggregate-session by-node packets-dropped-udp-forward [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-dropped-udp-reverse`
 
@@ -10022,7 +10023,7 @@ show stats aggregate-session by-node packets-dropped-udp-reverse [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-other-protocol`
 
@@ -10101,7 +10102,7 @@ show stats aggregate-session by-node packets-received-forward [since <since>] [f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-other-protocol`
 
@@ -10155,7 +10156,7 @@ show stats aggregate-session by-node packets-received-other-protocol-forward [si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-other-protocol-reverse`
 
@@ -10184,7 +10185,7 @@ show stats aggregate-session by-node packets-received-other-protocol-reverse [si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-reverse`
 
@@ -10213,7 +10214,7 @@ show stats aggregate-session by-node packets-received-reverse [since <since>] [f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-tcp`
 
@@ -10267,7 +10268,7 @@ show stats aggregate-session by-node packets-received-tcp-forward [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-tcp-reverse`
 
@@ -10296,7 +10297,7 @@ show stats aggregate-session by-node packets-received-tcp-reverse [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-udp`
 
@@ -10350,7 +10351,7 @@ show stats aggregate-session by-node packets-received-udp-forward [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-received-udp-reverse`
 
@@ -10379,7 +10380,7 @@ show stats aggregate-session by-node packets-received-udp-reverse [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-tcp`
 
@@ -10458,7 +10459,7 @@ show stats aggregate-session by-node packets-transmitted-forward [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-other-protocol`
 
@@ -10512,7 +10513,7 @@ show stats aggregate-session by-node packets-transmitted-other-protocol-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-other-protocol-reverse`
 
@@ -10541,7 +10542,7 @@ show stats aggregate-session by-node packets-transmitted-other-protocol-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-reverse`
 
@@ -10570,7 +10571,7 @@ show stats aggregate-session by-node packets-transmitted-reverse [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-tcp`
 
@@ -10624,7 +10625,7 @@ show stats aggregate-session by-node packets-transmitted-tcp-forward [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-tcp-reverse`
 
@@ -10653,7 +10654,7 @@ show stats aggregate-session by-node packets-transmitted-tcp-reverse [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-udp`
 
@@ -10707,7 +10708,7 @@ show stats aggregate-session by-node packets-transmitted-udp-forward [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-transmitted-udp-reverse`
 
@@ -10736,7 +10737,7 @@ show stats aggregate-session by-node packets-transmitted-udp-reverse [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node packets-udp`
 
@@ -10865,7 +10866,7 @@ show stats aggregate-session by-node tcp-bad-flag-combinations [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-bad-flag-combinations-forward`
 
@@ -10894,7 +10895,7 @@ show stats aggregate-session by-node tcp-bad-flag-combinations-forward [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-bad-flag-combinations-reverse`
 
@@ -10923,7 +10924,7 @@ show stats aggregate-session by-node tcp-bad-flag-combinations-reverse [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-duplicate-acks`
 
@@ -10952,7 +10953,7 @@ show stats aggregate-session by-node tcp-duplicate-acks [since <since>] [force] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-duplicate-acks-forward`
 
@@ -10981,7 +10982,7 @@ show stats aggregate-session by-node tcp-duplicate-acks-forward [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-duplicate-acks-reverse`
 
@@ -11010,7 +11011,7 @@ show stats aggregate-session by-node tcp-duplicate-acks-reverse [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-invalid-state-transitions`
 
@@ -11039,7 +11040,7 @@ show stats aggregate-session by-node tcp-invalid-state-transitions [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-invalid-state-transitions-forward`
 
@@ -11068,7 +11069,7 @@ show stats aggregate-session by-node tcp-invalid-state-transitions-forward [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-invalid-state-transitions-reverse`
 
@@ -11097,7 +11098,7 @@ show stats aggregate-session by-node tcp-invalid-state-transitions-reverse [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-out-of-window`
 
@@ -11126,7 +11127,7 @@ show stats aggregate-session by-node tcp-out-of-window [since <since>] [force] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-out-of-window-forward`
 
@@ -11155,7 +11156,7 @@ show stats aggregate-session by-node tcp-out-of-window-forward [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-out-of-window-reverse`
 
@@ -11184,7 +11185,7 @@ show stats aggregate-session by-node tcp-out-of-window-reverse [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets`
 
@@ -11213,7 +11214,7 @@ show stats aggregate-session by-node tcp-resets [since <since>] [force] [router 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-received`
 
@@ -11242,7 +11243,7 @@ show stats aggregate-session by-node tcp-resets-received [since <since>] [force]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-received-forward`
 
@@ -11271,7 +11272,7 @@ show stats aggregate-session by-node tcp-resets-received-forward [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-received-reverse`
 
@@ -11300,7 +11301,7 @@ show stats aggregate-session by-node tcp-resets-received-reverse [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-transmitted`
 
@@ -11329,7 +11330,7 @@ show stats aggregate-session by-node tcp-resets-transmitted [since <since>] [for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-transmitted-forward`
 
@@ -11358,7 +11359,7 @@ show stats aggregate-session by-node tcp-resets-transmitted-forward [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-resets-transmitted-reverse`
 
@@ -11387,7 +11388,7 @@ show stats aggregate-session by-node tcp-resets-transmitted-reverse [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-retransmissions`
 
@@ -11466,7 +11467,7 @@ show stats aggregate-session by-node tcp-retransmissions-received-forward [since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-retransmissions-received-reverse`
 
@@ -11495,7 +11496,7 @@ show stats aggregate-session by-node tcp-retransmissions-received-reverse [since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-retransmissions-transmitted`
 
@@ -11549,7 +11550,7 @@ show stats aggregate-session by-node tcp-retransmissions-transmitted-forward [si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-node tcp-retransmissions-transmitted-reverse`
 
@@ -11578,7 +11579,7 @@ show stats aggregate-session by-node tcp-retransmissions-transmitted-reverse [si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service`
 
@@ -11843,7 +11844,7 @@ show stats aggregate-session by-service bandwidth-received-forward [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-other-protocol`
 
@@ -11899,7 +11900,7 @@ show stats aggregate-session by-service bandwidth-received-other-protocol-forwar
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-other-protocol-reverse`
 
@@ -11929,7 +11930,7 @@ show stats aggregate-session by-service bandwidth-received-other-protocol-revers
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-reverse`
 
@@ -11959,7 +11960,7 @@ show stats aggregate-session by-service bandwidth-received-reverse [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-tcp`
 
@@ -12014,7 +12015,7 @@ show stats aggregate-session by-service bandwidth-received-tcp-forward [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-tcp-reverse`
 
@@ -12044,7 +12045,7 @@ show stats aggregate-session by-service bandwidth-received-tcp-reverse [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-udp`
 
@@ -12099,7 +12100,7 @@ show stats aggregate-session by-service bandwidth-received-udp-forward [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-received-udp-reverse`
 
@@ -12129,7 +12130,7 @@ show stats aggregate-session by-service bandwidth-received-udp-reverse [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-tcp`
 
@@ -12209,7 +12210,7 @@ show stats aggregate-session by-service bandwidth-transmitted-forward [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-other-protocol`
 
@@ -12265,7 +12266,7 @@ show stats aggregate-session by-service bandwidth-transmitted-other-protocol-for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-other-protocol-reverse`
 
@@ -12295,7 +12296,7 @@ show stats aggregate-session by-service bandwidth-transmitted-other-protocol-rev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-reverse`
 
@@ -12325,7 +12326,7 @@ show stats aggregate-session by-service bandwidth-transmitted-reverse [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-tcp`
 
@@ -12380,7 +12381,7 @@ show stats aggregate-session by-service bandwidth-transmitted-tcp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-tcp-reverse`
 
@@ -12410,7 +12411,7 @@ show stats aggregate-session by-service bandwidth-transmitted-tcp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-udp`
 
@@ -12465,7 +12466,7 @@ show stats aggregate-session by-service bandwidth-transmitted-udp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-transmitted-udp-reverse`
 
@@ -12495,7 +12496,7 @@ show stats aggregate-session by-service bandwidth-transmitted-udp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bandwidth-udp`
 
@@ -12549,7 +12550,7 @@ show stats aggregate-session by-service bytes [service <service>] [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-forward`
 
@@ -12579,7 +12580,7 @@ show stats aggregate-session by-service bytes-dropped-forward [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-other-protocol-forward`
 
@@ -12609,7 +12610,7 @@ show stats aggregate-session by-service bytes-dropped-other-protocol-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-other-protocol-reverse`
 
@@ -12639,7 +12640,7 @@ show stats aggregate-session by-service bytes-dropped-other-protocol-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-reverse`
 
@@ -12669,7 +12670,7 @@ show stats aggregate-session by-service bytes-dropped-reverse [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-tcp-forward`
 
@@ -12699,7 +12700,7 @@ show stats aggregate-session by-service bytes-dropped-tcp-forward [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-tcp-reverse`
 
@@ -12729,7 +12730,7 @@ show stats aggregate-session by-service bytes-dropped-tcp-reverse [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-udp-forward`
 
@@ -12759,7 +12760,7 @@ show stats aggregate-session by-service bytes-dropped-udp-forward [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-dropped-udp-reverse`
 
@@ -12789,7 +12790,7 @@ show stats aggregate-session by-service bytes-dropped-udp-reverse [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-other-protocol`
 
@@ -12819,7 +12820,7 @@ show stats aggregate-session by-service bytes-other-protocol [service <service>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received`
 
@@ -12848,7 +12849,7 @@ show stats aggregate-session by-service bytes-received [service <service>] [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-forward`
 
@@ -12878,7 +12879,7 @@ show stats aggregate-session by-service bytes-received-forward [service <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-other-protocol`
 
@@ -12908,7 +12909,7 @@ show stats aggregate-session by-service bytes-received-other-protocol [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-other-protocol-forward`
 
@@ -12938,7 +12939,7 @@ show stats aggregate-session by-service bytes-received-other-protocol-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-other-protocol-reverse`
 
@@ -12968,7 +12969,7 @@ show stats aggregate-session by-service bytes-received-other-protocol-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-reverse`
 
@@ -12998,7 +12999,7 @@ show stats aggregate-session by-service bytes-received-reverse [service <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-tcp`
 
@@ -13027,7 +13028,7 @@ show stats aggregate-session by-service bytes-received-tcp [service <service>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-tcp-forward`
 
@@ -13057,7 +13058,7 @@ show stats aggregate-session by-service bytes-received-tcp-forward [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-tcp-reverse`
 
@@ -13087,7 +13088,7 @@ show stats aggregate-session by-service bytes-received-tcp-reverse [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-udp`
 
@@ -13116,7 +13117,7 @@ show stats aggregate-session by-service bytes-received-udp [service <service>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-udp-forward`
 
@@ -13146,7 +13147,7 @@ show stats aggregate-session by-service bytes-received-udp-forward [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-received-udp-reverse`
 
@@ -13176,7 +13177,7 @@ show stats aggregate-session by-service bytes-received-udp-reverse [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-tcp`
 
@@ -13205,7 +13206,7 @@ show stats aggregate-session by-service bytes-tcp [service <service>] [since <si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted`
 
@@ -13234,7 +13235,7 @@ show stats aggregate-session by-service bytes-transmitted [service <service>] [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-forward`
 
@@ -13264,7 +13265,7 @@ show stats aggregate-session by-service bytes-transmitted-forward [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-other-protocol`
 
@@ -13294,7 +13295,7 @@ show stats aggregate-session by-service bytes-transmitted-other-protocol [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-other-protocol-forward`
 
@@ -13324,7 +13325,7 @@ show stats aggregate-session by-service bytes-transmitted-other-protocol-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-other-protocol-reverse`
 
@@ -13354,7 +13355,7 @@ show stats aggregate-session by-service bytes-transmitted-other-protocol-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-reverse`
 
@@ -13384,7 +13385,7 @@ show stats aggregate-session by-service bytes-transmitted-reverse [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-tcp`
 
@@ -13413,7 +13414,7 @@ show stats aggregate-session by-service bytes-transmitted-tcp [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-tcp-forward`
 
@@ -13443,7 +13444,7 @@ show stats aggregate-session by-service bytes-transmitted-tcp-forward [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-tcp-reverse`
 
@@ -13473,7 +13474,7 @@ show stats aggregate-session by-service bytes-transmitted-tcp-reverse [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-udp`
 
@@ -13502,7 +13503,7 @@ show stats aggregate-session by-service bytes-transmitted-udp [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-udp-forward`
 
@@ -13532,7 +13533,7 @@ show stats aggregate-session by-service bytes-transmitted-udp-forward [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-transmitted-udp-reverse`
 
@@ -13562,7 +13563,7 @@ show stats aggregate-session by-service bytes-transmitted-udp-reverse [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service bytes-udp`
 
@@ -13591,7 +13592,7 @@ show stats aggregate-session by-service bytes-udp [service <service>] [since <si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets`
 
@@ -13646,7 +13647,7 @@ show stats aggregate-session by-service packets-dropped-forward [service <servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-other-protocol-forward`
 
@@ -13676,7 +13677,7 @@ show stats aggregate-session by-service packets-dropped-other-protocol-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-other-protocol-reverse`
 
@@ -13706,7 +13707,7 @@ show stats aggregate-session by-service packets-dropped-other-protocol-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-reverse`
 
@@ -13736,7 +13737,7 @@ show stats aggregate-session by-service packets-dropped-reverse [service <servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-tcp-forward`
 
@@ -13766,7 +13767,7 @@ show stats aggregate-session by-service packets-dropped-tcp-forward [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-tcp-reverse`
 
@@ -13796,7 +13797,7 @@ show stats aggregate-session by-service packets-dropped-tcp-reverse [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-udp-forward`
 
@@ -13826,7 +13827,7 @@ show stats aggregate-session by-service packets-dropped-udp-forward [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-dropped-udp-reverse`
 
@@ -13856,7 +13857,7 @@ show stats aggregate-session by-service packets-dropped-udp-reverse [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-other-protocol`
 
@@ -13937,7 +13938,7 @@ show stats aggregate-session by-service packets-received-forward [service <servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-other-protocol`
 
@@ -13993,7 +13994,7 @@ show stats aggregate-session by-service packets-received-other-protocol-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-other-protocol-reverse`
 
@@ -14023,7 +14024,7 @@ show stats aggregate-session by-service packets-received-other-protocol-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-reverse`
 
@@ -14053,7 +14054,7 @@ show stats aggregate-session by-service packets-received-reverse [service <servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-tcp`
 
@@ -14108,7 +14109,7 @@ show stats aggregate-session by-service packets-received-tcp-forward [service <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-tcp-reverse`
 
@@ -14138,7 +14139,7 @@ show stats aggregate-session by-service packets-received-tcp-reverse [service <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-udp`
 
@@ -14193,7 +14194,7 @@ show stats aggregate-session by-service packets-received-udp-forward [service <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-received-udp-reverse`
 
@@ -14223,7 +14224,7 @@ show stats aggregate-session by-service packets-received-udp-reverse [service <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-tcp`
 
@@ -14303,7 +14304,7 @@ show stats aggregate-session by-service packets-transmitted-forward [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-other-protocol`
 
@@ -14359,7 +14360,7 @@ show stats aggregate-session by-service packets-transmitted-other-protocol-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-other-protocol-reverse`
 
@@ -14389,7 +14390,7 @@ show stats aggregate-session by-service packets-transmitted-other-protocol-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-reverse`
 
@@ -14419,7 +14420,7 @@ show stats aggregate-session by-service packets-transmitted-reverse [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-tcp`
 
@@ -14474,7 +14475,7 @@ show stats aggregate-session by-service packets-transmitted-tcp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-tcp-reverse`
 
@@ -14504,7 +14505,7 @@ show stats aggregate-session by-service packets-transmitted-tcp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-udp`
 
@@ -14559,7 +14560,7 @@ show stats aggregate-session by-service packets-transmitted-udp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-transmitted-udp-reverse`
 
@@ -14589,7 +14590,7 @@ show stats aggregate-session by-service packets-transmitted-udp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service packets-udp`
 
@@ -14719,7 +14720,7 @@ show stats aggregate-session by-service tcp-bad-flag-combinations [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-bad-flag-combinations-forward`
 
@@ -14749,7 +14750,7 @@ show stats aggregate-session by-service tcp-bad-flag-combinations-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-bad-flag-combinations-reverse`
 
@@ -14779,7 +14780,7 @@ show stats aggregate-session by-service tcp-bad-flag-combinations-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-duplicate-acks`
 
@@ -14809,7 +14810,7 @@ show stats aggregate-session by-service tcp-duplicate-acks [service <service>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-duplicate-acks-forward`
 
@@ -14839,7 +14840,7 @@ show stats aggregate-session by-service tcp-duplicate-acks-forward [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-duplicate-acks-reverse`
 
@@ -14869,7 +14870,7 @@ show stats aggregate-session by-service tcp-duplicate-acks-reverse [service <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-invalid-state-transitions`
 
@@ -14899,7 +14900,7 @@ show stats aggregate-session by-service tcp-invalid-state-transitions [service <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-invalid-state-transitions-forward`
 
@@ -14929,7 +14930,7 @@ show stats aggregate-session by-service tcp-invalid-state-transitions-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-invalid-state-transitions-reverse`
 
@@ -14959,7 +14960,7 @@ show stats aggregate-session by-service tcp-invalid-state-transitions-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-out-of-window`
 
@@ -14989,7 +14990,7 @@ show stats aggregate-session by-service tcp-out-of-window [service <service>] [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-out-of-window-forward`
 
@@ -15019,7 +15020,7 @@ show stats aggregate-session by-service tcp-out-of-window-forward [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-out-of-window-reverse`
 
@@ -15049,7 +15050,7 @@ show stats aggregate-session by-service tcp-out-of-window-reverse [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets`
 
@@ -15078,7 +15079,7 @@ show stats aggregate-session by-service tcp-resets [service <service>] [since <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-received`
 
@@ -15107,7 +15108,7 @@ show stats aggregate-session by-service tcp-resets-received [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-received-forward`
 
@@ -15137,7 +15138,7 @@ show stats aggregate-session by-service tcp-resets-received-forward [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-received-reverse`
 
@@ -15167,7 +15168,7 @@ show stats aggregate-session by-service tcp-resets-received-reverse [service <se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-transmitted`
 
@@ -15196,7 +15197,7 @@ show stats aggregate-session by-service tcp-resets-transmitted [service <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-transmitted-forward`
 
@@ -15226,7 +15227,7 @@ show stats aggregate-session by-service tcp-resets-transmitted-forward [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-resets-transmitted-reverse`
 
@@ -15256,7 +15257,7 @@ show stats aggregate-session by-service tcp-resets-transmitted-reverse [service 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-retransmissions`
 
@@ -15336,7 +15337,7 @@ show stats aggregate-session by-service tcp-retransmissions-received-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-retransmissions-received-reverse`
 
@@ -15366,7 +15367,7 @@ show stats aggregate-session by-service tcp-retransmissions-received-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-retransmissions-transmitted`
 
@@ -15421,7 +15422,7 @@ show stats aggregate-session by-service tcp-retransmissions-transmitted-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service tcp-retransmissions-transmitted-reverse`
 
@@ -15451,7 +15452,7 @@ show stats aggregate-session by-service tcp-retransmissions-transmitted-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class`
 
@@ -15716,7 +15717,7 @@ show stats aggregate-session by-service-class bandwidth-received-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-other-protocol`
 
@@ -15772,7 +15773,7 @@ show stats aggregate-session by-service-class bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-other-protocol-reverse`
 
@@ -15802,7 +15803,7 @@ show stats aggregate-session by-service-class bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-reverse`
 
@@ -15832,7 +15833,7 @@ show stats aggregate-session by-service-class bandwidth-received-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-tcp`
 
@@ -15887,7 +15888,7 @@ show stats aggregate-session by-service-class bandwidth-received-tcp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-tcp-reverse`
 
@@ -15917,7 +15918,7 @@ show stats aggregate-session by-service-class bandwidth-received-tcp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-udp`
 
@@ -15972,7 +15973,7 @@ show stats aggregate-session by-service-class bandwidth-received-udp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-received-udp-reverse`
 
@@ -16002,7 +16003,7 @@ show stats aggregate-session by-service-class bandwidth-received-udp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-tcp`
 
@@ -16082,7 +16083,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-other-protocol`
 
@@ -16138,7 +16139,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-other-protocol-reverse`
 
@@ -16168,7 +16169,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-reverse`
 
@@ -16198,7 +16199,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-tcp`
 
@@ -16253,7 +16254,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-tcp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-tcp-reverse`
 
@@ -16283,7 +16284,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-tcp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-udp`
 
@@ -16338,7 +16339,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-udp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-transmitted-udp-reverse`
 
@@ -16368,7 +16369,7 @@ show stats aggregate-session by-service-class bandwidth-transmitted-udp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bandwidth-udp`
 
@@ -16422,7 +16423,7 @@ show stats aggregate-session by-service-class bytes [service-class <service-clas
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-forward`
 
@@ -16452,7 +16453,7 @@ show stats aggregate-session by-service-class bytes-dropped-forward [service-cla
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-other-protocol-forward`
 
@@ -16482,7 +16483,7 @@ show stats aggregate-session by-service-class bytes-dropped-other-protocol-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-other-protocol-reverse`
 
@@ -16512,7 +16513,7 @@ show stats aggregate-session by-service-class bytes-dropped-other-protocol-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-reverse`
 
@@ -16542,7 +16543,7 @@ show stats aggregate-session by-service-class bytes-dropped-reverse [service-cla
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-tcp-forward`
 
@@ -16572,7 +16573,7 @@ show stats aggregate-session by-service-class bytes-dropped-tcp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-tcp-reverse`
 
@@ -16602,7 +16603,7 @@ show stats aggregate-session by-service-class bytes-dropped-tcp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-udp-forward`
 
@@ -16632,7 +16633,7 @@ show stats aggregate-session by-service-class bytes-dropped-udp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-dropped-udp-reverse`
 
@@ -16662,7 +16663,7 @@ show stats aggregate-session by-service-class bytes-dropped-udp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-other-protocol`
 
@@ -16692,7 +16693,7 @@ show stats aggregate-session by-service-class bytes-other-protocol [service-clas
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received`
 
@@ -16721,7 +16722,7 @@ show stats aggregate-session by-service-class bytes-received [service-class <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-forward`
 
@@ -16751,7 +16752,7 @@ show stats aggregate-session by-service-class bytes-received-forward [service-cl
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-other-protocol`
 
@@ -16781,7 +16782,7 @@ show stats aggregate-session by-service-class bytes-received-other-protocol [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-other-protocol-forward`
 
@@ -16811,7 +16812,7 @@ show stats aggregate-session by-service-class bytes-received-other-protocol-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-other-protocol-reverse`
 
@@ -16841,7 +16842,7 @@ show stats aggregate-session by-service-class bytes-received-other-protocol-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-reverse`
 
@@ -16871,7 +16872,7 @@ show stats aggregate-session by-service-class bytes-received-reverse [service-cl
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-tcp`
 
@@ -16900,7 +16901,7 @@ show stats aggregate-session by-service-class bytes-received-tcp [service-class 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-tcp-forward`
 
@@ -16930,7 +16931,7 @@ show stats aggregate-session by-service-class bytes-received-tcp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-tcp-reverse`
 
@@ -16960,7 +16961,7 @@ show stats aggregate-session by-service-class bytes-received-tcp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-udp`
 
@@ -16989,7 +16990,7 @@ show stats aggregate-session by-service-class bytes-received-udp [service-class 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-udp-forward`
 
@@ -17019,7 +17020,7 @@ show stats aggregate-session by-service-class bytes-received-udp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-received-udp-reverse`
 
@@ -17049,7 +17050,7 @@ show stats aggregate-session by-service-class bytes-received-udp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-tcp`
 
@@ -17078,7 +17079,7 @@ show stats aggregate-session by-service-class bytes-tcp [service-class <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted`
 
@@ -17107,7 +17108,7 @@ show stats aggregate-session by-service-class bytes-transmitted [service-class <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-forward`
 
@@ -17137,7 +17138,7 @@ show stats aggregate-session by-service-class bytes-transmitted-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-other-protocol`
 
@@ -17167,7 +17168,7 @@ show stats aggregate-session by-service-class bytes-transmitted-other-protocol [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-other-protocol-forward`
 
@@ -17197,7 +17198,7 @@ show stats aggregate-session by-service-class bytes-transmitted-other-protocol-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-other-protocol-reverse`
 
@@ -17227,7 +17228,7 @@ show stats aggregate-session by-service-class bytes-transmitted-other-protocol-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-reverse`
 
@@ -17257,7 +17258,7 @@ show stats aggregate-session by-service-class bytes-transmitted-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-tcp`
 
@@ -17286,7 +17287,7 @@ show stats aggregate-session by-service-class bytes-transmitted-tcp [service-cla
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-tcp-forward`
 
@@ -17316,7 +17317,7 @@ show stats aggregate-session by-service-class bytes-transmitted-tcp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-tcp-reverse`
 
@@ -17346,7 +17347,7 @@ show stats aggregate-session by-service-class bytes-transmitted-tcp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-udp`
 
@@ -17375,7 +17376,7 @@ show stats aggregate-session by-service-class bytes-transmitted-udp [service-cla
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-udp-forward`
 
@@ -17405,7 +17406,7 @@ show stats aggregate-session by-service-class bytes-transmitted-udp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-transmitted-udp-reverse`
 
@@ -17435,7 +17436,7 @@ show stats aggregate-session by-service-class bytes-transmitted-udp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class bytes-udp`
 
@@ -17464,7 +17465,7 @@ show stats aggregate-session by-service-class bytes-udp [service-class <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets`
 
@@ -17519,7 +17520,7 @@ show stats aggregate-session by-service-class packets-dropped-forward [service-c
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-other-protocol-forward`
 
@@ -17549,7 +17550,7 @@ show stats aggregate-session by-service-class packets-dropped-other-protocol-for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-other-protocol-reverse`
 
@@ -17579,7 +17580,7 @@ show stats aggregate-session by-service-class packets-dropped-other-protocol-rev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-reverse`
 
@@ -17609,7 +17610,7 @@ show stats aggregate-session by-service-class packets-dropped-reverse [service-c
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-tcp-forward`
 
@@ -17639,7 +17640,7 @@ show stats aggregate-session by-service-class packets-dropped-tcp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-tcp-reverse`
 
@@ -17669,7 +17670,7 @@ show stats aggregate-session by-service-class packets-dropped-tcp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-udp-forward`
 
@@ -17699,7 +17700,7 @@ show stats aggregate-session by-service-class packets-dropped-udp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-dropped-udp-reverse`
 
@@ -17729,7 +17730,7 @@ show stats aggregate-session by-service-class packets-dropped-udp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-other-protocol`
 
@@ -17810,7 +17811,7 @@ show stats aggregate-session by-service-class packets-received-forward [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-other-protocol`
 
@@ -17866,7 +17867,7 @@ show stats aggregate-session by-service-class packets-received-other-protocol-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-other-protocol-reverse`
 
@@ -17896,7 +17897,7 @@ show stats aggregate-session by-service-class packets-received-other-protocol-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-reverse`
 
@@ -17926,7 +17927,7 @@ show stats aggregate-session by-service-class packets-received-reverse [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-tcp`
 
@@ -17981,7 +17982,7 @@ show stats aggregate-session by-service-class packets-received-tcp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-tcp-reverse`
 
@@ -18011,7 +18012,7 @@ show stats aggregate-session by-service-class packets-received-tcp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-udp`
 
@@ -18066,7 +18067,7 @@ show stats aggregate-session by-service-class packets-received-udp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-received-udp-reverse`
 
@@ -18096,7 +18097,7 @@ show stats aggregate-session by-service-class packets-received-udp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-tcp`
 
@@ -18176,7 +18177,7 @@ show stats aggregate-session by-service-class packets-transmitted-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-other-protocol`
 
@@ -18232,7 +18233,7 @@ show stats aggregate-session by-service-class packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-other-protocol-reverse`
 
@@ -18262,7 +18263,7 @@ show stats aggregate-session by-service-class packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-reverse`
 
@@ -18292,7 +18293,7 @@ show stats aggregate-session by-service-class packets-transmitted-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-tcp`
 
@@ -18347,7 +18348,7 @@ show stats aggregate-session by-service-class packets-transmitted-tcp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-tcp-reverse`
 
@@ -18377,7 +18378,7 @@ show stats aggregate-session by-service-class packets-transmitted-tcp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-udp`
 
@@ -18432,7 +18433,7 @@ show stats aggregate-session by-service-class packets-transmitted-udp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-transmitted-udp-reverse`
 
@@ -18462,7 +18463,7 @@ show stats aggregate-session by-service-class packets-transmitted-udp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class packets-udp`
 
@@ -18592,7 +18593,7 @@ show stats aggregate-session by-service-class tcp-bad-flag-combinations [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-bad-flag-combinations-forward`
 
@@ -18622,7 +18623,7 @@ show stats aggregate-session by-service-class tcp-bad-flag-combinations-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-bad-flag-combinations-reverse`
 
@@ -18652,7 +18653,7 @@ show stats aggregate-session by-service-class tcp-bad-flag-combinations-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-duplicate-acks`
 
@@ -18682,7 +18683,7 @@ show stats aggregate-session by-service-class tcp-duplicate-acks [service-class 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-duplicate-acks-forward`
 
@@ -18712,7 +18713,7 @@ show stats aggregate-session by-service-class tcp-duplicate-acks-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-duplicate-acks-reverse`
 
@@ -18742,7 +18743,7 @@ show stats aggregate-session by-service-class tcp-duplicate-acks-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-invalid-state-transitions`
 
@@ -18772,7 +18773,7 @@ show stats aggregate-session by-service-class tcp-invalid-state-transitions [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-invalid-state-transitions-forward`
 
@@ -18802,7 +18803,7 @@ show stats aggregate-session by-service-class tcp-invalid-state-transitions-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-invalid-state-transitions-reverse`
 
@@ -18832,7 +18833,7 @@ show stats aggregate-session by-service-class tcp-invalid-state-transitions-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-out-of-window`
 
@@ -18862,7 +18863,7 @@ show stats aggregate-session by-service-class tcp-out-of-window [service-class <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-out-of-window-forward`
 
@@ -18892,7 +18893,7 @@ show stats aggregate-session by-service-class tcp-out-of-window-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-out-of-window-reverse`
 
@@ -18922,7 +18923,7 @@ show stats aggregate-session by-service-class tcp-out-of-window-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets`
 
@@ -18951,7 +18952,7 @@ show stats aggregate-session by-service-class tcp-resets [service-class <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-received`
 
@@ -18980,7 +18981,7 @@ show stats aggregate-session by-service-class tcp-resets-received [service-class
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-received-forward`
 
@@ -19010,7 +19011,7 @@ show stats aggregate-session by-service-class tcp-resets-received-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-received-reverse`
 
@@ -19040,7 +19041,7 @@ show stats aggregate-session by-service-class tcp-resets-received-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-transmitted`
 
@@ -19069,7 +19070,7 @@ show stats aggregate-session by-service-class tcp-resets-transmitted [service-cl
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-transmitted-forward`
 
@@ -19099,7 +19100,7 @@ show stats aggregate-session by-service-class tcp-resets-transmitted-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-resets-transmitted-reverse`
 
@@ -19129,7 +19130,7 @@ show stats aggregate-session by-service-class tcp-resets-transmitted-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-retransmissions`
 
@@ -19209,7 +19210,7 @@ show stats aggregate-session by-service-class tcp-retransmissions-received-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-retransmissions-received-reverse`
 
@@ -19239,7 +19240,7 @@ show stats aggregate-session by-service-class tcp-retransmissions-received-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-retransmissions-transmitted`
 
@@ -19294,7 +19295,7 @@ show stats aggregate-session by-service-class tcp-retransmissions-transmitted-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-class tcp-retransmissions-transmitted-reverse`
 
@@ -19324,7 +19325,7 @@ show stats aggregate-session by-service-class tcp-retransmissions-transmitted-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group`
 
@@ -19589,7 +19590,7 @@ show stats aggregate-session by-service-group bandwidth-received-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-other-protocol`
 
@@ -19645,7 +19646,7 @@ show stats aggregate-session by-service-group bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-other-protocol-reverse`
 
@@ -19675,7 +19676,7 @@ show stats aggregate-session by-service-group bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-reverse`
 
@@ -19705,7 +19706,7 @@ show stats aggregate-session by-service-group bandwidth-received-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-tcp`
 
@@ -19760,7 +19761,7 @@ show stats aggregate-session by-service-group bandwidth-received-tcp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-tcp-reverse`
 
@@ -19790,7 +19791,7 @@ show stats aggregate-session by-service-group bandwidth-received-tcp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-udp`
 
@@ -19845,7 +19846,7 @@ show stats aggregate-session by-service-group bandwidth-received-udp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-received-udp-reverse`
 
@@ -19875,7 +19876,7 @@ show stats aggregate-session by-service-group bandwidth-received-udp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-tcp`
 
@@ -19955,7 +19956,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-other-protocol`
 
@@ -20011,7 +20012,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-other-protocol-reverse`
 
@@ -20041,7 +20042,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-reverse`
 
@@ -20071,7 +20072,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-tcp`
 
@@ -20126,7 +20127,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-tcp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-tcp-reverse`
 
@@ -20156,7 +20157,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-tcp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-udp`
 
@@ -20211,7 +20212,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-udp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-transmitted-udp-reverse`
 
@@ -20241,7 +20242,7 @@ show stats aggregate-session by-service-group bandwidth-transmitted-udp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bandwidth-udp`
 
@@ -20295,7 +20296,7 @@ show stats aggregate-session by-service-group bytes [service-group <service-grou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-forward`
 
@@ -20325,7 +20326,7 @@ show stats aggregate-session by-service-group bytes-dropped-forward [service-gro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-other-protocol-forward`
 
@@ -20355,7 +20356,7 @@ show stats aggregate-session by-service-group bytes-dropped-other-protocol-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-other-protocol-reverse`
 
@@ -20385,7 +20386,7 @@ show stats aggregate-session by-service-group bytes-dropped-other-protocol-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-reverse`
 
@@ -20415,7 +20416,7 @@ show stats aggregate-session by-service-group bytes-dropped-reverse [service-gro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-tcp-forward`
 
@@ -20445,7 +20446,7 @@ show stats aggregate-session by-service-group bytes-dropped-tcp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-tcp-reverse`
 
@@ -20475,7 +20476,7 @@ show stats aggregate-session by-service-group bytes-dropped-tcp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-udp-forward`
 
@@ -20505,7 +20506,7 @@ show stats aggregate-session by-service-group bytes-dropped-udp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-dropped-udp-reverse`
 
@@ -20535,7 +20536,7 @@ show stats aggregate-session by-service-group bytes-dropped-udp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-other-protocol`
 
@@ -20565,7 +20566,7 @@ show stats aggregate-session by-service-group bytes-other-protocol [service-grou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received`
 
@@ -20594,7 +20595,7 @@ show stats aggregate-session by-service-group bytes-received [service-group <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-forward`
 
@@ -20624,7 +20625,7 @@ show stats aggregate-session by-service-group bytes-received-forward [service-gr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-other-protocol`
 
@@ -20654,7 +20655,7 @@ show stats aggregate-session by-service-group bytes-received-other-protocol [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-other-protocol-forward`
 
@@ -20684,7 +20685,7 @@ show stats aggregate-session by-service-group bytes-received-other-protocol-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-other-protocol-reverse`
 
@@ -20714,7 +20715,7 @@ show stats aggregate-session by-service-group bytes-received-other-protocol-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-reverse`
 
@@ -20744,7 +20745,7 @@ show stats aggregate-session by-service-group bytes-received-reverse [service-gr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-tcp`
 
@@ -20773,7 +20774,7 @@ show stats aggregate-session by-service-group bytes-received-tcp [service-group 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-tcp-forward`
 
@@ -20803,7 +20804,7 @@ show stats aggregate-session by-service-group bytes-received-tcp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-tcp-reverse`
 
@@ -20833,7 +20834,7 @@ show stats aggregate-session by-service-group bytes-received-tcp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-udp`
 
@@ -20862,7 +20863,7 @@ show stats aggregate-session by-service-group bytes-received-udp [service-group 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-udp-forward`
 
@@ -20892,7 +20893,7 @@ show stats aggregate-session by-service-group bytes-received-udp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-received-udp-reverse`
 
@@ -20922,7 +20923,7 @@ show stats aggregate-session by-service-group bytes-received-udp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-tcp`
 
@@ -20951,7 +20952,7 @@ show stats aggregate-session by-service-group bytes-tcp [service-group <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted`
 
@@ -20980,7 +20981,7 @@ show stats aggregate-session by-service-group bytes-transmitted [service-group <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-forward`
 
@@ -21010,7 +21011,7 @@ show stats aggregate-session by-service-group bytes-transmitted-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-other-protocol`
 
@@ -21040,7 +21041,7 @@ show stats aggregate-session by-service-group bytes-transmitted-other-protocol [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-other-protocol-forward`
 
@@ -21070,7 +21071,7 @@ show stats aggregate-session by-service-group bytes-transmitted-other-protocol-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-other-protocol-reverse`
 
@@ -21100,7 +21101,7 @@ show stats aggregate-session by-service-group bytes-transmitted-other-protocol-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-reverse`
 
@@ -21130,7 +21131,7 @@ show stats aggregate-session by-service-group bytes-transmitted-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-tcp`
 
@@ -21159,7 +21160,7 @@ show stats aggregate-session by-service-group bytes-transmitted-tcp [service-gro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-tcp-forward`
 
@@ -21189,7 +21190,7 @@ show stats aggregate-session by-service-group bytes-transmitted-tcp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-tcp-reverse`
 
@@ -21219,7 +21220,7 @@ show stats aggregate-session by-service-group bytes-transmitted-tcp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-udp`
 
@@ -21248,7 +21249,7 @@ show stats aggregate-session by-service-group bytes-transmitted-udp [service-gro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-udp-forward`
 
@@ -21278,7 +21279,7 @@ show stats aggregate-session by-service-group bytes-transmitted-udp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-transmitted-udp-reverse`
 
@@ -21308,7 +21309,7 @@ show stats aggregate-session by-service-group bytes-transmitted-udp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group bytes-udp`
 
@@ -21337,7 +21338,7 @@ show stats aggregate-session by-service-group bytes-udp [service-group <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets`
 
@@ -21392,7 +21393,7 @@ show stats aggregate-session by-service-group packets-dropped-forward [service-g
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-other-protocol-forward`
 
@@ -21422,7 +21423,7 @@ show stats aggregate-session by-service-group packets-dropped-other-protocol-for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-other-protocol-reverse`
 
@@ -21452,7 +21453,7 @@ show stats aggregate-session by-service-group packets-dropped-other-protocol-rev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-reverse`
 
@@ -21482,7 +21483,7 @@ show stats aggregate-session by-service-group packets-dropped-reverse [service-g
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-tcp-forward`
 
@@ -21512,7 +21513,7 @@ show stats aggregate-session by-service-group packets-dropped-tcp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-tcp-reverse`
 
@@ -21542,7 +21543,7 @@ show stats aggregate-session by-service-group packets-dropped-tcp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-udp-forward`
 
@@ -21572,7 +21573,7 @@ show stats aggregate-session by-service-group packets-dropped-udp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-dropped-udp-reverse`
 
@@ -21602,7 +21603,7 @@ show stats aggregate-session by-service-group packets-dropped-udp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-other-protocol`
 
@@ -21683,7 +21684,7 @@ show stats aggregate-session by-service-group packets-received-forward [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-other-protocol`
 
@@ -21739,7 +21740,7 @@ show stats aggregate-session by-service-group packets-received-other-protocol-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-other-protocol-reverse`
 
@@ -21769,7 +21770,7 @@ show stats aggregate-session by-service-group packets-received-other-protocol-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-reverse`
 
@@ -21799,7 +21800,7 @@ show stats aggregate-session by-service-group packets-received-reverse [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-tcp`
 
@@ -21854,7 +21855,7 @@ show stats aggregate-session by-service-group packets-received-tcp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-tcp-reverse`
 
@@ -21884,7 +21885,7 @@ show stats aggregate-session by-service-group packets-received-tcp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-udp`
 
@@ -21939,7 +21940,7 @@ show stats aggregate-session by-service-group packets-received-udp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-received-udp-reverse`
 
@@ -21969,7 +21970,7 @@ show stats aggregate-session by-service-group packets-received-udp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-tcp`
 
@@ -22049,7 +22050,7 @@ show stats aggregate-session by-service-group packets-transmitted-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-other-protocol`
 
@@ -22105,7 +22106,7 @@ show stats aggregate-session by-service-group packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-other-protocol-reverse`
 
@@ -22135,7 +22136,7 @@ show stats aggregate-session by-service-group packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-reverse`
 
@@ -22165,7 +22166,7 @@ show stats aggregate-session by-service-group packets-transmitted-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-tcp`
 
@@ -22220,7 +22221,7 @@ show stats aggregate-session by-service-group packets-transmitted-tcp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-tcp-reverse`
 
@@ -22250,7 +22251,7 @@ show stats aggregate-session by-service-group packets-transmitted-tcp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-udp`
 
@@ -22305,7 +22306,7 @@ show stats aggregate-session by-service-group packets-transmitted-udp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-transmitted-udp-reverse`
 
@@ -22335,7 +22336,7 @@ show stats aggregate-session by-service-group packets-transmitted-udp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group packets-udp`
 
@@ -22465,7 +22466,7 @@ show stats aggregate-session by-service-group tcp-bad-flag-combinations [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-bad-flag-combinations-forward`
 
@@ -22495,7 +22496,7 @@ show stats aggregate-session by-service-group tcp-bad-flag-combinations-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-bad-flag-combinations-reverse`
 
@@ -22525,7 +22526,7 @@ show stats aggregate-session by-service-group tcp-bad-flag-combinations-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-duplicate-acks`
 
@@ -22555,7 +22556,7 @@ show stats aggregate-session by-service-group tcp-duplicate-acks [service-group 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-duplicate-acks-forward`
 
@@ -22585,7 +22586,7 @@ show stats aggregate-session by-service-group tcp-duplicate-acks-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-duplicate-acks-reverse`
 
@@ -22615,7 +22616,7 @@ show stats aggregate-session by-service-group tcp-duplicate-acks-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-invalid-state-transitions`
 
@@ -22645,7 +22646,7 @@ show stats aggregate-session by-service-group tcp-invalid-state-transitions [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-invalid-state-transitions-forward`
 
@@ -22675,7 +22676,7 @@ show stats aggregate-session by-service-group tcp-invalid-state-transitions-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-invalid-state-transitions-reverse`
 
@@ -22705,7 +22706,7 @@ show stats aggregate-session by-service-group tcp-invalid-state-transitions-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-out-of-window`
 
@@ -22735,7 +22736,7 @@ show stats aggregate-session by-service-group tcp-out-of-window [service-group <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-out-of-window-forward`
 
@@ -22765,7 +22766,7 @@ show stats aggregate-session by-service-group tcp-out-of-window-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-out-of-window-reverse`
 
@@ -22795,7 +22796,7 @@ show stats aggregate-session by-service-group tcp-out-of-window-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets`
 
@@ -22824,7 +22825,7 @@ show stats aggregate-session by-service-group tcp-resets [service-group <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-received`
 
@@ -22853,7 +22854,7 @@ show stats aggregate-session by-service-group tcp-resets-received [service-group
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-received-forward`
 
@@ -22883,7 +22884,7 @@ show stats aggregate-session by-service-group tcp-resets-received-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-received-reverse`
 
@@ -22913,7 +22914,7 @@ show stats aggregate-session by-service-group tcp-resets-received-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-transmitted`
 
@@ -22942,7 +22943,7 @@ show stats aggregate-session by-service-group tcp-resets-transmitted [service-gr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-transmitted-forward`
 
@@ -22972,7 +22973,7 @@ show stats aggregate-session by-service-group tcp-resets-transmitted-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-resets-transmitted-reverse`
 
@@ -23002,7 +23003,7 @@ show stats aggregate-session by-service-group tcp-resets-transmitted-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-retransmissions`
 
@@ -23082,7 +23083,7 @@ show stats aggregate-session by-service-group tcp-retransmissions-received-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-retransmissions-received-reverse`
 
@@ -23112,7 +23113,7 @@ show stats aggregate-session by-service-group tcp-retransmissions-received-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-retransmissions-transmitted`
 
@@ -23167,7 +23168,7 @@ show stats aggregate-session by-service-group tcp-retransmissions-transmitted-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-group tcp-retransmissions-transmitted-reverse`
 
@@ -23197,7 +23198,7 @@ show stats aggregate-session by-service-group tcp-retransmissions-transmitted-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route`
 
@@ -23462,7 +23463,7 @@ show stats aggregate-session by-service-route bandwidth-received-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-other-protocol`
 
@@ -23518,7 +23519,7 @@ show stats aggregate-session by-service-route bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-other-protocol-reverse`
 
@@ -23548,7 +23549,7 @@ show stats aggregate-session by-service-route bandwidth-received-other-protocol-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-reverse`
 
@@ -23578,7 +23579,7 @@ show stats aggregate-session by-service-route bandwidth-received-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-tcp`
 
@@ -23633,7 +23634,7 @@ show stats aggregate-session by-service-route bandwidth-received-tcp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-tcp-reverse`
 
@@ -23663,7 +23664,7 @@ show stats aggregate-session by-service-route bandwidth-received-tcp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-udp`
 
@@ -23718,7 +23719,7 @@ show stats aggregate-session by-service-route bandwidth-received-udp-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-received-udp-reverse`
 
@@ -23748,7 +23749,7 @@ show stats aggregate-session by-service-route bandwidth-received-udp-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-tcp`
 
@@ -23828,7 +23829,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-other-protocol`
 
@@ -23884,7 +23885,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-other-protocol-reverse`
 
@@ -23914,7 +23915,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-other-protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-reverse`
 
@@ -23944,7 +23945,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-tcp`
 
@@ -23999,7 +24000,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-tcp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-tcp-reverse`
 
@@ -24029,7 +24030,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-tcp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-udp`
 
@@ -24084,7 +24085,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-udp-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-transmitted-udp-reverse`
 
@@ -24114,7 +24115,7 @@ show stats aggregate-session by-service-route bandwidth-transmitted-udp-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bandwidth-udp`
 
@@ -24168,7 +24169,7 @@ show stats aggregate-session by-service-route bytes [service-route <service-rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-forward`
 
@@ -24198,7 +24199,7 @@ show stats aggregate-session by-service-route bytes-dropped-forward [service-rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-other-protocol-forward`
 
@@ -24228,7 +24229,7 @@ show stats aggregate-session by-service-route bytes-dropped-other-protocol-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-other-protocol-reverse`
 
@@ -24258,7 +24259,7 @@ show stats aggregate-session by-service-route bytes-dropped-other-protocol-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-reverse`
 
@@ -24288,7 +24289,7 @@ show stats aggregate-session by-service-route bytes-dropped-reverse [service-rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-tcp-forward`
 
@@ -24318,7 +24319,7 @@ show stats aggregate-session by-service-route bytes-dropped-tcp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-tcp-reverse`
 
@@ -24348,7 +24349,7 @@ show stats aggregate-session by-service-route bytes-dropped-tcp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-udp-forward`
 
@@ -24378,7 +24379,7 @@ show stats aggregate-session by-service-route bytes-dropped-udp-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-dropped-udp-reverse`
 
@@ -24408,7 +24409,7 @@ show stats aggregate-session by-service-route bytes-dropped-udp-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-other-protocol`
 
@@ -24438,7 +24439,7 @@ show stats aggregate-session by-service-route bytes-other-protocol [service-rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received`
 
@@ -24467,7 +24468,7 @@ show stats aggregate-session by-service-route bytes-received [service-route <ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-forward`
 
@@ -24497,7 +24498,7 @@ show stats aggregate-session by-service-route bytes-received-forward [service-ro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-other-protocol`
 
@@ -24527,7 +24528,7 @@ show stats aggregate-session by-service-route bytes-received-other-protocol [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-other-protocol-forward`
 
@@ -24557,7 +24558,7 @@ show stats aggregate-session by-service-route bytes-received-other-protocol-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-other-protocol-reverse`
 
@@ -24587,7 +24588,7 @@ show stats aggregate-session by-service-route bytes-received-other-protocol-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-reverse`
 
@@ -24617,7 +24618,7 @@ show stats aggregate-session by-service-route bytes-received-reverse [service-ro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-tcp`
 
@@ -24646,7 +24647,7 @@ show stats aggregate-session by-service-route bytes-received-tcp [service-route 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-tcp-forward`
 
@@ -24676,7 +24677,7 @@ show stats aggregate-session by-service-route bytes-received-tcp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-tcp-reverse`
 
@@ -24706,7 +24707,7 @@ show stats aggregate-session by-service-route bytes-received-tcp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-udp`
 
@@ -24735,7 +24736,7 @@ show stats aggregate-session by-service-route bytes-received-udp [service-route 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-udp-forward`
 
@@ -24765,7 +24766,7 @@ show stats aggregate-session by-service-route bytes-received-udp-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-received-udp-reverse`
 
@@ -24795,7 +24796,7 @@ show stats aggregate-session by-service-route bytes-received-udp-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-tcp`
 
@@ -24824,7 +24825,7 @@ show stats aggregate-session by-service-route bytes-tcp [service-route <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted`
 
@@ -24853,7 +24854,7 @@ show stats aggregate-session by-service-route bytes-transmitted [service-route <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-forward`
 
@@ -24883,7 +24884,7 @@ show stats aggregate-session by-service-route bytes-transmitted-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-other-protocol`
 
@@ -24913,7 +24914,7 @@ show stats aggregate-session by-service-route bytes-transmitted-other-protocol [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-other-protocol-forward`
 
@@ -24943,7 +24944,7 @@ show stats aggregate-session by-service-route bytes-transmitted-other-protocol-f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-other-protocol-reverse`
 
@@ -24973,7 +24974,7 @@ show stats aggregate-session by-service-route bytes-transmitted-other-protocol-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-reverse`
 
@@ -25003,7 +25004,7 @@ show stats aggregate-session by-service-route bytes-transmitted-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-tcp`
 
@@ -25032,7 +25033,7 @@ show stats aggregate-session by-service-route bytes-transmitted-tcp [service-rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-tcp-forward`
 
@@ -25062,7 +25063,7 @@ show stats aggregate-session by-service-route bytes-transmitted-tcp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-tcp-reverse`
 
@@ -25092,7 +25093,7 @@ show stats aggregate-session by-service-route bytes-transmitted-tcp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-udp`
 
@@ -25121,7 +25122,7 @@ show stats aggregate-session by-service-route bytes-transmitted-udp [service-rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-udp-forward`
 
@@ -25151,7 +25152,7 @@ show stats aggregate-session by-service-route bytes-transmitted-udp-forward [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-transmitted-udp-reverse`
 
@@ -25181,7 +25182,7 @@ show stats aggregate-session by-service-route bytes-transmitted-udp-reverse [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route bytes-udp`
 
@@ -25210,7 +25211,7 @@ show stats aggregate-session by-service-route bytes-udp [service-route <service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets`
 
@@ -25265,7 +25266,7 @@ show stats aggregate-session by-service-route packets-dropped-forward [service-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-other-protocol-forward`
 
@@ -25295,7 +25296,7 @@ show stats aggregate-session by-service-route packets-dropped-other-protocol-for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-other-protocol-reverse`
 
@@ -25325,7 +25326,7 @@ show stats aggregate-session by-service-route packets-dropped-other-protocol-rev
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-reverse`
 
@@ -25355,7 +25356,7 @@ show stats aggregate-session by-service-route packets-dropped-reverse [service-r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-tcp-forward`
 
@@ -25385,7 +25386,7 @@ show stats aggregate-session by-service-route packets-dropped-tcp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-tcp-reverse`
 
@@ -25415,7 +25416,7 @@ show stats aggregate-session by-service-route packets-dropped-tcp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-udp-forward`
 
@@ -25445,7 +25446,7 @@ show stats aggregate-session by-service-route packets-dropped-udp-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-dropped-udp-reverse`
 
@@ -25475,7 +25476,7 @@ show stats aggregate-session by-service-route packets-dropped-udp-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-other-protocol`
 
@@ -25556,7 +25557,7 @@ show stats aggregate-session by-service-route packets-received-forward [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-other-protocol`
 
@@ -25612,7 +25613,7 @@ show stats aggregate-session by-service-route packets-received-other-protocol-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-other-protocol-reverse`
 
@@ -25642,7 +25643,7 @@ show stats aggregate-session by-service-route packets-received-other-protocol-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-reverse`
 
@@ -25672,7 +25673,7 @@ show stats aggregate-session by-service-route packets-received-reverse [service-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-tcp`
 
@@ -25727,7 +25728,7 @@ show stats aggregate-session by-service-route packets-received-tcp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-tcp-reverse`
 
@@ -25757,7 +25758,7 @@ show stats aggregate-session by-service-route packets-received-tcp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-udp`
 
@@ -25812,7 +25813,7 @@ show stats aggregate-session by-service-route packets-received-udp-forward [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-received-udp-reverse`
 
@@ -25842,7 +25843,7 @@ show stats aggregate-session by-service-route packets-received-udp-reverse [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-tcp`
 
@@ -25922,7 +25923,7 @@ show stats aggregate-session by-service-route packets-transmitted-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-other-protocol`
 
@@ -25978,7 +25979,7 @@ show stats aggregate-session by-service-route packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-other-protocol-reverse`
 
@@ -26008,7 +26009,7 @@ show stats aggregate-session by-service-route packets-transmitted-other-protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-reverse`
 
@@ -26038,7 +26039,7 @@ show stats aggregate-session by-service-route packets-transmitted-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-tcp`
 
@@ -26093,7 +26094,7 @@ show stats aggregate-session by-service-route packets-transmitted-tcp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-tcp-reverse`
 
@@ -26123,7 +26124,7 @@ show stats aggregate-session by-service-route packets-transmitted-tcp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-udp`
 
@@ -26178,7 +26179,7 @@ show stats aggregate-session by-service-route packets-transmitted-udp-forward [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-transmitted-udp-reverse`
 
@@ -26208,7 +26209,7 @@ show stats aggregate-session by-service-route packets-transmitted-udp-reverse [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route packets-udp`
 
@@ -26338,7 +26339,7 @@ show stats aggregate-session by-service-route tcp-bad-flag-combinations [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-bad-flag-combinations-forward`
 
@@ -26368,7 +26369,7 @@ show stats aggregate-session by-service-route tcp-bad-flag-combinations-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-bad-flag-combinations-reverse`
 
@@ -26398,7 +26399,7 @@ show stats aggregate-session by-service-route tcp-bad-flag-combinations-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-duplicate-acks`
 
@@ -26428,7 +26429,7 @@ show stats aggregate-session by-service-route tcp-duplicate-acks [service-route 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-duplicate-acks-forward`
 
@@ -26458,7 +26459,7 @@ show stats aggregate-session by-service-route tcp-duplicate-acks-forward [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-duplicate-acks-reverse`
 
@@ -26488,7 +26489,7 @@ show stats aggregate-session by-service-route tcp-duplicate-acks-reverse [servic
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-invalid-state-transitions`
 
@@ -26518,7 +26519,7 @@ show stats aggregate-session by-service-route tcp-invalid-state-transitions [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-invalid-state-transitions-forward`
 
@@ -26548,7 +26549,7 @@ show stats aggregate-session by-service-route tcp-invalid-state-transitions-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-invalid-state-transitions-reverse`
 
@@ -26578,7 +26579,7 @@ show stats aggregate-session by-service-route tcp-invalid-state-transitions-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-out-of-window`
 
@@ -26608,7 +26609,7 @@ show stats aggregate-session by-service-route tcp-out-of-window [service-route <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-out-of-window-forward`
 
@@ -26638,7 +26639,7 @@ show stats aggregate-session by-service-route tcp-out-of-window-forward [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-out-of-window-reverse`
 
@@ -26668,7 +26669,7 @@ show stats aggregate-session by-service-route tcp-out-of-window-reverse [service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets`
 
@@ -26697,7 +26698,7 @@ show stats aggregate-session by-service-route tcp-resets [service-route <service
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-received`
 
@@ -26726,7 +26727,7 @@ show stats aggregate-session by-service-route tcp-resets-received [service-route
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-received-forward`
 
@@ -26756,7 +26757,7 @@ show stats aggregate-session by-service-route tcp-resets-received-forward [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-received-reverse`
 
@@ -26786,7 +26787,7 @@ show stats aggregate-session by-service-route tcp-resets-received-reverse [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-transmitted`
 
@@ -26815,7 +26816,7 @@ show stats aggregate-session by-service-route tcp-resets-transmitted [service-ro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-transmitted-forward`
 
@@ -26845,7 +26846,7 @@ show stats aggregate-session by-service-route tcp-resets-transmitted-forward [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-resets-transmitted-reverse`
 
@@ -26875,7 +26876,7 @@ show stats aggregate-session by-service-route tcp-resets-transmitted-reverse [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-retransmissions`
 
@@ -26955,7 +26956,7 @@ show stats aggregate-session by-service-route tcp-retransmissions-received-forwa
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-retransmissions-received-reverse`
 
@@ -26985,7 +26986,7 @@ show stats aggregate-session by-service-route tcp-retransmissions-received-rever
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-retransmissions-transmitted`
 
@@ -27040,7 +27041,7 @@ show stats aggregate-session by-service-route tcp-retransmissions-transmitted-fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-service-route tcp-retransmissions-transmitted-reverse`
 
@@ -27070,7 +27071,7 @@ show stats aggregate-session by-service-route tcp-retransmissions-transmitted-re
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant`
 
@@ -27335,7 +27336,7 @@ show stats aggregate-session by-tenant bandwidth-received-forward [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-other-protocol`
 
@@ -27391,7 +27392,7 @@ show stats aggregate-session by-tenant bandwidth-received-other-protocol-forward
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-other-protocol-reverse`
 
@@ -27421,7 +27422,7 @@ show stats aggregate-session by-tenant bandwidth-received-other-protocol-reverse
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-reverse`
 
@@ -27451,7 +27452,7 @@ show stats aggregate-session by-tenant bandwidth-received-reverse [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-tcp`
 
@@ -27506,7 +27507,7 @@ show stats aggregate-session by-tenant bandwidth-received-tcp-forward [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-tcp-reverse`
 
@@ -27536,7 +27537,7 @@ show stats aggregate-session by-tenant bandwidth-received-tcp-reverse [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-udp`
 
@@ -27591,7 +27592,7 @@ show stats aggregate-session by-tenant bandwidth-received-udp-forward [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-received-udp-reverse`
 
@@ -27621,7 +27622,7 @@ show stats aggregate-session by-tenant bandwidth-received-udp-reverse [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-tcp`
 
@@ -27701,7 +27702,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-forward [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-other-protocol`
 
@@ -27757,7 +27758,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-other-protocol-forw
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-other-protocol-reverse`
 
@@ -27787,7 +27788,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-other-protocol-reve
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-reverse`
 
@@ -27817,7 +27818,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-reverse [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-tcp`
 
@@ -27872,7 +27873,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-tcp-forward [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-tcp-reverse`
 
@@ -27902,7 +27903,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-tcp-reverse [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-udp`
 
@@ -27957,7 +27958,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-udp-forward [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-transmitted-udp-reverse`
 
@@ -27987,7 +27988,7 @@ show stats aggregate-session by-tenant bandwidth-transmitted-udp-reverse [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bandwidth-udp`
 
@@ -28041,7 +28042,7 @@ show stats aggregate-session by-tenant bytes [tenant <tenant>] [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-forward`
 
@@ -28071,7 +28072,7 @@ show stats aggregate-session by-tenant bytes-dropped-forward [tenant <tenant>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-other-protocol-forward`
 
@@ -28101,7 +28102,7 @@ show stats aggregate-session by-tenant bytes-dropped-other-protocol-forward [ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-other-protocol-reverse`
 
@@ -28131,7 +28132,7 @@ show stats aggregate-session by-tenant bytes-dropped-other-protocol-reverse [ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-reverse`
 
@@ -28161,7 +28162,7 @@ show stats aggregate-session by-tenant bytes-dropped-reverse [tenant <tenant>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-tcp-forward`
 
@@ -28191,7 +28192,7 @@ show stats aggregate-session by-tenant bytes-dropped-tcp-forward [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-tcp-reverse`
 
@@ -28221,7 +28222,7 @@ show stats aggregate-session by-tenant bytes-dropped-tcp-reverse [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-udp-forward`
 
@@ -28251,7 +28252,7 @@ show stats aggregate-session by-tenant bytes-dropped-udp-forward [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-dropped-udp-reverse`
 
@@ -28281,7 +28282,7 @@ show stats aggregate-session by-tenant bytes-dropped-udp-reverse [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-other-protocol`
 
@@ -28311,7 +28312,7 @@ show stats aggregate-session by-tenant bytes-other-protocol [tenant <tenant>] [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received`
 
@@ -28340,7 +28341,7 @@ show stats aggregate-session by-tenant bytes-received [tenant <tenant>] [since <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-forward`
 
@@ -28370,7 +28371,7 @@ show stats aggregate-session by-tenant bytes-received-forward [tenant <tenant>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-other-protocol`
 
@@ -28400,7 +28401,7 @@ show stats aggregate-session by-tenant bytes-received-other-protocol [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-other-protocol-forward`
 
@@ -28430,7 +28431,7 @@ show stats aggregate-session by-tenant bytes-received-other-protocol-forward [te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-other-protocol-reverse`
 
@@ -28460,7 +28461,7 @@ show stats aggregate-session by-tenant bytes-received-other-protocol-reverse [te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-reverse`
 
@@ -28490,7 +28491,7 @@ show stats aggregate-session by-tenant bytes-received-reverse [tenant <tenant>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-tcp`
 
@@ -28519,7 +28520,7 @@ show stats aggregate-session by-tenant bytes-received-tcp [tenant <tenant>] [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-tcp-forward`
 
@@ -28549,7 +28550,7 @@ show stats aggregate-session by-tenant bytes-received-tcp-forward [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-tcp-reverse`
 
@@ -28579,7 +28580,7 @@ show stats aggregate-session by-tenant bytes-received-tcp-reverse [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-udp`
 
@@ -28608,7 +28609,7 @@ show stats aggregate-session by-tenant bytes-received-udp [tenant <tenant>] [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-udp-forward`
 
@@ -28638,7 +28639,7 @@ show stats aggregate-session by-tenant bytes-received-udp-forward [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-received-udp-reverse`
 
@@ -28668,7 +28669,7 @@ show stats aggregate-session by-tenant bytes-received-udp-reverse [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-tcp`
 
@@ -28697,7 +28698,7 @@ show stats aggregate-session by-tenant bytes-tcp [tenant <tenant>] [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted`
 
@@ -28726,7 +28727,7 @@ show stats aggregate-session by-tenant bytes-transmitted [tenant <tenant>] [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-forward`
 
@@ -28756,7 +28757,7 @@ show stats aggregate-session by-tenant bytes-transmitted-forward [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-other-protocol`
 
@@ -28786,7 +28787,7 @@ show stats aggregate-session by-tenant bytes-transmitted-other-protocol [tenant 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-other-protocol-forward`
 
@@ -28816,7 +28817,7 @@ show stats aggregate-session by-tenant bytes-transmitted-other-protocol-forward 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-other-protocol-reverse`
 
@@ -28846,7 +28847,7 @@ show stats aggregate-session by-tenant bytes-transmitted-other-protocol-reverse 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-reverse`
 
@@ -28876,7 +28877,7 @@ show stats aggregate-session by-tenant bytes-transmitted-reverse [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-tcp`
 
@@ -28905,7 +28906,7 @@ show stats aggregate-session by-tenant bytes-transmitted-tcp [tenant <tenant>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-tcp-forward`
 
@@ -28935,7 +28936,7 @@ show stats aggregate-session by-tenant bytes-transmitted-tcp-forward [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-tcp-reverse`
 
@@ -28965,7 +28966,7 @@ show stats aggregate-session by-tenant bytes-transmitted-tcp-reverse [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-udp`
 
@@ -28994,7 +28995,7 @@ show stats aggregate-session by-tenant bytes-transmitted-udp [tenant <tenant>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-udp-forward`
 
@@ -29024,7 +29025,7 @@ show stats aggregate-session by-tenant bytes-transmitted-udp-forward [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-transmitted-udp-reverse`
 
@@ -29054,7 +29055,7 @@ show stats aggregate-session by-tenant bytes-transmitted-udp-reverse [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant bytes-udp`
 
@@ -29083,7 +29084,7 @@ show stats aggregate-session by-tenant bytes-udp [tenant <tenant>] [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets`
 
@@ -29138,7 +29139,7 @@ show stats aggregate-session by-tenant packets-dropped-forward [tenant <tenant>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-other-protocol-forward`
 
@@ -29168,7 +29169,7 @@ show stats aggregate-session by-tenant packets-dropped-other-protocol-forward [t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-other-protocol-reverse`
 
@@ -29198,7 +29199,7 @@ show stats aggregate-session by-tenant packets-dropped-other-protocol-reverse [t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-reverse`
 
@@ -29228,7 +29229,7 @@ show stats aggregate-session by-tenant packets-dropped-reverse [tenant <tenant>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-tcp-forward`
 
@@ -29258,7 +29259,7 @@ show stats aggregate-session by-tenant packets-dropped-tcp-forward [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-tcp-reverse`
 
@@ -29288,7 +29289,7 @@ show stats aggregate-session by-tenant packets-dropped-tcp-reverse [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-udp-forward`
 
@@ -29318,7 +29319,7 @@ show stats aggregate-session by-tenant packets-dropped-udp-forward [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-dropped-udp-reverse`
 
@@ -29348,7 +29349,7 @@ show stats aggregate-session by-tenant packets-dropped-udp-reverse [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-other-protocol`
 
@@ -29429,7 +29430,7 @@ show stats aggregate-session by-tenant packets-received-forward [tenant <tenant>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-other-protocol`
 
@@ -29485,7 +29486,7 @@ show stats aggregate-session by-tenant packets-received-other-protocol-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-other-protocol-reverse`
 
@@ -29515,7 +29516,7 @@ show stats aggregate-session by-tenant packets-received-other-protocol-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-reverse`
 
@@ -29545,7 +29546,7 @@ show stats aggregate-session by-tenant packets-received-reverse [tenant <tenant>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-tcp`
 
@@ -29600,7 +29601,7 @@ show stats aggregate-session by-tenant packets-received-tcp-forward [tenant <ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-tcp-reverse`
 
@@ -29630,7 +29631,7 @@ show stats aggregate-session by-tenant packets-received-tcp-reverse [tenant <ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-udp`
 
@@ -29685,7 +29686,7 @@ show stats aggregate-session by-tenant packets-received-udp-forward [tenant <ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-received-udp-reverse`
 
@@ -29715,7 +29716,7 @@ show stats aggregate-session by-tenant packets-received-udp-reverse [tenant <ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-tcp`
 
@@ -29795,7 +29796,7 @@ show stats aggregate-session by-tenant packets-transmitted-forward [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-other-protocol`
 
@@ -29851,7 +29852,7 @@ show stats aggregate-session by-tenant packets-transmitted-other-protocol-forwar
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-other-protocol-reverse`
 
@@ -29881,7 +29882,7 @@ show stats aggregate-session by-tenant packets-transmitted-other-protocol-revers
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-reverse`
 
@@ -29911,7 +29912,7 @@ show stats aggregate-session by-tenant packets-transmitted-reverse [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-tcp`
 
@@ -29966,7 +29967,7 @@ show stats aggregate-session by-tenant packets-transmitted-tcp-forward [tenant <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-tcp-reverse`
 
@@ -29996,7 +29997,7 @@ show stats aggregate-session by-tenant packets-transmitted-tcp-reverse [tenant <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-udp`
 
@@ -30051,7 +30052,7 @@ show stats aggregate-session by-tenant packets-transmitted-udp-forward [tenant <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-transmitted-udp-reverse`
 
@@ -30081,7 +30082,7 @@ show stats aggregate-session by-tenant packets-transmitted-udp-reverse [tenant <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant packets-udp`
 
@@ -30211,7 +30212,7 @@ show stats aggregate-session by-tenant tcp-bad-flag-combinations [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-bad-flag-combinations-forward`
 
@@ -30241,7 +30242,7 @@ show stats aggregate-session by-tenant tcp-bad-flag-combinations-forward [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-bad-flag-combinations-reverse`
 
@@ -30271,7 +30272,7 @@ show stats aggregate-session by-tenant tcp-bad-flag-combinations-reverse [tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-duplicate-acks`
 
@@ -30301,7 +30302,7 @@ show stats aggregate-session by-tenant tcp-duplicate-acks [tenant <tenant>] [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-duplicate-acks-forward`
 
@@ -30331,7 +30332,7 @@ show stats aggregate-session by-tenant tcp-duplicate-acks-forward [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-duplicate-acks-reverse`
 
@@ -30361,7 +30362,7 @@ show stats aggregate-session by-tenant tcp-duplicate-acks-reverse [tenant <tenan
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-invalid-state-transitions`
 
@@ -30391,7 +30392,7 @@ show stats aggregate-session by-tenant tcp-invalid-state-transitions [tenant <te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-invalid-state-transitions-forward`
 
@@ -30421,7 +30422,7 @@ show stats aggregate-session by-tenant tcp-invalid-state-transitions-forward [te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-invalid-state-transitions-reverse`
 
@@ -30451,7 +30452,7 @@ show stats aggregate-session by-tenant tcp-invalid-state-transitions-reverse [te
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-out-of-window`
 
@@ -30481,7 +30482,7 @@ show stats aggregate-session by-tenant tcp-out-of-window [tenant <tenant>] [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-out-of-window-forward`
 
@@ -30511,7 +30512,7 @@ show stats aggregate-session by-tenant tcp-out-of-window-forward [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-out-of-window-reverse`
 
@@ -30541,7 +30542,7 @@ show stats aggregate-session by-tenant tcp-out-of-window-reverse [tenant <tenant
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets`
 
@@ -30570,7 +30571,7 @@ show stats aggregate-session by-tenant tcp-resets [tenant <tenant>] [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-received`
 
@@ -30599,7 +30600,7 @@ show stats aggregate-session by-tenant tcp-resets-received [tenant <tenant>] [si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-received-forward`
 
@@ -30629,7 +30630,7 @@ show stats aggregate-session by-tenant tcp-resets-received-forward [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-received-reverse`
 
@@ -30659,7 +30660,7 @@ show stats aggregate-session by-tenant tcp-resets-received-reverse [tenant <tena
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-transmitted`
 
@@ -30688,7 +30689,7 @@ show stats aggregate-session by-tenant tcp-resets-transmitted [tenant <tenant>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-transmitted-forward`
 
@@ -30718,7 +30719,7 @@ show stats aggregate-session by-tenant tcp-resets-transmitted-forward [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-resets-transmitted-reverse`
 
@@ -30748,7 +30749,7 @@ show stats aggregate-session by-tenant tcp-resets-transmitted-reverse [tenant <t
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-retransmissions`
 
@@ -30828,7 +30829,7 @@ show stats aggregate-session by-tenant tcp-retransmissions-received-forward [ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-retransmissions-received-reverse`
 
@@ -30858,7 +30859,7 @@ show stats aggregate-session by-tenant tcp-retransmissions-received-reverse [ten
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-retransmissions-transmitted`
 
@@ -30913,7 +30914,7 @@ show stats aggregate-session by-tenant tcp-retransmissions-transmitted-forward [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats aggregate-session by-tenant tcp-retransmissions-transmitted-reverse`
 
@@ -30943,7 +30944,7 @@ show stats aggregate-session by-tenant tcp-retransmissions-transmitted-reverse [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id`
 
@@ -31100,7 +31101,7 @@ show stats app-id application-director cache hit [since <since>] [force] [router
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id application-director cache miss`
 
@@ -31141,7 +31142,7 @@ show stats app-id application-director cache miss [since <since>] [force] [route
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id application-director cache size`
 
@@ -31182,7 +31183,7 @@ show stats app-id application-director cache size [since <since>] [force] [route
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id application-director lookup`
 
@@ -31244,7 +31245,7 @@ show stats app-id application-director lookup failure [since <since>] [force] [r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id application-director lookup miss`
 
@@ -31273,7 +31274,7 @@ show stats app-id application-director lookup miss [since <since>] [force] [rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id application-director lookup success`
 
@@ -31302,7 +31303,7 @@ show stats app-id application-director lookup success [since <since>] [force] [r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications`
 
@@ -31500,7 +31501,7 @@ show stats app-id applications acknowledgement-round-trip forward count [netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip forward max`
 
@@ -31541,7 +31542,7 @@ show stats app-id applications acknowledgement-round-trip forward max [netintf <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip forward min`
 
@@ -31582,7 +31583,7 @@ show stats app-id applications acknowledgement-round-trip forward min [netintf <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip forward total`
 
@@ -31623,7 +31624,7 @@ show stats app-id applications acknowledgement-round-trip forward total [netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip reverse`
 
@@ -31710,7 +31711,7 @@ show stats app-id applications acknowledgement-round-trip reverse count [netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip reverse max`
 
@@ -31751,7 +31752,7 @@ show stats app-id applications acknowledgement-round-trip reverse max [netintf <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip reverse min`
 
@@ -31792,7 +31793,7 @@ show stats app-id applications acknowledgement-round-trip reverse min [netintf <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications acknowledgement-round-trip reverse total`
 
@@ -31833,7 +31834,7 @@ show stats app-id applications acknowledgement-round-trip reverse total [netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications bytes-received-reverse`
 
@@ -31873,7 +31874,7 @@ show stats app-id applications bytes-received-reverse [netintf <netintf>] [appli
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications bytes-transmitted-forward`
 
@@ -31913,7 +31914,7 @@ show stats app-id applications bytes-transmitted-forward [netintf <netintf>] [ap
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications capacity-limits`
 
@@ -31986,7 +31987,7 @@ show stats app-id applications capacity-limits quad-zero-client-used [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications capacity-limits untracked`
 
@@ -32021,7 +32022,7 @@ show stats app-id applications capacity-limits untracked [since <since>] [force]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications classify-source`
 
@@ -32098,7 +32099,7 @@ show stats app-id applications classify-source domain-name [application-name <ap
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications classify-source ip-address`
 
@@ -32134,7 +32135,7 @@ show stats app-id applications classify-source ip-address [application-name <app
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications classify-source transport`
 
@@ -32170,7 +32171,7 @@ show stats app-id applications classify-source transport [application-name <appl
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications classify-source url`
 
@@ -32206,7 +32207,7 @@ show stats app-id applications classify-source url [application-name <applicatio
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration`
 
@@ -32331,7 +32332,7 @@ show stats app-id applications expiration next-hop creation-timestamp [netintf <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration next-hop timer-cleared`
 
@@ -32371,7 +32372,7 @@ show stats app-id applications expiration next-hop timer-cleared [netintf <netin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration next-hop timer-cleared-timestamp`
 
@@ -32411,7 +32412,7 @@ show stats app-id applications expiration next-hop timer-cleared-timestamp [neti
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration next-hop timer-set`
 
@@ -32451,7 +32452,7 @@ show stats app-id applications expiration next-hop timer-set [netintf <netintf>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration next-hop timer-set-timestamp`
 
@@ -32491,7 +32492,7 @@ show stats app-id applications expiration next-hop timer-set-timestamp [netintf 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration timer-cleared`
 
@@ -32526,7 +32527,7 @@ show stats app-id applications expiration timer-cleared [since <since>] [force] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications expiration timer-set`
 
@@ -32561,7 +32562,7 @@ show stats app-id applications expiration timer-set [since <since>] [force] [rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications next-hops-added`
 
@@ -32663,7 +32664,7 @@ show stats app-id applications packets-received-reverse [netintf <netintf>] [app
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications packets-transmitted-forward`
 
@@ -32703,7 +32704,7 @@ show stats app-id applications packets-transmitted-forward [netintf <netintf>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications reclassified-from`
 
@@ -32739,7 +32740,7 @@ show stats app-id applications reclassified-from [application-name <application-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications reclassified-to`
 
@@ -32775,7 +32776,7 @@ show stats app-id applications reclassified-to [application-name <application-na
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions`
 
@@ -32859,7 +32860,7 @@ show stats app-id applications sessions active [netintf <netintf>] [application 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions close-before-establishment`
 
@@ -32900,7 +32901,7 @@ show stats app-id applications sessions close-before-establishment [netintf <net
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions failed`
 
@@ -32938,7 +32939,7 @@ show stats app-id applications sessions failed [netintf <netintf>] [application 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions length`
 
@@ -33025,7 +33026,7 @@ show stats app-id applications sessions length count [netintf <netintf>] [protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions length max`
 
@@ -33066,7 +33067,7 @@ show stats app-id applications sessions length max [netintf <netintf>] [protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions length min`
 
@@ -33107,7 +33108,7 @@ show stats app-id applications sessions length min [netintf <netintf>] [protocol
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions length total`
 
@@ -33148,7 +33149,7 @@ show stats app-id applications sessions length total [netintf <netintf>] [protoc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications sessions success`
 
@@ -33188,7 +33189,7 @@ show stats app-id applications sessions success [netintf <netintf>] [application
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-bad-flag-combinations-forward`
 
@@ -33228,7 +33229,7 @@ show stats app-id applications tcp-bad-flag-combinations-forward [netintf <netin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-bad-flag-combinations-reverse`
 
@@ -33268,7 +33269,7 @@ show stats app-id applications tcp-bad-flag-combinations-reverse [netintf <netin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-duplicate-acks-forward`
 
@@ -33308,7 +33309,7 @@ show stats app-id applications tcp-duplicate-acks-forward [netintf <netintf>] [a
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-duplicate-acks-reverse`
 
@@ -33348,7 +33349,7 @@ show stats app-id applications tcp-duplicate-acks-reverse [netintf <netintf>] [a
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-invalid-state-transitions-forward`
 
@@ -33388,7 +33389,7 @@ show stats app-id applications tcp-invalid-state-transitions-forward [netintf <n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-invalid-state-transitions-reverse`
 
@@ -33428,7 +33429,7 @@ show stats app-id applications tcp-invalid-state-transitions-reverse [netintf <n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-out-of-window-forward`
 
@@ -33468,7 +33469,7 @@ show stats app-id applications tcp-out-of-window-forward [netintf <netintf>] [ap
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-out-of-window-reverse`
 
@@ -33508,7 +33509,7 @@ show stats app-id applications tcp-out-of-window-reverse [netintf <netintf>] [ap
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-resets-received-forward`
 
@@ -33548,7 +33549,7 @@ show stats app-id applications tcp-resets-received-forward [netintf <netintf>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-resets-received-reverse`
 
@@ -33588,7 +33589,7 @@ show stats app-id applications tcp-resets-received-reverse [netintf <netintf>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-resets-transmitted-forward`
 
@@ -33628,7 +33629,7 @@ show stats app-id applications tcp-resets-transmitted-forward [netintf <netintf>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-resets-transmitted-reverse`
 
@@ -33668,7 +33669,7 @@ show stats app-id applications tcp-resets-transmitted-reverse [netintf <netintf>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-retransmission-packets-received-forward`
 
@@ -33708,7 +33709,7 @@ show stats app-id applications tcp-retransmission-packets-received-forward [neti
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-retransmission-packets-received-reverse`
 
@@ -33748,7 +33749,7 @@ show stats app-id applications tcp-retransmission-packets-received-reverse [neti
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-retransmission-packets-transmitted-forward`
 
@@ -33788,7 +33789,7 @@ show stats app-id applications tcp-retransmission-packets-transmitted-forward [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tcp-retransmission-packets-transmitted-reverse`
 
@@ -33828,7 +33829,7 @@ show stats app-id applications tcp-retransmission-packets-transmitted-reverse [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications time-to-first-data-packet`
 
@@ -33915,7 +33916,7 @@ show stats app-id applications time-to-first-data-packet count [netintf <netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications time-to-first-data-packet max`
 
@@ -33956,7 +33957,7 @@ show stats app-id applications time-to-first-data-packet max [netintf <netintf>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications time-to-first-data-packet min`
 
@@ -33997,7 +33998,7 @@ show stats app-id applications time-to-first-data-packet min [netintf <netintf>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications time-to-first-data-packet total`
 
@@ -34038,7 +34039,7 @@ show stats app-id applications time-to-first-data-packet total [netintf <netintf
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id applications tracked-next-hops`
 
@@ -34426,7 +34427,7 @@ show stats app-id subcategory-lookup hit [service <service>] [since <since>] [fo
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id subcategory-lookup miss`
 
@@ -34456,7 +34457,7 @@ show stats app-id subcategory-lookup miss [service <service>] [since <since>] [f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id subcategory-lookup service-not-applicable`
 
@@ -34485,7 +34486,7 @@ show stats app-id subcategory-lookup service-not-applicable [since <since>] [for
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id summary-tracking`
 
@@ -34578,7 +34579,7 @@ show stats app-id summary-tracking stale-contributor detected [since <since>] [f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id summary-tracking stale-contributor stack-generated`
 
@@ -34607,7 +34608,7 @@ show stats app-id summary-tracking stale-contributor stack-generated [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id summary-tracking stale-contributor stack-skipped`
 
@@ -34636,7 +34637,7 @@ show stats app-id summary-tracking stale-contributor stack-skipped [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id url-lookup`
 
@@ -34699,7 +34700,7 @@ show stats app-id url-lookup hit [service <service>] [since <since>] [force] [ro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id url-lookup miss`
 
@@ -34729,7 +34730,7 @@ show stats app-id url-lookup miss [service <service>] [since <since>] [force] [r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats app-id url-lookup service-not-applicable`
 
@@ -34758,7 +34759,7 @@ show stats app-id url-lookup service-not-applicable [since <since>] [force] [rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director`
 
@@ -34886,7 +34887,7 @@ show stats application-director classify-session cache request [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session cache success`
 
@@ -34915,7 +34916,7 @@ show stats application-director classify-session cache success [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session classified`
 
@@ -34978,7 +34979,7 @@ show stats application-director classify-session classified domain [since <since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session classified ip`
 
@@ -35007,7 +35008,7 @@ show stats application-director classify-session classified ip [since <since>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session classified transport`
 
@@ -35036,7 +35037,7 @@ show stats application-director classify-session classified transport [since <si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session classified url`
 
@@ -35065,7 +35066,7 @@ show stats application-director classify-session classified url [since <since>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session unclassified`
 
@@ -35128,7 +35129,7 @@ show stats application-director classify-session unclassified domain [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session unclassified ip`
 
@@ -35157,7 +35158,7 @@ show stats application-director classify-session unclassified ip [since <since>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session unclassified transport`
 
@@ -35186,7 +35187,7 @@ show stats application-director classify-session unclassified transport [since <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session unclassified url`
 
@@ -35215,7 +35216,7 @@ show stats application-director classify-session unclassified url [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session websense`
 
@@ -35278,7 +35279,7 @@ show stats application-director classify-session websense request [status <statu
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session websense response-time`
 
@@ -35308,7 +35309,7 @@ show stats application-director classify-session websense response-time [duratio
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director classify-session websense success`
 
@@ -35337,7 +35338,7 @@ show stats application-director classify-session websense success [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director requests`
 
@@ -35368,7 +35369,7 @@ show stats application-director requests [endpoint <endpoint>] [status <status>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-director throughput`
 
@@ -35622,7 +35623,7 @@ show stats application-policy-hit-count allowed [tenant <tenant>] [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-policy-hit-count deleted`
 
@@ -35653,7 +35654,7 @@ show stats application-policy-hit-count deleted [tenant <tenant>] [service <serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-policy-hit-count deny`
 
@@ -35719,7 +35720,7 @@ show stats application-policy-hit-count deny local-service [tenant <tenant>] [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-policy-hit-count deny policy-table`
 
@@ -35750,7 +35751,7 @@ show stats application-policy-hit-count deny policy-table [tenant <tenant>] [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-policy-hit-count deny url-filtering`
 
@@ -35781,7 +35782,7 @@ show stats application-policy-hit-count deny url-filtering [tenant <tenant>] [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats application-policy-hit-count failed`
 
@@ -35812,7 +35813,7 @@ show stats application-policy-hit-count failed [tenant <tenant>] [service <servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats arp`
 
@@ -37235,7 +37236,7 @@ show stats audit events produced [collector <collector>] [type <type>] [subtype 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats automated-provisioner`
 
@@ -37852,7 +37853,7 @@ show stats bfd by-peer-node-id cert received miss [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id cert received success`
 
@@ -37890,7 +37891,7 @@ show stats bfd by-peer-node-id cert received success [peer-name <peer-name>] [pe
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id cert sent`
 
@@ -37968,7 +37969,7 @@ show stats bfd by-peer-node-id cert sent success [peer-name <peer-name>] [peer-n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id dh-public-key`
 
@@ -38088,7 +38089,7 @@ show stats bfd by-peer-node-id dh-public-key received miss [peer-name <peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id dh-public-key received success`
 
@@ -38126,7 +38127,7 @@ show stats bfd by-peer-node-id dh-public-key received success [peer-name <peer-n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id dh-public-key sent`
 
@@ -38204,7 +38205,7 @@ show stats bfd by-peer-node-id dh-public-key sent success [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id metadata-key`
 
@@ -38324,7 +38325,7 @@ show stats bfd by-peer-node-id metadata-key received miss [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id metadata-key received success`
 
@@ -38362,7 +38363,7 @@ show stats bfd by-peer-node-id metadata-key received success [peer-name <peer-na
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id metadata-key sent`
 
@@ -38440,7 +38441,7 @@ show stats bfd by-peer-node-id metadata-key sent success [peer-name <peer-name>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id ml-kem-key`
 
@@ -38560,7 +38561,7 @@ show stats bfd by-peer-node-id ml-kem-key received miss [peer-name <peer-name>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id ml-kem-key received success`
 
@@ -38598,7 +38599,7 @@ show stats bfd by-peer-node-id ml-kem-key received success [peer-name <peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id ml-kem-key sent`
 
@@ -38676,7 +38677,7 @@ show stats bfd by-peer-node-id ml-kem-key sent success [peer-name <peer-name>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id salt`
 
@@ -38796,7 +38797,7 @@ show stats bfd by-peer-node-id salt received miss [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id salt received success`
 
@@ -38834,7 +38835,7 @@ show stats bfd by-peer-node-id salt received success [peer-name <peer-name>] [pe
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-node-id salt sent`
 
@@ -38912,7 +38913,7 @@ show stats bfd by-peer-node-id salt sent success [peer-name <peer-name>] [peer-n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path`
 
@@ -39097,7 +39098,7 @@ show stats bfd by-peer-path async received miss [peer-name <peer-name>] [peer-ho
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path async received success`
 
@@ -39137,7 +39138,7 @@ show stats bfd by-peer-path async received success [peer-name <peer-name>] [peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path async sent`
 
@@ -39221,7 +39222,7 @@ show stats bfd by-peer-path async sent arp-failure [peer-name <peer-name>] [peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path async sent buffer-allocation-failure`
 
@@ -39261,7 +39262,7 @@ show stats bfd by-peer-path async sent buffer-allocation-failure [peer-name <pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path async sent success`
 
@@ -39301,7 +39302,7 @@ show stats bfd by-peer-path async sent success [peer-name <peer-name>] [peer-hos
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path average-latency`
 
@@ -39462,7 +39463,7 @@ show stats bfd by-peer-path cert received success [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path cert sent`
 
@@ -39546,7 +39547,7 @@ show stats bfd by-peer-path cert sent arp-failure [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path cert sent buffer-allocation-failure`
 
@@ -39586,7 +39587,7 @@ show stats bfd by-peer-path cert sent buffer-allocation-failure [peer-name <peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path cert sent success`
 
@@ -39626,7 +39627,7 @@ show stats bfd by-peer-path cert sent success [peer-name <peer-name>] [peer-host
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dh-public-key`
 
@@ -39751,7 +39752,7 @@ show stats bfd by-peer-path dh-public-key received success [peer-name <peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dh-public-key sent`
 
@@ -39835,7 +39836,7 @@ show stats bfd by-peer-path dh-public-key sent arp-failure [peer-name <peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dh-public-key sent buffer-allocation-failure`
 
@@ -39875,7 +39876,7 @@ show stats bfd by-peer-path dh-public-key sent buffer-allocation-failure [peer-n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dh-public-key sent success`
 
@@ -39915,7 +39916,7 @@ show stats bfd by-peer-path dh-public-key sent success [peer-name <peer-name>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dynamic-damping`
 
@@ -39998,7 +39999,7 @@ show stats bfd by-peer-path dynamic-damping current-hold-down-time [peer-name <p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path dynamic-damping hold-down-link-flaps`
 
@@ -40038,7 +40039,7 @@ show stats bfd by-peer-path dynamic-damping hold-down-link-flaps [peer-name <pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path echo`
 
@@ -40121,7 +40122,7 @@ show stats bfd by-peer-path echo received [peer-name <peer-name>] [peer-host <pe
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path echo sent`
 
@@ -40205,7 +40206,7 @@ show stats bfd by-peer-path echo sent arp-failure [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path echo sent buffer-allocation-failure`
 
@@ -40245,7 +40246,7 @@ show stats bfd by-peer-path echo sent buffer-allocation-failure [peer-name <peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path echo sent success`
 
@@ -40285,7 +40286,7 @@ show stats bfd by-peer-path echo sent success [peer-name <peer-name>] [peer-host
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path jitter`
 
@@ -40442,7 +40443,7 @@ show stats bfd by-peer-path link-down local-oper-down [peer-name <peer-name>] [p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path link-down remote-admin-down`
 
@@ -40482,7 +40483,7 @@ show stats bfd by-peer-path link-down remote-admin-down [peer-name <peer-name>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path link-down remote-down`
 
@@ -40522,7 +40523,7 @@ show stats bfd by-peer-path link-down remote-down [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path link-down timer-expiry`
 
@@ -40562,7 +40563,7 @@ show stats bfd by-peer-path link-down timer-expiry [peer-name <peer-name>] [peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path link-up`
 
@@ -40602,7 +40603,7 @@ show stats bfd by-peer-path link-up [peer-name <peer-name>] [peer-host <peer-hos
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path local-source-nat-change`
 
@@ -40642,7 +40643,7 @@ show stats bfd by-peer-path local-source-nat-change [peer-name <peer-name>] [pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path local-source-nat-reset`
 
@@ -40682,7 +40683,7 @@ show stats bfd by-peer-path local-source-nat-reset [peer-name <peer-name>] [peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path loss`
 
@@ -40843,7 +40844,7 @@ show stats bfd by-peer-path metadata-key received success [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path metadata-key sent`
 
@@ -40927,7 +40928,7 @@ show stats bfd by-peer-path metadata-key sent arp-failure [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path metadata-key sent buffer-allocation-failure`
 
@@ -40967,7 +40968,7 @@ show stats bfd by-peer-path metadata-key sent buffer-allocation-failure [peer-na
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path metadata-key sent success`
 
@@ -41007,7 +41008,7 @@ show stats bfd by-peer-path metadata-key sent success [peer-name <peer-name>] [p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path ml-kem-key`
 
@@ -41132,7 +41133,7 @@ show stats bfd by-peer-path ml-kem-key received success [peer-name <peer-name>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path ml-kem-key sent`
 
@@ -41216,7 +41217,7 @@ show stats bfd by-peer-path ml-kem-key sent arp-failure [peer-name <peer-name>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path ml-kem-key sent buffer-allocation-failure`
 
@@ -41256,7 +41257,7 @@ show stats bfd by-peer-path ml-kem-key sent buffer-allocation-failure [peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path ml-kem-key sent success`
 
@@ -41296,7 +41297,7 @@ show stats bfd by-peer-path ml-kem-key sent success [peer-name <peer-name>] [pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path mos`
 
@@ -41415,7 +41416,7 @@ show stats bfd by-peer-path neighbor failover [peer-name <peer-name>] [peer-host
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path neighbor source-nat-change`
 
@@ -41455,7 +41456,7 @@ show stats bfd by-peer-path neighbor source-nat-change [peer-name <peer-name>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path salt`
 
@@ -41580,7 +41581,7 @@ show stats bfd by-peer-path salt received success [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path salt sent`
 
@@ -41664,7 +41665,7 @@ show stats bfd by-peer-path salt sent arp-failure [peer-name <peer-name>] [peer-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path salt sent buffer-allocation-failure`
 
@@ -41704,7 +41705,7 @@ show stats bfd by-peer-path salt sent buffer-allocation-failure [peer-name <peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd by-peer-path salt sent success`
 
@@ -41744,7 +41745,7 @@ show stats bfd by-peer-path salt sent success [peer-name <peer-name>] [peer-host
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd cert`
 
@@ -42374,7 +42375,7 @@ show stats bfd dynamic-damping hold-down-link-flaps [since <since>] [force] [rou
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd echo`
 
@@ -42878,6 +42879,7 @@ show stats bfd metadata-key [since <since>] [force] [router <router>] [node <nod
 | command | description |
 | ------- | ----------- |
 | [`received`](#show-stats-bfd-metadata-key-received) | BFD metadata key exchange packets received on the peer path. |
+| [`record-result`](#show-stats-bfd-metadata-key-record-result) | Results from validating and recording peer metadata keys after packet receive. |
 | [`sent`](#show-stats-bfd-metadata-key-sent) | BFD metadata key exchange packets sent on the peer path. |
 
 ##### See Also
@@ -42966,6 +42968,175 @@ BFD metadata key exchange packets received on the peer path.
 
 ```
 show stats bfd metadata-key received success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result`
+
+Results from validating and recording peer metadata keys after packet receive.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`certificate-rebound-duplicate`](#show-stats-bfd-metadata-key-record-result-certificate-rebound-duplicate) | Peer metadata keys received with existing key material rebound to refreshed certificate validity. |
+| [`exact-duplicate`](#show-stats-bfd-metadata-key-record-result-exact-duplicate) | Peer metadata keys received as exact duplicates of stored key material. |
+| [`installed`](#show-stats-bfd-metadata-key-record-result-installed) | Peer metadata keys accepted and installed in the security key store. |
+| [`rejected`](#show-stats-bfd-metadata-key-record-result-rejected) | Peer metadata keys rejected after packet receive and before successful installation. |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result certificate-rebound-duplicate`
+
+Peer metadata keys received with existing key material rebound to refreshed certificate validity.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result certificate-rebound-duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result exact-duplicate`
+
+Peer metadata keys received as exact duplicates of stored key material.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result exact-duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result installed`
+
+Peer metadata keys accepted and installed in the security key store.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result installed [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### See Also
+
+| command | description |
+| ------- | ----------- |
+| [`show stats packet-processing action failure bfd`](#show-stats-packet-processing-action-failure-bfd) | Statistics for &#x27;bfd&#x27; |
+| [`show stats packet-processing action success bfd`](#show-stats-packet-processing-action-success-bfd) | Statistics for &#x27;bfd&#x27; |
+
+## `show stats bfd metadata-key record-result rejected`
+
+Peer metadata keys rejected after packet receive and before successful installation.
+
+#### Usage
+
+```
+show stats bfd metadata-key record-result rejected [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -43782,7 +43953,7 @@ show stats bfd received-invalid hostname-collision-with-static-ip [since <since>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats bfd received-invalid local-discriminator`
 
@@ -45716,7 +45887,7 @@ show stats conflux messages write rate [pipeline <pipeline>] [source <source>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux messages write success`
 
@@ -45774,7 +45945,7 @@ show stats conflux messages write total [pipeline <pipeline>] [source <source>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream`
 
@@ -45843,7 +46014,7 @@ show stats conflux stream continue [pipeline <pipeline>] [source <source>] [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream delay`
 
@@ -45874,7 +46045,7 @@ show stats conflux stream delay [pipeline <pipeline>] [source <source>] [since <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream end`
 
@@ -45905,7 +46076,7 @@ show stats conflux stream end [pipeline <pipeline>] [source <source>] [since <si
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream requests`
 
@@ -45936,7 +46107,7 @@ show stats conflux stream requests [pipeline <pipeline>] [source <source>] [sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream responses`
 
@@ -46002,7 +46173,7 @@ show stats conflux stream responses empty [pipeline <pipeline>] [source <source>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream responses error`
 
@@ -46068,7 +46239,7 @@ show stats conflux stream responses error boundary [pipeline <pipeline>] [source
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream responses error connection`
 
@@ -46099,7 +46270,7 @@ show stats conflux stream responses error connection [pipeline <pipeline>] [sour
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream responses error other`
 
@@ -46130,7 +46301,7 @@ show stats conflux stream responses error other [pipeline <pipeline>] [source <s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream responses nonempty`
 
@@ -46161,7 +46332,7 @@ show stats conflux stream responses nonempty [pipeline <pipeline>] [source <sour
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats conflux stream start`
 
@@ -46192,7 +46363,7 @@ show stats conflux stream start [pipeline <pipeline>] [source <source>] [since <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats cpu`
 
@@ -48308,7 +48479,7 @@ show stats external-protocols agent errors pim-over-svr-drops [since <since>] [f
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats external-protocols agent errors session-collision`
 
@@ -48446,7 +48617,7 @@ show stats external-protocols agent packets pim-secure-vector-routed [since <sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats external-protocols agent packets secure-vector-routed`
 
@@ -49111,7 +49282,7 @@ show stats highway destination-reachability icmp established [service <service>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability icmp time-to-establishment`
 
@@ -49181,7 +49352,7 @@ show stats highway destination-reachability icmp time-to-establishment max [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability icmp time-to-establishment mean`
 
@@ -49214,7 +49385,7 @@ show stats highway destination-reachability icmp time-to-establishment mean [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability icmp time-to-establishment min`
 
@@ -49247,7 +49418,7 @@ show stats highway destination-reachability icmp time-to-establishment min [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability icmp time-to-first-server-packet`
 
@@ -49306,7 +49477,7 @@ show stats highway destination-reachability icmp timeout-before-establishment [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability icmp unreachable`
 
@@ -49339,7 +49510,7 @@ show stats highway destination-reachability icmp unreachable [service <service>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other`
 
@@ -49411,7 +49582,7 @@ show stats highway destination-reachability other established [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other time-to-establishment`
 
@@ -49481,7 +49652,7 @@ show stats highway destination-reachability other time-to-establishment max [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other time-to-establishment mean`
 
@@ -49514,7 +49685,7 @@ show stats highway destination-reachability other time-to-establishment mean [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other time-to-establishment min`
 
@@ -49547,7 +49718,7 @@ show stats highway destination-reachability other time-to-establishment min [ser
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other time-to-first-server-packet`
 
@@ -49606,7 +49777,7 @@ show stats highway destination-reachability other timeout-before-establishment [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability other unreachable`
 
@@ -49639,7 +49810,7 @@ show stats highway destination-reachability other unreachable [service <service>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp`
 
@@ -49714,7 +49885,7 @@ show stats highway destination-reachability tcp close-before-establishment [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp established`
 
@@ -49747,7 +49918,7 @@ show stats highway destination-reachability tcp established [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp time-to-establishment`
 
@@ -49817,7 +49988,7 @@ show stats highway destination-reachability tcp time-to-establishment max [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp time-to-establishment mean`
 
@@ -49850,7 +50021,7 @@ show stats highway destination-reachability tcp time-to-establishment mean [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp time-to-establishment min`
 
@@ -49883,7 +50054,7 @@ show stats highway destination-reachability tcp time-to-establishment min [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp time-to-first-client-packet`
 
@@ -49994,7 +50165,7 @@ show stats highway destination-reachability tcp timeout-before-establishment [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tcp unreachable`
 
@@ -50027,7 +50198,7 @@ show stats highway destination-reachability tcp unreachable [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls`
 
@@ -50101,7 +50272,7 @@ show stats highway destination-reachability tls close-before-establishment [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls established`
 
@@ -50134,7 +50305,7 @@ show stats highway destination-reachability tls established [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls time-to-establishment`
 
@@ -50204,7 +50375,7 @@ show stats highway destination-reachability tls time-to-establishment max [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls time-to-establishment mean`
 
@@ -50237,7 +50408,7 @@ show stats highway destination-reachability tls time-to-establishment mean [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls time-to-establishment min`
 
@@ -50270,7 +50441,7 @@ show stats highway destination-reachability tls time-to-establishment min [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability tls time-to-first-client-packet`
 
@@ -50381,7 +50552,7 @@ show stats highway destination-reachability tls timeout-before-establishment [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp`
 
@@ -50453,7 +50624,7 @@ show stats highway destination-reachability udp established [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp time-to-establishment`
 
@@ -50523,7 +50694,7 @@ show stats highway destination-reachability udp time-to-establishment max [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp time-to-establishment mean`
 
@@ -50556,7 +50727,7 @@ show stats highway destination-reachability udp time-to-establishment mean [serv
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp time-to-establishment min`
 
@@ -50589,7 +50760,7 @@ show stats highway destination-reachability udp time-to-establishment min [servi
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp time-to-first-server-packet`
 
@@ -50648,7 +50819,7 @@ show stats highway destination-reachability udp timeout-before-establishment [se
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway destination-reachability udp unreachable`
 
@@ -50681,7 +50852,7 @@ show stats highway destination-reachability udp unreachable [service <service>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats highway firewall-detector`
 
@@ -51306,7 +51477,7 @@ show stats icmp reachability-probe service-routes jitter [probe-profile-name <pr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats icmp reachability-probe service-routes latency`
 
@@ -51339,7 +51510,7 @@ show stats icmp reachability-probe service-routes latency [probe-profile-name <p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats icmp reachability-probe service-routes loss`
 
@@ -51372,7 +51543,7 @@ show stats icmp reachability-probe service-routes loss [probe-profile-name <prob
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats icmp reachability-probe service-routes updated`
 
@@ -51405,7 +51576,7 @@ show stats icmp reachability-probe service-routes updated [probe-profile-name <p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats icmp reachability-probe sla`
 
@@ -54040,10 +54211,10 @@ show stats idp attacks [since <since>] [force] [router <router>] [node <node>] [
 
 | command | description |
 | ------- | ----------- |
-| [`missed`](#show-stats-idp-attacks-missed) | Number of attacks missed (count) (in-memory) |
-| [`mist-sent`](#show-stats-idp-attacks-mist-sent) | Number of attacks sent to mist cloud (count) (in-memory) |
-| [`received`](#show-stats-idp-attacks-received) | Number of attacks received successfully (count) (in-memory) |
-| [`total`](#show-stats-idp-attacks-total) | Number of attacks sent in total (count) (in-memory) |
+| [`missed`](#show-stats-idp-attacks-missed) | Number of attacks missed (count) |
+| [`mist-sent`](#show-stats-idp-attacks-mist-sent) | Number of attacks sent to mist cloud (count) |
+| [`received`](#show-stats-idp-attacks-received) | Number of attacks received successfully (count) |
+| [`total`](#show-stats-idp-attacks-total) | Number of attacks sent in total (count) |
 
 ##### See Also
 
@@ -54065,7 +54236,7 @@ show stats idp attacks [since <since>] [force] [router <router>] [node <node>] [
 
 ## `show stats idp attacks missed`
 
-Number of attacks missed (count) (in-memory)
+Number of attacks missed (count)
 
 #### Usage
 
@@ -54106,7 +54277,7 @@ show stats idp attacks missed [since <since>] [force] [router <router>] [node <n
 | [`show idp signatures`](cli_reference.md#show-idp-signatures) | Show IDP signature package details. |
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 #### Description
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp attacks mist-sent`
 
@@ -54152,7 +54323,7 @@ show stats idp attacks mist-sent [since <since>] [force] [router <router>] [node
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp attacks received`
 
@@ -54197,7 +54368,7 @@ show stats idp attacks received [since <since>] [force] [router <router>] [node 
 | [`show idp signatures`](cli_reference.md#show-idp-signatures) | Show IDP signature package details. |
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp attacks total`
 
@@ -54243,7 +54414,7 @@ show stats idp attacks total [since <since>] [force] [router <router>] [node <no
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp bytes`
 
@@ -54480,7 +54651,7 @@ show stats idp packets dropped [since <since>] [force] [router <router>] [node <
 | [`show idp signatures`](cli_reference.md#show-idp-signatures) | Show IDP signature package details. |
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 ## `show stats idp packets processed`
 
 Number of packets processed (in-memory)
@@ -54526,7 +54697,7 @@ show stats idp packets processed [since <since>] [force] [router <router>] [node
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp packets protocol`
 
@@ -54625,7 +54796,7 @@ show stats idp packets protocol icmp [since <since>] [force] [router <router>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 ## `show stats idp packets protocol other`
 
 total number of non tcp/udp/icmp packets (in-memory)
@@ -54669,7 +54840,7 @@ show stats idp packets protocol other [since <since>] [force] [router <router>] 
 | [`show idp signatures`](cli_reference.md#show-idp-signatures) | Show IDP signature package details. |
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp packets protocol tcp`
 
@@ -54714,7 +54885,7 @@ show stats idp packets protocol tcp [since <since>] [force] [router <router>] [n
 | [`show idp signatures`](cli_reference.md#show-idp-signatures) | Show IDP signature package details. |
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp packets protocol udp`
 
@@ -54760,7 +54931,7 @@ show stats idp packets protocol udp [since <since>] [force] [router <router>] [n
 | [`show idp ssl-proxy status`](cli_reference.md#show-idp-ssl-proxy-status) | Show IDP ssl-proxy status. Query and display the IDP SSL engine details. |
 
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats idp packets received`
 
@@ -56041,7 +56212,7 @@ show stats interface received lacp illegal [bond-interface <bond-interface>] [me
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats interface received lacp packets`
 
@@ -56071,7 +56242,7 @@ show stats interface received lacp packets [bond-interface <bond-interface>] [me
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats interface received lacp unknown`
 
@@ -56101,7 +56272,7 @@ show stats interface received lacp unknown [bond-interface <bond-interface>] [me
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats interface received missed`
 
@@ -56458,7 +56629,7 @@ show stats interface sent lacp packets [bond-interface <bond-interface>] [member
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats interface sent lacp queue-full`
 
@@ -56488,7 +56659,7 @@ show stats interface sent lacp queue-full [bond-interface <bond-interface>] [mem
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats interface sent packets`
 
@@ -56639,7 +56810,7 @@ show stats ipfix dropped invalid-interface [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix dropped session-not-established`
 
@@ -56668,7 +56839,7 @@ show stats ipfix dropped session-not-established [since <since>] [force] [router
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix dropped unsupported-address-family`
 
@@ -56728,7 +56899,7 @@ show stats ipfix dropped unsupported-address-family ipv6 [since <since>] [force]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix enqueue`
 
@@ -56788,7 +56959,7 @@ show stats ipfix enqueue attempts [since <since>] [force] [router <router>] [nod
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix record-export-rate`
 
@@ -56817,7 +56988,7 @@ show stats ipfix record-export-rate [since <since>] [force] [router <router>] [n
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix time-per-export`
 
@@ -56846,7 +57017,7 @@ show stats ipfix time-per-export [since <since>] [force] [router <router>] [node
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix time-per-session`
 
@@ -56875,7 +57046,7 @@ show stats ipfix time-per-session [since <since>] [force] [router <router>] [nod
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix total-generation-time`
 
@@ -56904,7 +57075,7 @@ show stats ipfix total-generation-time [since <since>] [force] [router <router>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats ipfix total-records`
 
@@ -56933,7 +57104,7 @@ show stats ipfix total-records [since <since>] [force] [router <router>] [node <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mars`
 
@@ -57028,7 +57199,7 @@ show stats mars requests bad-response [process-name <process-name>] [since <sinc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mars requests count`
 
@@ -57060,7 +57231,7 @@ show stats mars requests count [process-name <process-name>] [status <status>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats memory`
 
@@ -57519,7 +57690,7 @@ show stats mtu-discovery peer-path probe-timeout [peer-name <peer-name>] [peer-h
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery peer-path received`
 
@@ -57552,7 +57723,7 @@ show stats mtu-discovery peer-path received [peer-name <peer-name>] [peer-host <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery peer-path received-icmp-fragmentation-needed`
 
@@ -57585,7 +57756,7 @@ show stats mtu-discovery peer-path received-icmp-fragmentation-needed [peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery peer-path sent`
 
@@ -57655,7 +57826,7 @@ show stats mtu-discovery peer-path sent arp-failure [peer-name <peer-name>] [pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery peer-path sent buffer-allocation-failure`
 
@@ -57688,7 +57859,7 @@ show stats mtu-discovery peer-path sent buffer-allocation-failure [peer-name <pe
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery peer-path sent success`
 
@@ -57721,7 +57892,7 @@ show stats mtu-discovery peer-path sent success [peer-name <peer-name>] [peer-ho
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats mtu-discovery probe-timeout`
 
@@ -58003,7 +58174,7 @@ show stats network-interface received bytes [port <port>] [netintf <netintf>] [s
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats network-interface received packets`
 
@@ -58034,7 +58205,7 @@ show stats network-interface received packets [port <port>] [netintf <netintf>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats network-interface sent`
 
@@ -58099,7 +58270,7 @@ show stats network-interface sent bytes [port <port>] [netintf <netintf>] [since
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats network-interface sent packets`
 
@@ -58130,7 +58301,7 @@ show stats network-interface sent packets [port <port>] [netintf <netintf>] [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-capture`
 
@@ -58213,7 +58384,7 @@ show stats packet-capture cloud-send-failure [core <core>] [port <port>] [since 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-capture cloud-send-success`
 
@@ -58252,7 +58423,7 @@ show stats packet-capture cloud-send-success [core <core>] [port <port>] [since 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-capture success`
 
@@ -58493,9 +58664,14 @@ show stats packet-processing action failure aes [core <core>] [port <port>] [sin
 | [`iv-seed`](#show-stats-packet-processing-action-failure-aes-iv-seed) | The number of packets dropped due to a seed failure on decrypt |
 | [`metadata-decryption`](#show-stats-packet-processing-action-failure-aes-metadata-decryption) | The number of packets dropped due to a decryption failure |
 | [`metadata-encryption`](#show-stats-packet-processing-action-failure-aes-metadata-encryption) | The number of packets dropped due to an encryption failure |
+| [`metadata-key-lookup-failure`](#show-stats-packet-processing-action-failure-aes-metadata-key-lookup-failure) | The number of metadata packets dropped because the source peer identifier did not resolve to a key context |
+| [`metadata-peer-identifier-missing`](#show-stats-packet-processing-action-failure-aes-metadata-peer-identifier-missing) | The number of metadata packets missing a source peer identifier on a peer path that negotiated support |
+| [`metadata-peer-identifier-unexpected`](#show-stats-packet-processing-action-failure-aes-metadata-peer-identifier-unexpected) | The number of metadata packets carrying a source peer identifier on a peer path that did not negotiate support |
 | [`no-context-found`](#show-stats-packet-processing-action-failure-aes-no-context-found) | The number of times an AES context was not found |
 | [`payload-decryption`](#show-stats-packet-processing-action-failure-aes-payload-decryption) | The number of packets dropped due to a decryption failure |
 | [`payload-encryption`](#show-stats-packet-processing-action-failure-aes-payload-encryption) | The number of packets dropped due to an encryption failure |
+| [`per-peer-metadata-key-decrypt-failure`](#show-stats-packet-processing-action-failure-aes-per-peer-metadata-key-decrypt-failure) | The number of SVR2 packets carrying a source peer identifier that failed metadata decryption after selecting a per-peer key context |
+| [`per-peer-metadata-key-miss`](#show-stats-packet-processing-action-failure-aes-per-peer-metadata-key-miss) | The number of ESKM packets dropped due to missing per-peer metadata key context |
 | [`set-data-length`](#show-stats-packet-processing-action-failure-aes-set-data-length) | The number of packets dropped due to a failure to set the data length |
 
 ## `show stats packet-processing action failure aes data-normalization`
@@ -58768,6 +58944,87 @@ show stats packet-processing action failure aes metadata-encryption [core <core>
 | ---- | ----------- |
 | verbosity | detail \| summary \| debug (default: detail) |
 
+## `show stats packet-processing action failure aes metadata-key-lookup-failure`
+
+The number of metadata packets dropped because the source peer identifier did not resolve to a key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-key-lookup-failure [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes metadata-peer-identifier-missing`
+
+The number of metadata packets missing a source peer identifier on a peer path that negotiated support
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-peer-identifier-missing [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes metadata-peer-identifier-unexpected`
+
+The number of metadata packets carrying a source peer identifier on a peer path that did not negotiate support
+
+#### Usage
+
+```
+show stats packet-processing action failure aes metadata-peer-identifier-unexpected [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
 ## `show stats packet-processing action failure aes no-context-found`
 
 The number of times an AES context was not found
@@ -58830,6 +59087,60 @@ The number of packets dropped due to an encryption failure
 
 ```
 show stats packet-processing action failure aes payload-encryption [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes per-peer-metadata-key-decrypt-failure`
+
+The number of SVR2 packets carrying a source peer identifier that failed metadata decryption after selecting a per-peer key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes per-peer-metadata-key-decrypt-failure [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure aes per-peer-metadata-key-miss`
+
+The number of SVR2 packets dropped due to missing per-peer metadata key context
+
+#### Usage
+
+```
+show stats packet-processing action failure aes per-peer-metadata-key-miss [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -59614,7 +59925,7 @@ show stats packet-processing action failure fec add allocation [core <core>] [po
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec add buffer-expansion`
 
@@ -59645,7 +59956,7 @@ show stats packet-processing action failure fec add buffer-expansion [core <core
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec remove`
 
@@ -59713,7 +60024,7 @@ show stats packet-processing action failure fec remove completed-round [core <co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec remove invalid-payload-length`
 
@@ -59744,7 +60055,7 @@ show stats packet-processing action failure fec remove invalid-payload-length [c
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec remove out-of-order`
 
@@ -59775,7 +60086,7 @@ show stats packet-processing action failure fec remove out-of-order [core <core>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec remove parity-discard`
 
@@ -59806,7 +60117,7 @@ show stats packet-processing action failure fec remove parity-discard [core <cor
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure fec remove unexpected-parity`
 
@@ -59837,7 +60148,7 @@ show stats packet-processing action failure fec remove unexpected-parity [core <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure flow-move`
 
@@ -59902,7 +60213,7 @@ show stats packet-processing action failure flow-move buffer-allocation [core <c
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure flow-move disable-forward-metadata-discards`
 
@@ -60467,6 +60778,7 @@ show stats packet-processing action failure metadata [core <core>] [port <port>]
 | [`not-present`](#show-stats-packet-processing-action-failure-metadata-not-present) | The number of packets dropped because the metadata was not present when required |
 | [`received-invalid-forced-drop-reason`](#show-stats-packet-processing-action-failure-metadata-received-invalid-forced-drop-reason) | The number of packets dropped with invalid forced-drop reason (in-memory) |
 | [`received-unknown-forced-drop-reason`](#show-stats-packet-processing-action-failure-metadata-received-unknown-forced-drop-reason) | The number of packets dropped with unknown forced-drop reason |
+| [`restart-payload-key-unavailable`](#show-stats-packet-processing-action-failure-metadata-restart-payload-key-unavailable) | The number of times the SVR2 payload key could not be primed into the first metadata packet after a restart/path-migration notification |
 | [`reverse-buffer-allocation`](#show-stats-packet-processing-action-failure-metadata-reverse-buffer-allocation) | The number of times reverse metadata packet was not sent due to a lack of buffers |
 | [`session-health-check-buffer-allocation`](#show-stats-packet-processing-action-failure-metadata-session-health-check-buffer-allocation) | The number of times session health check acknowledgement packet was not sent due to a lack of buffers |
 | [`session-health-check-timeout`](#show-stats-packet-processing-action-failure-metadata-session-health-check-timeout) | Number of packets sent with session-health-check attribute in attempt to restore a stuck session |
@@ -60801,7 +61113,7 @@ show stats packet-processing action failure metadata received-invalid-forced-dro
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure metadata received-unknown-forced-drop-reason`
 
@@ -60811,6 +61123,33 @@ The number of packets dropped with unknown forced-drop reason
 
 ```
 show stats packet-processing action failure metadata received-unknown-forced-drop-reason [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action failure metadata restart-payload-key-unavailable`
+
+The number of times the SVR2 payload key could not be primed into the first metadata packet after a restart/path-migration notification
+
+#### Usage
+
+```
+show stats packet-processing action failure metadata restart-payload-key-unavailable [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -61958,7 +62297,7 @@ show stats packet-processing action failure tcp-stitch allocation-failure [core 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch client-reset-before-establish`
 
@@ -61989,7 +62328,7 @@ show stats packet-processing action failure tcp-stitch client-reset-before-estab
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch discarded-after-reset`
 
@@ -62020,7 +62359,7 @@ show stats packet-processing action failure tcp-stitch discarded-after-reset [co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch failed-to-establish`
 
@@ -62051,7 +62390,7 @@ show stats packet-processing action failure tcp-stitch failed-to-establish [core
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch injection-failure`
 
@@ -62082,7 +62421,7 @@ show stats packet-processing action failure tcp-stitch injection-failure [core <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch mss-mismatch`
 
@@ -62113,7 +62452,7 @@ show stats packet-processing action failure tcp-stitch mss-mismatch [core <core>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch server-sack-disabled`
 
@@ -62144,7 +62483,7 @@ show stats packet-processing action failure tcp-stitch server-sack-disabled [cor
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch unexpected-packet`
 
@@ -62175,7 +62514,7 @@ show stats packet-processing action failure tcp-stitch unexpected-packet [core <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch window-rounded-up`
 
@@ -62206,7 +62545,7 @@ show stats packet-processing action failure tcp-stitch window-rounded-up [core <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure tcp-stitch window-truncated`
 
@@ -62237,7 +62576,7 @@ show stats packet-processing action failure tcp-stitch window-truncated [core <c
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action failure ttl-validate`
 
@@ -62599,6 +62938,8 @@ show stats packet-processing action success aes [core <core>] [port <port>] [sin
 | [`payload-encryption`](#show-stats-packet-processing-action-success-aes-payload-encryption) | The number of packets with payload successfully encrypted |
 | [`payload-key-generated`](#show-stats-packet-processing-action-success-aes-payload-key-generated) | The number of per-session payload keys generated. |
 | [`payload-key-learned`](#show-stats-packet-processing-action-success-aes-payload-key-learned) | The number of per-session payload keys learned from the peer. |
+| [`per-peer-metadata-key-selected`](#show-stats-packet-processing-action-success-aes-per-peer-metadata-key-selected) | The number of packets with metadata successfully decrypted using a per-peer metadata key |
+| [`per-peer-metadata-key-skipped`](#show-stats-packet-processing-action-success-aes-per-peer-metadata-key-skipped) | The number of SVR2 metadata packets requiring no per-peer key lookup (global key used) |
 
 ## `show stats packet-processing action success aes metadata-decryption`
 
@@ -62824,6 +63165,60 @@ The number of per-session payload keys learned from the peer.
 
 ```
 show stats packet-processing action success aes payload-key-learned [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action success aes per-peer-metadata-key-selected`
+
+The number of packets with metadata successfully decrypted using a per-peer metadata key
+
+#### Usage
+
+```
+show stats packet-processing action success aes per-peer-metadata-key-selected [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| core | The core number for which this metric was generated (comma-separated list) |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| port | The device interface for which this metric was generated (comma-separated list) |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats packet-processing action success aes per-peer-metadata-key-skipped`
+
+The number of SVR2 metadata packets requiring no per-peer key lookup (global key used)
+
+#### Usage
+
+```
+show stats packet-processing action success aes per-peer-metadata-key-skipped [core <core>] [port <port>] [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -63952,7 +64347,7 @@ show stats packet-processing action success fec add parity-sent [core <core>] [p
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec add trailer-added`
 
@@ -63983,7 +64378,7 @@ show stats packet-processing action success fec add trailer-added [core <core>] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove`
 
@@ -64052,7 +64447,7 @@ show stats packet-processing action success fec remove completed-round [core <co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove out-of-order`
 
@@ -64083,7 +64478,7 @@ show stats packet-processing action success fec remove out-of-order [core <core>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove regenerated-packet`
 
@@ -64114,7 +64509,7 @@ show stats packet-processing action success fec remove regenerated-packet [core 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove resync`
 
@@ -64145,7 +64540,7 @@ show stats packet-processing action success fec remove resync [core <core>] [por
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove trailer-removed`
 
@@ -64176,7 +64571,7 @@ show stats packet-processing action success fec remove trailer-removed [core <co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success fec remove unnecessary-parity`
 
@@ -64207,7 +64602,7 @@ show stats packet-processing action success fec remove unnecessary-parity [core 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success flow-move`
 
@@ -64303,7 +64698,7 @@ show stats packet-processing action success flow-move generated-keep-alive [core
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success flow-move generated-keep-alive-retransmission`
 
@@ -64334,7 +64729,7 @@ show stats packet-processing action success flow-move generated-keep-alive-retra
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success flow-move packets-enqueued`
 
@@ -64391,7 +64786,7 @@ show stats packet-processing action success flow-move sessions-closed [core <cor
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success flow-move sessions-install-rate`
 
@@ -64447,7 +64842,7 @@ show stats packet-processing action success flow-move sessions-opened [core <cor
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success forward`
 
@@ -67262,7 +67657,7 @@ show stats packet-processing action success tcp-stitch established-server-connec
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success tcp-stitch initiated-server-connection`
 
@@ -67293,7 +67688,7 @@ show stats packet-processing action success tcp-stitch initiated-server-connecti
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success tcp-stitch packets-updated`
 
@@ -67324,7 +67719,7 @@ show stats packet-processing action success tcp-stitch packets-updated [core <co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success tcp-stitch server-response-received`
 
@@ -67355,7 +67750,7 @@ show stats packet-processing action success tcp-stitch server-response-received 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success tcp-stitch syn-retransmits`
 
@@ -67386,7 +67781,7 @@ show stats packet-processing action success tcp-stitch syn-retransmits [core <co
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing action success ttl-validate`
 
@@ -69624,7 +70019,7 @@ show stats packet-processing classifier received pim total [core <core>] [port <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats packet-processing classifier received q-in-q`
 
@@ -76914,7 +77309,7 @@ show stats performance-monitoring peer-path jitter [peer-name <peer-name>] [peer
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path latency`
 
@@ -76949,7 +77344,7 @@ show stats performance-monitoring peer-path latency [peer-name <peer-name>] [pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path loss`
 
@@ -76984,7 +77379,7 @@ show stats performance-monitoring peer-path loss [peer-name <peer-name>] [peer-h
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path mos`
 
@@ -77019,7 +77414,7 @@ show stats performance-monitoring peer-path mos [peer-name <peer-name>] [peer-ho
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path received`
 
@@ -77093,7 +77488,7 @@ show stats performance-monitoring peer-path received loss [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path received marked-packets`
 
@@ -77128,7 +77523,7 @@ show stats performance-monitoring peer-path received marked-packets [peer-name <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path received marked-packets-acknowledged`
 
@@ -77163,7 +77558,7 @@ show stats performance-monitoring peer-path received marked-packets-acknowledged
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path transmit`
 
@@ -77237,7 +77632,7 @@ show stats performance-monitoring peer-path transmit loss [peer-name <peer-name>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path transmit marked-packets`
 
@@ -77272,7 +77667,7 @@ show stats performance-monitoring peer-path transmit marked-packets [peer-name <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path transmit marked-packets-acknowledged`
 
@@ -77307,7 +77702,7 @@ show stats performance-monitoring peer-path transmit marked-packets-acknowledged
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats performance-monitoring peer-path updated`
 
@@ -77342,7 +77737,7 @@ show stats performance-monitoring peer-path updated [peer-name <peer-name>] [pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats process`
 
@@ -78839,7 +79234,7 @@ show stats process thread queue total [process-name <process-name>] [thread-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats process thread task`
 
@@ -78918,7 +79313,7 @@ show stats process thread task errors [process-name <process-name>] [thread-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats process thread task execution-time`
 
@@ -78957,7 +79352,7 @@ show stats process thread task execution-time [process-name <process-name>] [thr
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats process thread task timeouts`
 
@@ -78994,7 +79389,7 @@ show stats process thread task timeouts [process-name <process-name>] [thread-na
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats process thread task total`
 
@@ -79032,7 +79427,7 @@ show stats process thread task total [process-name <process-name>] [thread-name 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats processing-time`
 
@@ -80372,7 +80767,7 @@ show stats queue consumed bytes [topic <topic>] [since <since>] [force] [router 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats queue consumed messages`
 
@@ -80402,7 +80797,7 @@ show stats queue consumed messages [topic <topic>] [since <since>] [force] [rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats queue produced`
 
@@ -80465,7 +80860,7 @@ show stats queue produced bytes [topic <topic>] [since <since>] [force] [router 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats queue produced messages`
 
@@ -80495,7 +80890,7 @@ show stats queue produced messages [topic <topic>] [since <since>] [force] [rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats redis-server-manager`
 
@@ -83481,6 +83876,487 @@ show stats routing-agent install-route [since <since>] [force] [router <router>]
 | ---- | ----------- |
 | verbosity | detail \| summary \| debug (default: detail) |
 
+## `show stats security-manager`
+
+Stats pertaining to Security Manager key storage and FastLane programming.
+
+#### Usage
+
+```
+show stats security-manager [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`peer-metadata-key`](#show-stats-security-manager-peer-metadata-key) | Stats for peer metadata key storage and FastLane programming. |
+
+## `show stats security-manager peer-metadata-key`
+
+Stats for peer metadata key storage and FastLane programming.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`fastlane`](#show-stats-security-manager-peer-metadata-key-fastlane) | Stats for programming peer metadata keys into FastLane. |
+| [`store`](#show-stats-security-manager-peer-metadata-key-store) | Stats for peer metadata key storage operations. |
+
+## `show stats security-manager peer-metadata-key fastlane`
+
+Stats for programming peer metadata keys into FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`add`](#show-stats-security-manager-peer-metadata-key-fastlane-add) | Stats for adding peer metadata key policies to FastLane. |
+| [`remove`](#show-stats-security-manager-peer-metadata-key-fastlane-remove) | Stats for removing peer metadata key policies from FastLane. |
+
+## `show stats security-manager peer-metadata-key fastlane add`
+
+Stats for adding peer metadata key policies to FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`failure`](#show-stats-security-manager-peer-metadata-key-fastlane-add-failure) | Peer metadata key add batches rejected by FastLane or failed during dispatch. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-fastlane-add-success) | Peer metadata key add batches accepted by FastLane. |
+
+## `show stats security-manager peer-metadata-key fastlane add failure`
+
+Peer metadata key add batches rejected by FastLane or failed during dispatch.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add failure [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key fastlane add success`
+
+Peer metadata key add batches accepted by FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane add success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key fastlane remove`
+
+Stats for removing peer metadata key policies from FastLane.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane remove [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`error`](#show-stats-security-manager-peer-metadata-key-fastlane-remove-error) | Peer metadata key remove messages that failed during FastLane dispatch. |
+
+## `show stats security-manager peer-metadata-key fastlane remove error`
+
+Peer metadata key remove messages that failed during FastLane dispatch.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key fastlane remove error [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store`
+
+Stats for peer metadata key storage operations.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`add`](#show-stats-security-manager-peer-metadata-key-store-add) | Stats for adding peer metadata keys to the security key store. |
+| [`policy-index-failure`](#show-stats-security-manager-peer-metadata-key-store-policy-index-failure) | Failures to allocate a policy index while adding peer metadata keys. |
+| [`remove`](#show-stats-security-manager-peer-metadata-key-store-remove) | Stats for removing peer metadata keys from the security key store. |
+
+## `show stats security-manager peer-metadata-key store add`
+
+Stats for adding peer metadata keys to the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`duplicate`](#show-stats-security-manager-peer-metadata-key-store-add-duplicate) | Peer metadata key add requests ignored because the rekey index already exists. |
+| [`invalid-index`](#show-stats-security-manager-peer-metadata-key-store-add-invalid-index) | Peer metadata key add requests rejected because the rekey index is invalid. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-store-add-success) | Peer metadata keys added to the security key store. |
+
+## `show stats security-manager peer-metadata-key store add duplicate`
+
+Peer metadata key add requests ignored because the rekey index already exists.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add duplicate [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store add invalid-index`
+
+Peer metadata key add requests rejected because the rekey index is invalid.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add invalid-index [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store add success`
+
+Peer metadata keys added to the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store add success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store policy-index-failure`
+
+Failures to allocate a policy index while adding peer metadata keys.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store policy-index-failure [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store remove`
+
+Stats for removing peer metadata keys from the security key store.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+##### Subcommands
+
+| command | description |
+| ------- | ----------- |
+| [`miss`](#show-stats-security-manager-peer-metadata-key-store-remove-miss) | Peer metadata key remove requests that found no matching key material. |
+| [`success`](#show-stats-security-manager-peer-metadata-key-store-remove-success) | Peer metadata key remove requests that found stored key material. |
+
+## `show stats security-manager peer-metadata-key store remove miss`
+
+Peer metadata key remove requests that found no matching key material.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove miss [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats security-manager peer-metadata-key store remove success`
+
+Peer metadata key remove requests that found stored key material.
+
+#### Usage
+
+```
+show stats security-manager peer-metadata-key store remove success [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
 ## `show stats service-area`
 
 Stats pertaining to the Service Area
@@ -85725,6 +86601,7 @@ show stats service-area mist-events [since <since>] [force] [router <router>] [n
 | ------- | ----------- |
 | [`failed`](#show-stats-service-area-mist-events-failed) | Number of events failed to send to mist cloud (count) (in-memory) |
 | [`sent`](#show-stats-service-area-mist-events-sent) | Number of events sent to mist cloud successfully (count) (in-memory) |
+| [`suppressed-empty-classification`](#show-stats-service-area-mist-events-suppressed-empty-classification) | Number of EWF block events suppressed because application, category, and subcategory are all empty. Suppression does not change the access-policy denial or packet disposition. (count) (in-memory) |
 
 ## `show stats service-area mist-events failed`
 
@@ -85753,7 +86630,7 @@ show stats service-area mist-events failed [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats service-area mist-events sent`
 
@@ -85763,6 +86640,34 @@ Number of events sent to mist cloud successfully (count) (in-memory)
 
 ```
 show stats service-area mist-events sent [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+#### Description
+
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+
+## `show stats service-area mist-events suppressed-empty-classification`
+
+Number of EWF block events suppressed because application, category, and subcategory are all empty. Suppression does not change the access-policy denial or packet disposition. (count) (in-memory)
+
+#### Usage
+
+```
+show stats service-area mist-events suppressed-empty-classification [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -85782,7 +86687,7 @@ show stats service-area mist-events sent [since <since>] [force] [router <router
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats service-area received`
 
@@ -85858,9 +86763,12 @@ show stats service-area received [since <since>] [force] [router <router>] [node
 | [`packets-with-stale-flow-hit`](#show-stats-service-area-received-packets-with-stale-flow-hit) | Number of packets that are dropped when received after a flow hit and have no associated sessions with it |
 | [`packets-with-stale-flow-move-keep-alive`](#show-stats-service-area-received-packets-with-stale-flow-move-keep-alive) | Number of packets that are discarded when received with stale flow-move keep-alive and have no associated flows with it (in-memory) |
 | [`packets-with-stale-reverse-metadata`](#show-stats-service-area-received-packets-with-stale-reverse-metadata) | Number of packets that are dropped when received with stale reverse metadata and have no associated flows with it |
+| [`per-peer-metadata-key-consumer-miss`](#show-stats-service-area-received-per-peer-metadata-key-consumer-miss) | Number of per-peer metadata key lookups that missed while building service-area fabric actions |
+| [`per-peer-metadata-key-fallback-to-all-peers`](#show-stats-service-area-received-per-peer-metadata-key-fallback-to-all-peers) | Number of per-peer metadata key misses that fell back to the all-peers metadata key |
 | [`reverse-metadata-process-failure`](#show-stats-service-area-received-reverse-metadata-process-failure) | Number of reverse metadata packets that could not be processed |
 | [`reverse-metadata-wayport-range-miss`](#show-stats-service-area-received-reverse-metadata-wayport-range-miss) | Number of packets with reverse metadata that missed the waypoint range |
 | [`reverse-packets-for-stuck-pinhole-session`](#show-stats-service-area-received-reverse-packets-for-stuck-pinhole-session) | Number of packets received in reverse direction for stuck outbound-only session |
+| [`session-collision-asymmetry`](#show-stats-service-area-received-session-collision-asymmetry) | Number of packets from an unexpected peer, likely due to network asymmetry |
 | [`session-collision-change-direction`](#show-stats-service-area-received-session-collision-change-direction) | Number of packets matching an existing session that force a change in session direction |
 | [`session-collision-ignore-drop`](#show-stats-service-area-received-session-collision-ignore-drop) | Number of packets matching an existing session are dropped because of a mismatched service |
 | [`session-collision-ignored`](#show-stats-service-area-received-session-collision-ignored) | Number of packets matching an existing session that do not require any changes to the session |
@@ -85870,6 +86778,8 @@ show stats service-area received [since <since>] [force] [router <router>] [node
 | [`source-lookup-bad-shared-mem-entry`](#show-stats-service-area-received-source-lookup-bad-shared-mem-entry) | Number of packets that had an invalid shared memory entry for source lookup |
 | [`source-nat-not-allocated`](#show-stats-service-area-received-source-nat-not-allocated) | Number of sessions that should apply source-nat but did not allocate a nat-port |
 | [`stale-inline-session-collision-packets`](#show-stats-service-area-received-stale-inline-session-collision-packets) | Number of packets received for an existing session with a conflicting session id for a session that has already been removed |
+| [`stale-peer-session-packets`](#show-stats-service-area-received-stale-peer-session-packets) | The number of packets received from a peer for a stale local session |
+| [`stale-session-removed`](#show-stats-service-area-received-stale-session-removed) | Number of local sessions removed because a peer signaled in packet metadata that they are stale |
 | [`summary-service-denied-by-access-policy`](#show-stats-service-area-received-summary-service-denied-by-access-policy) | Number of packets dropped for an incoming summary service due to a local access-policy denial |
 | [`summary-service-not-found`](#show-stats-service-area-received-summary-service-not-found) | Number of packets dropped for an incoming summary service due to local service not found |
 | [`unknown-metadata-wayport-range-miss`](#show-stats-service-area-received-unknown-metadata-wayport-range-miss) | Number of packets with unknown metadata that missed the waypoint range |
@@ -87200,7 +88110,7 @@ show stats service-area received packets-with-stale-flow-move-keep-alive [since 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats service-area received packets-with-stale-reverse-metadata`
 
@@ -87210,6 +88120,56 @@ Number of packets that are dropped when received with stale reverse metadata and
 
 ```
 show stats service-area received packets-with-stale-reverse-metadata [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received per-peer-metadata-key-consumer-miss`
+
+Number of per-peer metadata key lookups that missed while building service-area fabric actions
+
+#### Usage
+
+```
+show stats service-area received per-peer-metadata-key-consumer-miss [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received per-peer-metadata-key-fallback-to-all-peers`
+
+Number of per-peer metadata key misses that fell back to the all-peers metadata key
+
+#### Usage
+
+```
+show stats service-area received per-peer-metadata-key-fallback-to-all-peers [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -87285,6 +88245,31 @@ Number of packets received in reverse direction for stuck outbound-only session
 
 ```
 show stats service-area received reverse-packets-for-stuck-pinhole-session [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received session-collision-asymmetry`
+
+Number of packets from an unexpected peer, likely due to network asymmetry
+
+#### Usage
+
+```
+show stats service-area received session-collision-asymmetry [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -87510,6 +88495,56 @@ Number of packets received for an existing session with a conflicting session id
 
 ```
 show stats service-area received stale-inline-session-collision-packets [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received stale-peer-session-packets`
+
+The number of packets received from a peer for a stale local session
+
+#### Usage
+
+```
+show stats service-area received stale-peer-session-packets [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
+```
+
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| force | Skip confirmation prompt. Only required when targeting all routers |
+| node | The name of the node generating this metric |
+| router | The router for which to display stats (default: &lt;current router&gt;) |
+| since | The displayed stats will be calculated as a delta from the given time. The given time can either be a timestamp or a delta, such as 45m, 1d, or 1mo. Providing &quot;launch&quot; ensures that no start time for the delta is set [type: timestamp] |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary \| debug (default: detail) |
+
+## `show stats service-area received stale-session-removed`
+
+Number of local sessions removed because a peer signaled in packet metadata that they are stale
+
+#### Usage
+
+```
+show stats service-area received stale-session-removed [since <since>] [force] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -91165,7 +92200,7 @@ show stats syslog block policy-table [since <since>] [force] [router <router>] [
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra`
 
@@ -91229,7 +92264,7 @@ show stats syslog drop-lra add [since <since>] [force] [router <router>] [node <
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra evict`
 
@@ -91258,7 +92293,7 @@ show stats syslog drop-lra evict [since <since>] [force] [router <router>] [node
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra send`
 
@@ -91319,7 +92354,7 @@ show stats syslog drop-lra send failure [since <since>] [force] [router <router>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra send success`
 
@@ -91348,7 +92383,7 @@ show stats syslog drop-lra send success [since <since>] [force] [router <router>
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra timeout`
 
@@ -91377,7 +92412,7 @@ show stats syslog drop-lra timeout [since <since>] [force] [router <router>] [no
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats syslog drop-lra update`
 
@@ -91406,7 +92441,7 @@ show stats syslog drop-lra update [since <since>] [force] [router <router>] [nod
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traceroute`
 
@@ -91907,7 +92942,7 @@ show stats traffic-eng device-interface peer-path dequeue-cycle-count [peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path enqueue-cycle-count`
 
@@ -91940,7 +92975,7 @@ show stats traffic-eng device-interface peer-path enqueue-cycle-count [peer-name
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path packets-queued`
 
@@ -91973,7 +93008,7 @@ show stats traffic-eng device-interface peer-path packets-queued [peer-name <pee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class`
 
@@ -92056,7 +93091,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class buffer-capac
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class buffer-capacity-exceeded-packets`
 
@@ -92090,7 +93125,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class buffer-capac
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-aqm-drop-bytes`
 
@@ -92124,7 +93159,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-aqm-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-aqm-drop-packets`
 
@@ -92158,7 +93193,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-aqm-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-max-latency-drop-bytes`
 
@@ -92192,7 +93227,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-max-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-max-latency-drop-packets`
 
@@ -92226,7 +93261,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-max-
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-success-bytes`
 
@@ -92260,7 +93295,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-succ
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class dequeue-success-packets`
 
@@ -92294,7 +93329,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class dequeue-succ
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-failure-bandwidth`
 
@@ -92328,7 +93363,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-fai
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-failure-bytes`
 
@@ -92362,7 +93397,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-fai
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-failure-packets`
 
@@ -92396,7 +93431,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-fai
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-success-bandwidth`
 
@@ -92430,7 +93465,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-suc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-success-bytes`
 
@@ -92464,7 +93499,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-suc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path per-traffic-class schedule-success-packets`
 
@@ -92498,7 +93533,7 @@ show stats traffic-eng device-interface peer-path per-traffic-class schedule-suc
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng device-interface peer-path scheduler-reset`
 
@@ -93451,7 +94486,7 @@ show stats traffic-eng network-interface dequeue-cycle-count [netintf <netintf>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface enqueue-cycle-count`
 
@@ -93481,7 +94516,7 @@ show stats traffic-eng network-interface enqueue-cycle-count [netintf <netintf>]
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface packets-queued`
 
@@ -93511,7 +94546,7 @@ show stats traffic-eng network-interface packets-queued [netintf <netintf>] [sin
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class`
 
@@ -93588,7 +94623,7 @@ show stats traffic-eng network-interface per-traffic-class buffer-capacity-excee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class buffer-capacity-exceeded-packets`
 
@@ -93619,7 +94654,7 @@ show stats traffic-eng network-interface per-traffic-class buffer-capacity-excee
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-aqm-drop-bytes`
 
@@ -93650,7 +94685,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-aqm-drop-byte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-aqm-drop-packets`
 
@@ -93681,7 +94716,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-aqm-drop-pack
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-max-latency-drop-bytes`
 
@@ -93712,7 +94747,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-max-latency-d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-max-latency-drop-packets`
 
@@ -93743,7 +94778,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-max-latency-d
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-success-bytes`
 
@@ -93774,7 +94809,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-success-bytes
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class dequeue-success-packets`
 
@@ -93805,7 +94840,7 @@ show stats traffic-eng network-interface per-traffic-class dequeue-success-packe
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-failure-bandwidth`
 
@@ -93836,7 +94871,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-failure-band
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-failure-bytes`
 
@@ -93867,7 +94902,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-failure-byte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-failure-packets`
 
@@ -93898,7 +94933,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-failure-pack
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-success-bandwidth`
 
@@ -93929,7 +94964,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-success-band
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-success-bytes`
 
@@ -93960,7 +94995,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-success-byte
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface per-traffic-class schedule-success-packets`
 
@@ -93991,7 +95026,7 @@ show stats traffic-eng network-interface per-traffic-class schedule-success-pack
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-eng network-interface scheduler-reset`
 
@@ -94081,7 +95116,7 @@ show stats traffic-export enqueue-failure [core <core>] [since <since>] [force] 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-export error-enqueue-failure`
 
@@ -94110,7 +95145,7 @@ show stats traffic-export error-enqueue-failure [since <since>] [force] [router 
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-export rate-limit-exceeded`
 
@@ -94139,7 +95174,7 @@ show stats traffic-export rate-limit-exceeded [since <since>] [force] [router <r
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-export transmit`
 
@@ -94201,7 +95236,7 @@ show stats traffic-export transmit batches [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-export transmit failure`
 
@@ -94230,7 +95265,7 @@ show stats traffic-export transmit failure [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats traffic-export transmit success`
 
@@ -94259,7 +95294,7 @@ show stats traffic-export transmit success [since <since>] [force] [router <rout
 
 #### Description
 
-For more information regarding in-memory metrics, please refer to this retention document - https://www.juniper.net/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
+For more information regarding in-memory metrics, please refer to this retention document - https://networkingdocs.hpe.com/documentation/us/en/software/session-smart-router/docs/config_in-memory_metrics/
 
 ## `show stats waypoint`
 

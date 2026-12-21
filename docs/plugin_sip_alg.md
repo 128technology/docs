@@ -479,6 +479,21 @@ Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
 
 ## Release Notes
 
+### Release 5.0.2
+
+#### Issues Fixed
+
+- **PLUGIN-3435** Support the TAP-based host interfaces introduced in SSR 7.3.0.
+
+  _**Resolution:**_ TAP interfaces are moved out of the plugin namespace before the namespace is deleted, so they are preserved.
+
+### Release 5.0.1
+
+#### Issues Fixed
+
+- **PLUGIN-3359** Use a cryptographically secure random source when evicting entries from the plugin's internal cache.
+- **PLUGIN-3373** Harden serialization of plugin configuration data in generated Salt states.
+
 ### Release 5.0.0
 
 #### New Features and Improvements

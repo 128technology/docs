@@ -7,6 +7,8 @@ This document describes the process for deploying a Highly Available Conductor i
 
 ## Introduction
 
+This guide covers Conductor high availability, not router high availability. For cloud HA of SSR routers, see the [Cloud High Availability Plugin](plugin_cloud_ha.md) guide. Supported modes and cloud solutions depend on the plugin and SSR versions.
+
 Juniper Networks is committed to providing the highest quality software with each release. As such, Critical Vulnerability Exposures (CVE) are continuously addressed, and security and administration best practices are enforced. Allowing SSH Root login has been identified as a significant vulnerability and has been mitigated. Additionally, all public cloud providers enforce SSH key-based authentication instead of password-based authentication. As a result of this stricter security posture, the process to deploy a Highly Available Conductor in the public cloud requires additional steps during the Initialization procedure. Use the following procedure to successfully deploy an HA Conductor in the cloud. 
 
 The process to deploy a highly available Conductor in the public cloud consists of the following steps:

@@ -510,7 +510,7 @@ Set of allowed wireguard peers.
 
 | Element                | Type      | Description |
 | ---------------------- | --------- | ----------- |
-| `name`                 | string    | Name identifier for the peer. |
+| `name`                 | string    | Name identifier for the peer. Must be 1 to 63 characters and contain only alphanumeric characters, underscores, or dashes. |
 | `public-key`           | string    | The peer's base64 encoded 32 byte Curve25519 public wireguard key. |
 | `preshared-key`        | string    | The peer's optional base64 encoded 32 byte Curve25519 pre-shared wireguard key. |
 | `persistent-keepalive` | seconds   | Interval in seconds at which to send keepalive messages to the peer. Keepalives are optional. No configuration or a setting of '0' disables keepalives. |
@@ -662,6 +662,20 @@ Dec 18 20:56:03 t211-dut2.openstacklocal python3.6[26711]: __main__ - not starti
 
 :::warning
 The plugin must be updated to version 2.0.3 or later prior to [upgrading the conductor to SSR version 5.4.0.](intro_upgrade_considerations.md#plugin-configuration-generation-changes)
+:::
+
+### Release 4.0.1
+
+#### Issues Fixed
+
+- **PLUGIN-3372** Harden validation of WireGuard peer names.
+
+  _**Resolution:**_ Peer names must be 1 to 63 characters and contain only alphanumeric characters, underscores, or dashes.
+
+- **PLUGIN-3435** Support the TAP-based host interfaces introduced in SSR 7.3.0.
+
+:::caution
+Peer names that do not meet these requirements fail validation on the conductor after you upgrade to this version. Before upgrading, rename any `peer` whose name contains other characters.
 :::
 
 ### Release 4.0.0

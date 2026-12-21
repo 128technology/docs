@@ -1479,7 +1479,7 @@ delete system software [{router <router> | resource-group <resource-group>}] [fo
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -1605,7 +1605,8 @@ edit prompt <format>
 #### Description
 
 <!-- markdownlint-disable heading-style code-block-style -->
-```The format string can accept the following special variables and patterns:
+```
+The format string can accept the following special variables and patterns:
 
 State Variables
 ===============
@@ -2399,7 +2400,7 @@ release dhcp lease [force] [node <node>] {router <router> | resource-group <reso
 
 ## `reload local certificates`
 
-Message to highway to reload local certificates for SVRv2 enhanced-security-key-management.
+Message to highway to reload local certificates for ESKM enhanced-security-key-management.
 
 #### Usage
 
@@ -2636,7 +2637,7 @@ request system software downgrade [{router <router> | resource-group <resource-g
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -2697,7 +2698,7 @@ request system software download [{router <router> | resource-group <resource-gr
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -2765,7 +2766,7 @@ request system software health-check [{router <router> | resource-group <resourc
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -2805,7 +2806,7 @@ request system software revert [{router <router> | resource-group <resource-grou
 | [`request system software health-check`](#request-system-software-health-check) | Perform a health check of an SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -2866,7 +2867,7 @@ request system software upgrade [{router <router> | resource-group <resource-gro
 | [`request system software health-check`](#request-system-software-health-check) | Perform a health check of an SSR. |
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -4572,7 +4573,7 @@ The _set log level_ command adjusts the degree to which the SSR writes informati
 
 The optional &lt;process-name&gt; and &lt;node-name&gt; arguments, can selectively change only a specific SSR&#x27;s software process on a given node.
 
-The _level_ must be one of: fatal, error, warning, info, debug, and trace. These are listed in order of increasing verbosity. Juniper generally recommends that systems be set to _info_ level by default under normal operating circumstances.
+The _level_ must be one of: fatal, error, warning, info, debug, and trace. These are listed in order of increasing verbosity. HPE generally recommends that systems be set to _info_ level by default under normal operating circumstances.
 
 As of software version 3.1, a new subcommand _set log level category_, allows administrators to collectively adjust groups of related functionality for specific troubleshooting exercises – instead of blindly adjusting the entire system&#x27;s log level and potentially impacting performance.
 
@@ -12033,6 +12034,34 @@ Node: gouda
 Completed in 0.10 seconds
 ```
 
+## `show source-nat-rules`
+
+Display source NAT rules for all network-interfaces on the node.
+
+#### Usage
+
+```
+show source-nat-rules router <router> node <node> [<verbosity>]
+```
+##### Keyword Arguments
+
+| name | description |
+| ---- | ----------- |
+| node | The node on which to run show source-nat-rules |
+| router | The router on which to run show source-nat-rules |
+
+##### Positional Arguments
+
+| name | description |
+| ---- | ----------- |
+| verbosity | detail \| summary (default: summary) |
+
+#### Description
+
+
+:::note
+This command can only be run by users in the &#x27;admin&#x27; role, or by the built-in &#x27;admin&#x27;/&#x27;root&#x27; users.
+:::
 ## `show stats`
 
 Please refer to the [Show Stats Reference](cli_stats_reference.md) for detailed information about `show stats`.
@@ -12713,21 +12742,22 @@ show system software [available | download | health-check | revert | sources | u
 
 ## `show system software available`
 
-Display new versions of the SSR that can be installed.
+Display available SSR software relative to each selected node.
 
 #### Usage
 
 ```
-show system software available [downgrade] [router <router>] [node <node>] [<verbosity>]
+show system software available [downgrade] [limit <limit>] [router <router>] [node <node>] [<verbosity>]
 ```
 
 ##### Keyword Arguments
 
 | name | description |
 | ---- | ----------- |
-| downgrade | Show available SSR software at a lower version than what is currently installed. |
-| node | The node to show SSR versions to download for |
-| router | The router to show SSR versions to download for (default: &lt;current router&gt;) |
+| downgrade | Show software older than the selected node&#x27;s installed build. |
+| limit | Newest entries per node, plus the installed build; &#x27;all&#x27; shows every entry. [type: positive integer or &#x27;all&#x27;] (default: 20) |
+| node | The node to show available SSR software for |
+| router | The router to show available SSR software for (default: &lt;current router&gt;) |
 
 ##### Positional Arguments
 
@@ -12784,7 +12814,7 @@ show system software downgrade [{router <router> | resource-group <resource-grou
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
 | [`show system software revert`](#show-system-software-revert) | Display in-progress and reversions to previous SSR versions. |
@@ -12823,7 +12853,7 @@ show system software download [{router <router> | resource-group <resource-group
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
 | [`show system software revert`](#show-system-software-revert) | Display in-progress and reversions to previous SSR versions. |
@@ -12867,7 +12897,7 @@ show system software health-check [{router <router> | resource-group <resource-g
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software revert`](#show-system-software-revert) | Display in-progress and reversions to previous SSR versions. |
@@ -12905,7 +12935,7 @@ show system software revert [{router <router> | resource-group <resource-group>}
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -12949,7 +12979,7 @@ show system software sources [include-disabled] [router <router>] [node <node>] 
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -12987,7 +13017,7 @@ show system software upgrade [{router <router> | resource-group <resource-group>
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -13056,7 +13086,7 @@ show system version [{router <router> | resource-group <resource-group>}] [force
 | [`request system software revert`](#request-system-software-revert) | Revert to a previous version of the SSR. |
 | [`request system software upgrade`](#request-system-software-upgrade) | Upgrade to a new version of the SSR. |
 | [`set system software boot-volume`](#set-system-software-boot-volume) | Set the boot volume. |
-| [`show system software available`](#show-system-software-available) | Display new versions of the SSR that can be installed. |
+| [`show system software available`](#show-system-software-available) | Display available SSR software relative to each selected node. |
 | [`show system software downgrade`](#show-system-software-downgrade) | Display in-progress and completed downgrades to lower SSR versions. |
 | [`show system software download`](#show-system-software-download) | Display in-progress and completed downloads of new SSR versions. |
 | [`show system software health-check`](#show-system-software-health-check) | Show available health checks of an SSR. |
@@ -13436,7 +13466,7 @@ Displays waypoint table information at the specified node.
 #### Usage
 
 ```
-show waypoints router <router> node <node> [<detail>]
+show waypoints router <router> node <node> [<verbosity>]
 ```
 
 ##### Keyword Arguments
@@ -13450,7 +13480,7 @@ show waypoints router <router> node <node> [<detail>]
 
 | name | description |
 | ---- | ----------- |
-| detail | summary (default: summary) |
+| verbosity | detail \| summary (default: summary) |
 
 #### Examples
 

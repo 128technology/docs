@@ -74,6 +74,10 @@ A configured, functioning Certificate Authority (CA) is required.
 
 ### Install the Trusted CA Certificate
 
+:::note
+This procedure describes ESKM certificate provisioning. SCO requires file-backed references for both its identity and CA certificates and provisions a single trust-anchor certificate through its onboarding token. Do not apply this content-based CA-bundle example to SCO. For SCO certificate placement and ordering, see [Trust Anchor and Identity Certificate Chain](sec-conductor-onboard.md#trust-anchor-and-identity-certificate-chain).
+:::
+
 In order to provision a certificate on the system, install the public certificate of the Certificate Authority, as well as all certificates up the chain to the root of trust. To accomplish this, the user must obtain these certificates and append them into a single file. For example:
 
 ```
@@ -119,12 +123,12 @@ Once this file has been obtained, the contents are placed into the SSR configura
 
 ```
 admin@conductor-east-1.RTR_EAST_CONDUCTOR# config authority
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (authority)# trusted-ca-certificate svrv2-root-of-trust
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# content
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (authority)# trusted-ca-certificate eskm-root-of-trust
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# content
 Enter plain for content (Press CTRL-D to finish):
 <paste the contents here>
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# validation-mode warn
-admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=svrv2-root-of-trust])# top
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# validation-mode warn
+admin@conductor-east-1.RTR_EAST_CONDUCTOR (trusted-ca-certificate[name=eskm-root-of-trust])# top
 admin@conductor-east-1.RTR_EAST_CONDUCTOR# commit
 Are you sure you want to commit the candidate config? [y/N]: y
 ⚠ Validating, then committing...
@@ -133,7 +137,7 @@ Configuration committed
 
 #### Additional Information
 
-The name of the `trusted-ca-certificate` should be easily identifiable; `svrv2-root-of-trust` was chosen for illustration purposes.
+The name of the `trusted-ca-certificate` should be easily identifiable; `eskm-root-of-trust` was chosen for illustration purposes.
 
 The setting `validation-mode warn` is configured in cases where issues are discovered with the certificate. The certificate chain is committed, but warnings are generated for those issues. If the `validation-mode` is set to `strict` the certificate-chain is not committed. For a complete list of certificate requirements enforced by the SSR, including accepted algorithms, key sizes, and extension requirements, see [Certificate Requirements and Validation](cert_validation_requirements.md).
 
@@ -281,7 +285,7 @@ This example represents the minimum requirements. Any of the following additiona
   - `ip` — an IPv4 or IPv6 address (e.g., `"192.168.1.1"`)
   - `email` — an email address (e.g., `"admin@example.com"`)
   - `uri` — a URI (e.g., `"https://example.com"`)
-  - `urn_ssr_peering` — a convenience alias that automatically expands the value to `URI:urn:ssr:peering:<value>`. Use this type to carry the SVRv2 peering identity in the SAN extension.
+  - `urn_ssr_peering` — a convenience alias that automatically expands the value to `URI:urn:ssr:peering:<value>`. Use this type to carry the ESKM peering identity in the SAN extension.
 
 2. Issue the CSR request to the SSR:
 

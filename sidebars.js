@@ -13,6 +13,7 @@ module.exports = {
         "type": "category",
         "label": "SSR",
         "items": [
+          "release_notes_128t_7.3",
           "release_notes_128t_7.2",
           "release_notes_128t_7.1",
           "release_notes_128t_7.0",
@@ -55,6 +56,7 @@ module.exports = {
         "type": "category",
         "label": "WAN Assurance Plugin",
         "items": [
+          "release_notes_wan_assurance_plugin_3.103",
           "release_notes_wan_assurance_plugin_3.102",
           "release_notes_wan_assurance_plugin_3.101",
           "release_notes_wan_assurance_plugin_3.100",
@@ -75,6 +77,7 @@ module.exports = {
         "type": "category",
         "label": "BYOL Cloud Images",
         "items": [
+          "release_notes_byol_5.2",
           "release_notes_byol_5.1",
           "release_notes_byol_5.0",
           "release_notes_byol_4.0",
@@ -102,20 +105,20 @@ module.exports = {
        "type": "category",
           "label": "Installing In AWS",
           "items": [
-            "intro_installation_quickstart_aws",
-            "intro_installation_quickstart_mist_aws",
             "intro_installation_byol_aws_conductor",
             "intro_installation_byol_aws_mist",
+            "intro_installation_quickstart_aws",
+            "intro_installation_quickstart_mist_aws",
             ],
       },
       {
        "type": "category",
           "label": "Installing In Azure",
           "items": [
-            "intro_installation_azure",
-            "intro_installation_azure_mist",
             "intro_installation_byol_azure_conductor",
             "intro_installation_byol_azure_mist",
+            "intro_installation_azure",
+            "intro_installation_azure_mist",
           ],
       },
       {
@@ -206,7 +209,7 @@ module.exports = {
                 "deploy_appendix_vmware_conductor",
               ],
             },
-            {
+            {   
               "type": "category",
               "label": "Azure Conductor",
               "items": [
@@ -215,6 +218,17 @@ module.exports = {
                 "deploy_azure_conductor_install",
                 "deploy_azure_conductor_config",
                 "deploy_appendix_azure_conductor",
+              ],
+            },
+            {
+              "type": "category",
+              "label": "GCP Conductor",
+              "items": [
+                "deploy_gcp_conductor",
+                "deploy_gcp_conductor_install",
+                "deploy_gcp_conductor_verification",                
+                "deploy_gcp_conductor_config",
+                "deploy_appendix_gcp_conductor",
               ],
             },
           ],
@@ -393,6 +407,7 @@ module.exports = {
         "type": "category",
         "label": "Network Features",
         "items": [
+          "config-asym-session-routing",
           "config_proxy_server",
           "config_dhcp",
           "config_prefix_delegation",
@@ -514,6 +529,7 @@ module.exports = {
           "config_custom_certs",
           "sec-cert-based-encrypt",
           "cert_validation_requirements",
+          "sec-config-router-cert-mgmt",
           "sec_enhanced_key_mgmt",
         ],
       },

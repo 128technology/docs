@@ -9,6 +9,12 @@ The 128T-ipsec-client plugin provides a way to send and encrypt traffic to IPsec
 The instructions for installing and managing the plugin can be found [here](plugin_intro.md#installation-and-management).
 :::
 
+:::important Before Any SSR Upgrade
+When you upgrade SSR software, this plugin automatically upgrades to the latest version available for the target release. Newer plugin versions no longer support the `modp1024` (also known as `dh2`) and `dh22` groups, and tunnels that rely on them can go down after the upgrade and fail to re-form. This applies to every SSR upgrade, such as from 6.2 to 6.3.x, not only from 6.x to 7.x.
+
+Before upgrading, install IPsec Client plugin version 4.2.0 on the conductor. Run `validate` or `commit` to generate a list of the `ipsec-profile` instances that use an unsupported group. Replace any unsupported groups with supported groups such as `modp2048`, and confirm your tunnels are stable before beginning the upgrade. See [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782) for the complete procedure.
+:::
+
 ## Configuration
 
 The IPsec plugin setup has the following key parts to the configuration.
@@ -815,6 +821,10 @@ Support for install and upgrade of a customized upstream Linux-based SSR OS dist
 On conductor, the plugin will auto upgrade to this version when upgrading from 6.x to 7.x version of SSR software. In addition, all routers will also be auto upgraded to their respective Oracle Linux 7 or Oracle Linux 9 plugin version depending on the SSR version running on the device.
 :::
 
+:::caution
+This release removes support for the `modp1024` (also known as `dh2`) and `dh22` groups, which were deprecated in [release 4.1.0](#release-410). Before any SSR upgrade, use plugin version 4.2.0 to find and replace these groups. For the procedure, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+:::
+
 
 **Release Date:** Oct 13, 2025
 
@@ -826,6 +836,10 @@ On conductor, the plugin will auto upgrade to this version when upgrading from 6
 
 - **PLUGIN-3014** Add debug log-level in configuration per router for simplified troubleshooting
 - **PLUGIN-3016** Improve tunnel status monitoring and reporting of issues through existing state commands
+
+:::note
+Because plugins upgrade automatically with the SSR software, it is recommended that you install this plugin version before any SSR upgrade and use it to identify every `ipsec-profile` that uses an unsupported group, such as `modp1024`. Run `validate` or `commit` on the conductor to generate a list of the unsupported groups. For details, see [Remove Deprecated IPsec Algorithms Before Upgrading SSR](/kb/2026/12/02/PLUGIN-2782).
+:::
 
 #### Issues Fixed
 

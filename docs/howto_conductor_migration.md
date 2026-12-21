@@ -37,18 +37,19 @@ For example:
 
 ```
 tar -czf /var/log/128technology/conductor-backup-$(hostname)-$(date '+%Y-%m-%d').tar.gz \
-/var/lib/128technology/t128-running.json \ 
-/var/lib/128technology/user-running.json \ 
-/etc/128technology/salt/pki/master/master.pem \ 
-/etc/128technology/salt/pki/master/master.pub\ 
-/etc/128technology/salt/pki/master/minions/ \ 
-/etc/128technology/global.init \ 
-/etc/128technology/local.init \ 
-/etc/salt/pki/minion/minion.pem \ 
-/etc/salt/pki/minion/minion.pub \ 
-/etc/salt/pki/minion/minion_master.pub \ 
-/svr/salt
- ```
+/var/lib/128technology/t128-running.json \
+/var/lib/128technology/user-running.json \
+/etc/128technology/salt/pki/master/master.pem \
+/etc/128technology/salt/pki/master/master.pub \
+/etc/128technology/salt/pki/master/minions/ \
+/etc/128technology/global.init \
+/etc/128technology/local.init \
+/etc/salt/pki/minion/minion.pem \
+/etc/salt/pki/minion/minion.pub \
+/etc/salt/pki/minion/minion_master.pub \
+/srv/salt
+```
+
 The tarball can then be copied from the old conductor, placed on the new conductor, and extracted there. The procedures below describe the Migration and Restoration processes.
 
 ## Migrating to a New Conductor

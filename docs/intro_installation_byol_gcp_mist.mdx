@@ -2,11 +2,14 @@
 title: Installing a BYOL Mist-managed Router in GCP
 sidebar_label: Installing a BYOL Mist-managed Router in GCP
 ---
+import InstanceSizing from './_byol_gcp_instance_types.md'
+import ManualImageLoad from './_byol_manual_image_load.md';
 
 This guide describes the process for deploying a Mist-managed Session Smart Router (SSR) in GCP using your own license. The process consists of the following steps:
 
 * [Selecting the GCP Plan](#selecting-the-gcp-plan)
 * Deploying a [Session Smart Router](#session-smart-router).
+* (Optional) [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
 
 ## Selecting the GCP Plan
 **Bring Your Own License (BYOL):** BYOL allows you to install your own licensed copy of the SSR software on a GCP VM. The device registration code is used to authenticate access to the Mist installation repositories.
@@ -16,16 +19,7 @@ For the latest information about SSR BYOL offerings, refer to the [Cloud Images 
 
 ## Selecting the Instance Size
 
-The following instance types are supported for virtual SSR in GCP. Choose the size that best meets your requirements. More information on GCP instance types can be found in the [GCP Documentation](https://docs.cloud.google.com/compute/docs/compute-optimized-machines#c2_machine_types).
-
-| Recommended VM Size | Max vNICs Supported | vCPU Cores | Memory |
-| --- | --- | --- | --- |
-| c2-standard-4     |  4    |  4   | 16 GB  |
-| c2-standard-8     |  8    |  8   | 32 GB  |
-| c2-standard-16    |  10   |  16  | 64 GB  |
-| c2-standard-30    |  10   |  30  | 120 GB |
-
-Session Smart Router Size recommendatations can be found in [System Requirements](intro_system_reqs.md).
+<InstanceSizing/>
 
 ## Session Smart Router
 
@@ -128,6 +122,9 @@ terraform init
 terraform apply --var-file=ssr-variables.tf
 ```
 
+:::tip
+If your instance has no public internet or repository access, see [Manually Load an SSR Image for Offline Deployments](#manually-load-an-ssr-image-for-offline-deployments).
+:::
 
 ### Deployment Parameters
 The following are all possible parameters for a Mist-managed Router deployment.
@@ -227,6 +224,8 @@ If onboarding data is not provided at deployment time, manually onboard the rout
 3. Select Mist-managed onboarding and provide the required values (registration code, version, and related prompts).
 4. Apply the generated configuration and allow initialization to complete.
 5. Verify onboarding from the router CLI using `show mist` after the system is up.
+
+<ManualImageLoad />
 
 ## Troubleshooting
 
