@@ -385,11 +385,11 @@ quit
 
 Expected: `show system connectivity` lists node0 and node1 as connected, and `show assets` shows `Conductor-node0` and `Conductor-node1` as `Running`.
 
-### Optional: Conductor Addresses for Managed Routers
+### Optional Step: Conductor Addresses for Managed Routers
 
-The HA conductor is complete after step 16. The following steps tell managed routers to use both conductor nodes. They are optional at this point because the addresses routers use (for example public IPs) may only be known after deployment.
+The HA conductor is complete after step 16. The following step tells managed routers to use both conductor nodes. It is optional because the addresses routers use (for example public IPs) may only be known after deployment.
 
-### Step 17 (optional): Set the Conductor Addresses for Managed Routers
+#### Optional: Set the Conductor Addresses for Managed Routers
 
 **Run in:** node0 PCLI (admin)
 
